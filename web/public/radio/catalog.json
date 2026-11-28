@@ -1,7 +1,14 @@
 {
   "station": "EdensFrequency Radio",
   "streamUrl": "",
-  "updated": "2026-10-24",
-  "tracks": [],
+  "updated": "2026-11-28",
+  "tracks": [
+    {
+      "title": "Since 2000",
+      "artist": "AdamNubian",
+      "genre": "Hip hop",
+      "year": 2026
+    }
+  ],
   "note": "Add owned beats here before enabling the public stream. Keep audio files on the radio host or object storage, not in the PWA repository."
 }

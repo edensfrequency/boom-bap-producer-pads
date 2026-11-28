@@ -4,6 +4,14 @@ All notable changes to this project are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/), versioning
 follows [Semantic Versioning](https://semver.org/).
 
+## [1.642.0] — 2026-11-26
+
+### Added
+
+- MIXER: the 3-band EQ on each channel strip now draws a curve showing
+  where Low/Mid/High are currently pointed, above the knobs -- the
+  compressor already had its own live meter, the EQ didn't.
+
 ## [1.641.0] — 2026-11-20
 
 ### Fixed
