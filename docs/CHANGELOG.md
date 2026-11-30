@@ -8,6 +8,28 @@ All notable changes to this project are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/), versioning
 follows [Semantic Versioning](https://semver.org/).
 
+
+## v1.644.0 - 2026-11-30
+
+- **MY KIT tab.** The sample library is built into Pads. Open **MY KIT** to browse, preview, organize and prepare sounds without leaving the plugin. If My Kit is already running (for example the standalone app), the tab uses that copy instead of starting a second one.
+- **Installer: My Kit component** (ticked by default). Setup finds Python 3.10 on your computer, sets up the libraries My Kit needs, and lets you choose the My Kit folder and, if you want, a specific python.exe. Uninstall removes My Kit's Python environment and leaves your library and settings alone.
+- **My Kit Settings:** change the data folder (settings, library index and kit files) and the Python My Kit runs with. Your settings are copied, and your media never moves. Restart My Kit to use the new choice.
+- My Kit uses the Boom Bap Producer Pads icon, and its default name is BBPP Crates. The folder layout is unchanged: Drums, Instruments, Sound Effects, Turntablism and Vocals. (Vox is now Vocals; existing Vox folders still work.)
+- Controller setup shows problems with a profile (out-of-range channel or number, two controls on one message, a control bound twice) and says "Profile OK" when it is clean.
+- The plugin's tab bar is two rows, so all tabs fit a normal window.
+- Third-party notices for My Kit (PyAV, FFmpeg, x264, x265, NumPy) are in the My Kit folder.
+
+## v1.643.0 - 2026-11-29
+
+- Controller profiles can enable **Soft takeover**: absolute knobs/faders wait until
+  they reach the current on-screen value, avoiding jumps. Moving the control by mouse
+  or automation re-arms pickup. The choice is saved with the controller profile;
+  existing profiles keep immediate response. Relative jogs/buttons and ordinary
+  MIDI Learn are unchanged.
+- Added the reference-derived expansion roadmap (L01-L82), with existing coverage,
+  licensing/architecture gates and a clear distinction between planned and shipped.
+
+
 ## [1.642.0] — 2026-11-26
 
 ### Added

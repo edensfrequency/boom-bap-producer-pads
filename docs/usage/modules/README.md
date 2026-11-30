@@ -15,6 +15,7 @@ the full guide.
 
 | I want to... | Go to |
 |---|---|
+| Browse, preview and organize my sound library | [MY KIT](my-kit/README.md) |
 | Get my own sounds in and play them | [Pads](pads/README.md) |
 | Sample a record: chop it onto pads while it plays | [Turntable → Deck Chop](turntable/README.md) |
 | Cut a sample down, or slice a break into hits | [Sample editor](sample-editor/README.md) |

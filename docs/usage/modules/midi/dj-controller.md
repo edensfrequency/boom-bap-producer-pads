@@ -20,6 +20,19 @@ to move each control, works out what that control sends, and remembers it.
 You can save the result as a named controller and it's there next time,
 in the Standalone and in your DAW.
 
+## Avoiding jumps from knobs and faders
+
+In the Controller window, turn on **Soft takeover**, then **Save** the controller
+profile. An absolute knob or fader waits until it reaches the on-screen setting
+before changing it. Sweep through the current value to take control. If a mouse move
+or host automation changes the setting later, the hardware waits to catch it again.
+
+This applies to profile-mapped deck pitch, volume, EQ and filter, the crossfader and
+Tape Loop volumes, including paired 14-bit faders. It does not change ordinary
+**MIDI Learn**, relative jog wheels or note buttons. Leave it off for controls that
+should move the value immediately, including motor faders. Older saved profiles
+start with it off. The setting belongs to the profile, not to the DAW project.
+
 ## Controllers that work straight away
 
 Some controllers need no teaching at all. Plug one in and open the
