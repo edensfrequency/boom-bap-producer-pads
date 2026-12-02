@@ -1,5 +1,18 @@
 ![Boom Bap Producer Pads](assets/banner-image.png)
 
+> [!WARNING]
+> **Please stay on [v1.642.0](https://github.com/edensfrequency/boom-bap-producer-pads/releases/tag/v1.642.0) for now - the latest release has a bug we are still tracking down.**
+>
+> On v1.644.0, removing the plugin from a project or closing its window can
+> freeze the host. It happens most reliably when a record is loaded on a
+> turntable deck, and it has been seen in FL Studio so far. Your projects,
+> kits and samples are not affected, but a frozen host has to be closed from
+> Task Manager.
+>
+> The cause is in functionality added after v1.642.0, so that release - the
+> last one that predates any of it - is the one to use until a fixed build
+> goes up here. This notice comes down the moment it does.
+
 <p align="center">
   <a href="https://github.com/edensfrequency/boom-bap-producer-pads/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/edensfrequency/boom-bap-producer-pads?style=for-the-badge&label=latest&color=C9A66B"></a>
   <img alt="Formats" src="https://img.shields.io/badge/VST3%20%C2%B7%20CLAP%20%C2%B7%20Standalone-16171b?style=for-the-badge">
