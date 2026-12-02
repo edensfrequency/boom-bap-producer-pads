@@ -5,6 +5,10 @@ Format follows [Keep a Changelog](https://keepachangelog.com/), versioning
 follows [Semantic Versioning](https://semver.org/).
 
 
+## v1.657.0 - 2026-12-02
+
+- **Cancelling a stem separation on a turntable deck now stops sooner.** Switching records, closing the window or deleting the plugin while a deck was separating already stopped the separation itself, but the last few seconds of conversion work carried on in the background. It stops too now. Nothing about separating, caching or the progress readout changes.
+
 ## v1.656.0 - 2026-12-02
 
 - **Fix: closing or deleting the plugin can no longer freeze or crash your DAW.** Three paths behind the MY KIT tab and Send to Pads could hold the host up, or reach into a plugin that was already gone: closing the tab waited up to seventeen seconds for My Kit's start-up to finish, a Send to Pads import waited thirty seconds for an answer that could never arrive once the plugin was going away, and a kit still being read could finish reading after the plugin had been deleted. None of them wait, and none of them call back into a plugin that is gone.
