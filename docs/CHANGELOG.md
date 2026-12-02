@@ -9,6 +9,26 @@ Format follows [Keep a Changelog](https://keepachangelog.com/), versioning
 follows [Semantic Versioning](https://semver.org/).
 
 
+## v1.656.0 - 2026-12-02
+
+- **Fix: closing or deleting the plugin can no longer freeze or crash your DAW.** Three paths behind the MY KIT tab and Send to Pads could hold the host up, or reach into a plugin that was already gone: closing the tab waited up to seventeen seconds for My Kit's start-up to finish, a Send to Pads import waited thirty seconds for an answer that could never arrive once the plugin was going away, and a kit still being read could finish reading after the plugin had been deleted. None of them wait, and none of them call back into a plugin that is gone.
+- **MY KIT and Send to Pads themselves are unchanged** - the tab, the pairing dialog under Kit..., and the setting that is saved with your project all work as before. Only what happens when you close them is different.
+- Together with the deck stems fix below, this closes the "stopped responding" freeze some users hit in FL Studio when deleting a plugin instance.
+
+## v1.649.0 - 2026-12-02
+
+- **Fix: the deck stems feature could freeze the whole program.** Loading a record, switching records, deleting a plugin instance or closing the window could stall for up to twenty seconds while a stem separation finished a chunk - in a DAW that is the DAW freezing, which Windows then reports as "stopped responding". Nothing waits on the separator any more: cancelling is immediate, a new record starts its lookup straight away, and a separation still running when you close is dropped. Separating, caching and the progress readout work exactly as before.
+- **Note:** this had been in the plugin far longer than the freeze reports, and is a separate cause from the MY KIT fixes above.
+
+## v1.645.0 - 2026-12-01
+
+- **Send to Pads.** My Kit can send a prepared kit straight to the plugin's active bank. Turn the receiver on in the plugin and pair it with the code it shows; then press Send to Pads in My Kit.
+- **MY KIT: Show in plugin.** The tab offers Open in browser and Show in plugin. The embedded view is only created when you ask for it; Back returns to the buttons.
+- **Fix: a saved kit stays open.** Opening a kit in the editor no longer closes it when the library selection refreshes.
+- **Fix: My Kit indexing.** Restarting My Kit no longer re-reads the whole library. Only folders that changed are checked, and idle CPU is far lower.
+- **Fix: closing the plugin with MY KIT open** tears the embedded view down without blocking the host.
+- **Fix: MY KIT no longer reads the plugin's config incorrectly** when the file was saved by Windows PowerShell (byte-order mark).
+
 ## v1.644.0 - 2026-11-30
 
 - **MY KIT tab.** The sample library is built into Pads. Open **MY KIT** to browse, preview, organize and prepare sounds without leaving the plugin. If My Kit is already running (for example the standalone app), the tab uses that copy instead of starting a second one.
