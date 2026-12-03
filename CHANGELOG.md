@@ -5,6 +5,10 @@ Format follows [Keep a Changelog](https://keepachangelog.com/), versioning
 follows [Semantic Versioning](https://semver.org/).
 
 
+## [1.660.0] — 2026-12-03
+
+- **Fix: picking the wrong Python during installation.** If you pointed the installer's Python box at a version other than 3.10, My Kit's setup used it anyway and then failed partway through installing its packages, with a message that never mentioned the version. It now checks the Python you picked, uses your installed 3.10 instead if you have one, and - if you do not - tells you which Python it turned down and why, instead of asking you to install one you may already have.
+
 ## [1.659.0] — 2026-12-03
 
 - **Security fix in Send to Pads.** Three weaknesses in the local bridge that receives kits from My Kit: a kit could name its samples in a way that wrote files outside the folder Pads keeps them in, and the 6-digit pairing code could be guessed by repeated tries. Sample names are now checked before anything is written, and wrong codes are slowed down and switch the receiver off after ten - turn it on again for a new code and port. A wrong code also used to go unanswered now and then, leaving My Kit showing nothing at all instead of saying the code was wrong; it now always says so. All of them needed Send to Pads to be switched on and something already running on your computer, so this was not a way in from the internet. Nothing about using Send to Pads changes, and My Kit does not need updating.
