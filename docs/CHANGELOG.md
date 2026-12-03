@@ -9,6 +9,10 @@ Format follows [Keep a Changelog](https://keepachangelog.com/), versioning
 follows [Semantic Versioning](https://semver.org/).
 
 
+## [1.659.0] — 2026-12-03
+
+- **Security fix in Send to Pads.** Three weaknesses in the local bridge that receives kits from My Kit: a kit could name its samples in a way that wrote files outside the folder Pads keeps them in, and the 6-digit pairing code could be guessed by repeated tries. Sample names are now checked before anything is written, and wrong codes are slowed down and switch the receiver off after ten - turn it on again for a new code and port. A wrong code also used to go unanswered now and then, leaving My Kit showing nothing at all instead of saying the code was wrong; it now always says so. All of them needed Send to Pads to be switched on and something already running on your computer, so this was not a way in from the internet. Nothing about using Send to Pads changes, and My Kit does not need updating.
+
 ## [1.658.0] — 2026-12-02
 
 - **Fix: the installer showed the wrong release notes.** The "what's new" page in the v1.644.0, v1.656.0 and v1.657.0 installers showed changes from v1.642.0 instead of the version you were installing. Only that page was wrong - those installers install exactly the version they say on the title bar, and nothing about the plugin was affected.
