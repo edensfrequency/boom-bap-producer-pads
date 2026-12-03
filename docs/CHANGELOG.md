@@ -9,6 +9,10 @@ Format follows [Keep a Changelog](https://keepachangelog.com/), versioning
 follows [Semantic Versioning](https://semver.org/).
 
 
+## [1.661.0] — 2026-12-03
+
+- **Fix: FL Studio froze when you removed the plugin.** Deleting Boom Bap Producer Pads from a project - and then trying to close FL - could lock FL up completely, with no error and nothing to do but end the process. The cause was found properly this time, from a capture of FL while it was frozen: a single pad texture was being released at the wrong moment during shutdown, which left FL waiting on the graphics driver forever. It is released at the right time now. If you have been avoiding deleting the plugin mid-session, you no longer need to.
+
 ## [1.660.0] — 2026-12-03
 
 - **Fix: picking the wrong Python during installation.** If you pointed the installer's Python box at a version other than 3.10, My Kit's setup used it anyway and then failed partway through installing its packages, with a message that never mentioned the version. It now checks the Python you picked, uses your installed 3.10 instead if you have one, and - if you do not - tells you which Python it turned down and why, instead of asking you to install one you may already have.
