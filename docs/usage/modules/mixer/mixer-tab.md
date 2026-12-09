@@ -281,6 +281,22 @@ for **Solo-safe**, a name or a colour), and exports follow it too. It has
 no Duck, sends or inserts; each track has its own Reverb and Delay sends
 on the LOOPS tab.
 
+### Arrange tracks
+
+After LOOPS, every audio track in ARRANGE has its own strip, named after
+the track: fader, pan, Mute, Solo and meter. Mute and Solo are the same
+ones as on the track's header in ARRANGE. The fader and pan are heard live
+and in the song export, and are saved with the project. They are not
+applied to the per-track WAV export, which stays as recorded.
+
+A MIDI track has no strip of its own: it plays through its instrument, so
+turn it down on that instrument's strip (SYNTH 1-4, the pads or BASS).
+These strips have no inserts, sends or routing yet.
+
+Right-click a track's strip and pick **Delete track and its clips** to
+remove the track. The tracks after it move up one. **Ctrl+Z** in ARRANGE
+brings it back.
+
 ## Buses A-D
 
 Next to the master: four group buses. Send several sources to one bus and

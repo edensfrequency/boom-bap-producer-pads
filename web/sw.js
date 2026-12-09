@@ -1,4 +1,4 @@
-const CACHE_NAME = 'bbpp-site-v26'; // v26: v1.638.0 installer banner release
+const CACHE_NAME = 'bbpp-site-v27'; // v27: v1.688.0 updater + retaken screenshots
 const APP_SHELL = [
   './',
   './index.html',

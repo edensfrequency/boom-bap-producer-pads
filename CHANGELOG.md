@@ -5,6 +5,122 @@ Format follows [Keep a Changelog](https://keepachangelog.com/), versioning
 follows [Semantic Versioning](https://semver.org/).
 
 
+## [1.688.0] — 2026-12-09
+
+- ARRANGE: an audio track's M, S and R buttons read in full instead of "..".
+- MIXER: an Arrange audio track's strip is called AUDIO 1, AUDIO 2 and so on, as in ARRANGE (LOOPS keeps TRACK 1-4).
+- The update screen shows the release notes as plain text.
+
+## [1.687.0] — 2026-12-09
+
+- Updates: the standalone app checks GitHub for a newer version each time it opens, downloads it in the background, and offers Update now or Later. Update now saves your session, installs the update and opens the app again.
+- Installer: installing over an older version says it's an update. Uninstalling asks whether to keep your settings, presets and library index (kept by default). Your recordings, kits and projects are never removed.
+
+## [1.686.0] — 2026-12-09
+
+- ARRANGE and MIXER: delete a track. Right-click a track's header in ARRANGE, or its strip in MIXER, and pick Delete track. Its clips go with it and the tracks below move up. Ctrl+Z in ARRANGE brings it back, and adding a track can now be undone too.
+
+## [1.685.0] — 2026-12-09
+
+- MIXER: every Arrange audio track has its own strip, after LOOPS, named after the track: fader, pan, mute, solo and meter. The fader and pan are heard live and in the song export, and saved with the project. MIDI tracks play through their instrument's strip.
+
+## [1.684.0] — 2026-12-09
+
+- ARRANGE (Standalone): Use as DAW. The song timeline plays everything: sections play where they sit, straight through; audio and MIDI clips play on after the last section; the song stops at the end of everything. Click the ruler anywhere to play from there. Pads remembers the choice and opens on ARRANGE.
+
+## [1.683.0] — 2026-12-09
+
+- ARRANGE: each MIDI track can have a synth sound of its own. + MIDI track > New synth takes the next free SYNTH track (up to four, each with its own patch and mixer strip); Share a synth puts a track on one already in use. Edit a track's sound on the SYNTH tab.
+
+## [1.682.0] — 2026-12-09
+
+- ARRANGE: + MIDI track adds a track with its own instrument (Synth, Pads or Bass); right-click a track's header to change it. Right-click an empty spot and choose New MIDI clip to draw a part from scratch in the docked piano roll. Every MIDI clip on an instrument track plays through that instrument.
+
+## [1.681.0] — 2026-12-09
+
+- MY KIT shows the Boom Bap Producer Crates artwork on its start page.
+
+## [1.680.0] — 2026-12-09
+
+- Double-click a MIDI clip in Arrange to open a docked piano roll. Note edits are saved per placement and included in MIDI export.
+
+## [1.679.0] — 2026-12-09
+
+- Export aligned WAVs from Arrange audio tracks and export placed MIDI clips by track.
+
+## [1.678.0] — 2026-12-09
+
+- Arrange tracks have saved names and colours, record controls, and keyboard shortcuts for selected clips.
+
+## [1.677.0] — 2026-12-09
+
+- Place MIDI files, current drum patterns and Keys phrases as independent Arrange clips. MIDI clips can be moved, copied and played through the synth or pads.
+
+## [1.676.0] — 2026-12-09
+
+- Export edited Arrange clips as WAVs or Alt-drag them to another application. Exports include the clip's trims, fades, gain and tempo stretch.
+
+## [1.675.0] — 2026-12-09
+
+- Solo individual Arrange audio tracks from their headers.
+
+## [1.674.0] — 2026-12-09
+
+- Arrange audio plays without Sections. The Standalone ruler sets the start position, and the VST3 follows the host transport.
+
+## [1.673.0] — 2026-12-08
+
+- Arrange audio clips can be copied, pasted at the grid position, and moved to a chosen audio track. The grid includes eighth- and sixteenth-bar divisions.
+
+## [1.672.0] — 2026-12-08
+
+- Arrange starts with two audio tracks and can add up to sixteen, with the track count and mute states saved in the project.
+
+## [1.671.0] — 2026-12-08
+
+- Discover displays an animated record during audio-only preview, driven by the playback position.
+
+## [1.670.0] — 2026-12-08
+
+- Arrange audio clips can be split at the pointer, trimmed by dragging either edge, and faded by Shift-dragging an edge.
+
+## [1.669.0] — 2026-12-08
+
+- Turntable decks have an Eject button that stops playback and unloads the deck sample.
+
+## [1.668.0] — 2026-12-08
+
+- Arrange can place a copy of a pad's selected sample region onto an audio lane from the lane context menu.
+
+## [1.667.0] — 2026-12-08
+
+- Mixer channel processing and cue now reach pads on the dry playback path.
+
+## [1.666.0] — 2026-12-08
+
+- Stems shows loaded pads on demand and guides users to load a sample when needed.
+
+## [1.665.0] — 2026-12-08
+
+- Turntable deck shortcuts jump straight to playback, scratch, cues and loops, stems, and vinyl controls.
+
+## [1.664.0] — 2026-12-08
+
+- Discover frees up room for preview, adds previous and next controls, and can jump to a random point or pick a random chop range.
+
+## [1.663.0] — 2026-12-07
+
+- Browse, Save, Delete and Back share a row with the workspace tabs. Section headings sit above their tabs.
+- Both decks keep automatic cuts on the detected starts. With Gate on, each chop stops at the next start. Auto Chop has three transient sensitivity levels.
+- Pads can preview Auto and Even Chop, then audition regions from the waveform or destination pad numbers before applying. Synth Morph offers eight selectable blends.
+- Bigger remains the startup size. In FL Studio, choose View > Mid if the bottom of the editor opens off-screen.
+
+## [1.662.0] — 2026-12-06
+
+- **Windows beta.** The toolbar and workspace tabs are grouped by task. Keys and Bass put their most-used editing tools next to the roll, and Mid is available under View.
+- **FL Studio sizing.** If the editor opens partly below the screen, choose **View > Mid** to fit the controls on screen.
+- **Tested hosts.** The beta loaded in FL Studio 26.1.1 and Ableton Live 12.4.7. Project recall, automation and closing during playback are still being tested.
+
 ## [1.661.0] — 2026-12-03
 
 - **Fix: FL Studio froze when you removed the plugin.** Deleting Boom Bap Producer Pads from a project - and then trying to close FL - could lock FL up completely, with no error and nothing to do but end the process. The cause was found properly this time, from a capture of FL while it was frozen: a single pad texture was being released at the wrong moment during shutdown, which left FL waiting on the graphics driver forever. It is released at the right time now. If you have been avoiding deleting the plugin mid-session, you no longer need to.

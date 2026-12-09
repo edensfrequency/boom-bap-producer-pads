@@ -188,11 +188,12 @@ grew. Both rows are visible on every tab.
   folder and points the project at them (save afterwards).
 - **Ctrl+K** — the command palette: type part of an action's name, Enter
   to press that button.
-- **Smaller / Mid / Full Screen** — one-click window sizing. Full Screen
-  fits your actual display, whatever size that is. The window is also
-  still freely resizable by dragging any edge or corner, and always keeps
-  its proportions while you do. **Ctrl +** / **Ctrl -** step the size by 5%,
-  **Ctrl+0** goes back to Mid.
+- **Smaller / Mid / Bigger / Full Screen** — one-click window sizing, in the
+  **View** menu. The plugin opens at **Bigger**, which fits your display with a
+  small margin. Full Screen covers the whole display, edge to edge. The window
+  is also still freely resizable by dragging any edge or corner, and always
+  keeps its proportions while you do. **Ctrl +** / **Ctrl -** step the size by
+  5%, **Ctrl+0** goes back to the default.
 - A small readout next to the size buttons shows **Bank X** at all times,
   and — while Arrangement Mode is on — the current section's name and its
   position in the timeline (e.g. "Bank A - Chorus (2/5)"), so you always

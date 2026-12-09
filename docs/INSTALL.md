@@ -37,9 +37,39 @@ system (needed for the DISCOVER tab's YouTube embed — most Windows 11
 machines already have it). It never touches your presets, DISCOVER crate,
 or settings, even when reinstalling over an existing version.
 
-A **Check for Updates** shortcut is added to the Start Menu alongside the
-app — it checks for a newer release and, if one exists, downloads and runs
-the same installer wizard.
+### Updates
+
+The standalone app checks for an update each time it opens. An update is a
+newer version on the project's GitHub Releases page. When there is one, the
+app downloads it in the background, then shows **An update is ready** with
+what's new:
+
+- **Update now** saves your session and closes the app. The update installs
+  with the choices you made last time, then the app opens again.
+- **Later** carries on. You're asked again the next time the app opens.
+
+Untick **Check for updates when the app opens** on that screen to stop the
+checks. Nothing is downloaded or sent when you're already up to date, and
+the plugin inside a DAW never checks.
+
+![An update is ready](../assets/screen-shots/update-ready.png)
+
+Installing over an older version says so on the first page: "Updating from
+version X to Y". The **Check for Updates** shortcut in the Start Menu still
+works too: it checks, then runs the same installer wizard.
+
+### Uninstalling
+
+Uninstall from Windows Settings > Apps, or the **Uninstall** shortcut in the
+Start Menu. It asks whether to keep your settings, presets and library
+index:
+
+- **Yes (recommended)** removes only the app and plugin. Everything is still
+  there if you install again.
+- **No** also removes those settings and the app's own data folders.
+
+Either way, your recordings, bounces, kits and projects in Music, Documents
+and folders you picked yourself are never removed.
 
 The sections below are the manual alternative — useful if you want full
 control over exactly what gets copied where.

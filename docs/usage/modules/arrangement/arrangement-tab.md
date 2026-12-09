@@ -237,6 +237,10 @@ delete, or ripple delete (later clips on its lane move up to close the gap).
 all the clips. Clips are in the song export and saved with the project, and
 play at their own speed (they don't follow tempo changes).
 
+Right-click a track's name for its instrument, its colour, or **Delete
+track**: the track and its clips go, and the tracks below move up.
+**Ctrl+Z** brings it back. Adding a track can be undone the same way.
+
 ### Launching
 
 **Scenes** shows the sections as buttons and, under them, **LAUNCH**:
