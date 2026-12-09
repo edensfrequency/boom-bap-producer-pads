@@ -34,7 +34,9 @@ page and run it. The wizard installs both the VST3 (into the shared system
 VST3 folder every host scans, or a folder you choose) and the standalone
 app, and silently installs the WebView2 Runtime if it isn't already on your
 system (needed for the DISCOVER tab's YouTube embed — most Windows 11
-machines already have it). It never touches your presets, DISCOVER crate,
+machines already have it). Before it installs anything, the wizard shows
+the license terms (the same as [LICENSE.md](LICENSE.md)); tick **I accept
+the agreement** to go on. It never touches your presets, DISCOVER crate,
 or settings, even when reinstalling over an existing version.
 
 ### Updates
@@ -44,6 +46,8 @@ newer version on the project's GitHub Releases page. When there is one, the
 app downloads it in the background, then shows **An update is ready** with
 what's new:
 
+- Tick **I accept the license terms** first: **Update now** stays off until
+  you do, on every update. **Read the license** opens it.
 - **Update now** saves your session and closes the app. The update installs
   with the choices you made last time, then the app opens again.
 - **Later** carries on. You're asked again the next time the app opens.

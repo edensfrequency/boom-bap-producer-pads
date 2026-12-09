@@ -5,6 +5,11 @@ Format follows [Keep a Changelog](https://keepachangelog.com/), versioning
 follows [Semantic Versioning](https://semver.org/).
 
 
+## [1.689.0] — 2026-12-09
+
+- Installer: before installing, you read and accept the license terms. This also shows when you update by running the installer.
+- Updates: the update screen asks you to accept the license terms before Update now. Read the license opens it.
+
 ## [1.688.0] — 2026-12-09
 
 - ARRANGE: an audio track's M, S and R buttons read in full instead of "..".
