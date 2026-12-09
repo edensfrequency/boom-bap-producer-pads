@@ -1,4 +1,4 @@
-const CACHE_NAME = 'bbpp-site-v29'; // v29: radio/podcast headings, generic pad controller
+const CACHE_NAME = 'bbpp-site-v30'; // v30: 1.690.0 page text and screenshots
 const APP_SHELL = [
   './',
   './index.html',
