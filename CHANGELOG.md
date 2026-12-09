@@ -5,6 +5,11 @@ Format follows [Keep a Changelog](https://keepachangelog.com/), versioning
 follows [Semantic Versioning](https://semver.org/).
 
 
+## [1.690.0] — 2026-12-09
+
+- MIXER: every Arrange audio track's strip is now a full strip, like the SYNTH strips: the channel strip (high-pass, EQ, compressor, character), fader boost, Reverb 1, Reverb 2 and delay sends, an output to the master or a bus, headphone cue, link groups, solo-safe, colour and a stereo meter. Heard live and in the song export, and saved with the project. Your existing projects sound the same.
+- ARRANGE: the MIDI editor's Octave - button shows its label properly.
+
 ## [1.689.0] — 2026-12-09
 
 - Installer: before installing, you read and accept the license terms. This also shows when you update by running the installer.

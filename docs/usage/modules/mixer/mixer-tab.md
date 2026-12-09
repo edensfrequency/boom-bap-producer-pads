@@ -284,14 +284,23 @@ on the LOOPS tab.
 ### Arrange tracks
 
 After LOOPS, every audio track in ARRANGE has its own strip, named after
-the track: fader, pan, Mute, Solo and meter. Mute and Solo are the same
-ones as on the track's header in ARRANGE. The fader and pan are heard live
-and in the song export, and are saved with the project. They are not
-applied to the per-track WAV export, which stays as recorded.
+the track, as full as the SYNTH strips: fader (with its last 6 dB of
+boost), pan, Mute, Solo, a stereo meter, the channel strip (high-pass, EQ,
+compressor and character, in the dock when the strip is selected), and an
+**Out** choice: the master or one of Buses A-D. Mute and Solo are the same
+ones as on the track's header in ARRANGE. Right-click the strip for its
+**Sends...** (Reverb 1, Reverb 2 and the delay, taken after the fader), a
+link group, **Solo-safe**, the headphone cue, a colour, or **Rename...**,
+which renames the track in ARRANGE too.
+
+All of it is heard live and in the song export, and saved with the
+project; mixer snapshots keep each track's level, pan, mute, sends and
+output. The per-track WAV export stays as recorded, with none of it.
 
 A MIDI track has no strip of its own: it plays through its instrument, so
 turn it down on that instrument's strip (SYNTH 1-4, the pads or BASS).
-These strips have no inserts, sends or routing yet.
+The audio tracks' strips have no insert effects: route a track to a bus
+for those.
 
 Right-click a track's strip and pick **Delete track and its clips** to
 remove the track. The tracks after it move up one. **Ctrl+Z** in ARRANGE
