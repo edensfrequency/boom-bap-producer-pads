@@ -74,7 +74,7 @@
       <div class="shell hero-grid">
         <div class="hero-copy">
           <h1>Make beats with your hands</h1>
-          <p class="hero-lead">A pad sampler and sequencer for boom bap, with synth, electric piano, organ and string-machine voices. Chop a break, swing it until it knocks, sequence it, mix it. Runs in your DAW as a VST3 or CLAP, or on its own. Windows for now.</p>
+          <p class="hero-lead">A pad sampler and sequencer for boom bap, with synth, electric piano, organ and string-machine voices. Chop a break, swing it until it knocks, sequence it, then arrange and mix the whole song with audio and MIDI tracks. Runs in your DAW as a VST3 or CLAP, or on its own as a DAW. Windows for now.</p>
 
           <div class="hero-actions">
             <a class="button button-accent button-large" href="#get">Download it</a>
@@ -84,7 +84,7 @@
               <span>Play a beat</span>
             </button>
           </div>
-          <p class="hero-note">Pay what you want, $0 included. Latest release: <span data-release-version>v1.640.0</span>. <a href="#development">See what is in development</a>.</p>
+          <p class="hero-note">Pay what you want, $0 included. Latest release: <span data-release-version>v1.688.0</span>. <a href="#development">See what is in development</a>.</p>
         </div>
 
         <figure class="plugin-pads" aria-label="A playable 16-pad demo kit, drawn the way the plugin draws it">
@@ -124,7 +124,7 @@
           </div>
           <ol class="tour-notes" id="tourNotes">
             <li class="is-on">Your sample folders, with favourites, recents and a preview as you scroll. Drag a sound onto a pad.</li>
-            <li>Every tab is up here, one click away. Pads, Stems, Turntable, Keys, Seq, Discover, Arrange, Bass, Synth, Mixer, Perform and Loops.</li>
+            <li>Every tab is up here, one click away. Pads, Stems, Turntable, Keys, Seq, Discover, Arrange, Bass, Synth, Mixer, Perform, Loops and My Kit, your sample library.</li>
             <li>16 pads a bank, up to 64, and four banks. Pad 1 sits bottom left, the way it does on hardware. Choke groups, roll and note repeat.</li>
             <li>The sample editor. Chop on the hits or in equal slices, record straight onto a pad, or Grab the last 30 seconds you played.</li>
             <li>The sound of the selected pad: filter, envelope, pitch, the old-sampler crush modes and time-stretch. More on the Mod and Grain pages.</li>
@@ -153,8 +153,8 @@
     <section class="section" id="modes">
       <div class="shell">
         <div class="section-head">
-          <h2>Twelve tabs</h2>
-          <p>Each one does a single job well enough that you don't have to leave. The preset bar and the output meter stay where they are on every tab.</p>
+          <h2>The tabs</h2>
+          <p>Each one does a single job well enough that you don't have to leave. A thirteenth, My Kit, keeps your sample library: browse, tag, preview and build kits from the folders you already have. The preset bar and the output meter stay where they are on every tab.</p>
         </div>
 
         <div class="mode-viewer">
@@ -207,10 +207,11 @@
             <div class="window"><img src="public/assets/images/screens/arrange.png" width="1496" height="960" alt="The Arrange tab" loading="lazy" decoding="async"></div>
             <p>Chain the four banks into a song, or let it build one from your patterns, with fills and drop-outs before each hook. Give a section a Telephone, Lo-fi or Hall treatment and hear it change.</p>
             <p>Drop a vocal or a sample onto the audio lanes, or record a mic straight into the song. Launch patterns and loops on the bar and keep the take as sections. Select bars across every lane to cut, copy or duplicate, bounce a section to a pad, open a MIDI file as a song, and export a music video with a visualiser.</p>
+            <p>Add MIDI tracks that each play an instrument: one of four synths, the pads or the bass. Double-click a MIDI clip to edit it in a docked piano roll. Right-click a track to delete it, with undo. Export audio tracks as aligned WAVs and MIDI clips by track. In the standalone app, Use as DAW lets the timeline play the whole song, sections optional.</p>
           </div>
           <div class="mode-panel" role="tabpanel" id="panel-mixer" aria-labelledby="tab-mixer" data-episode="6" data-episode-title="Pump it" hidden>
             <div class="window"><img src="public/assets/images/screens/mixer.png" width="1496" height="960" alt="The Mixer tab" loading="lazy" decoding="async"></div>
-            <p>A strip for every sound, four buses and a master rack. The master has LUFS, true peak and a correlation meter, so you can tell when it's loud enough.</p>
+            <p>A strip for every sound, and one for every audio track in Arrange with its own fader, pan, mute, solo and meter. Four buses and a master rack. The master has LUFS, true peak and a correlation meter, so you can tell when it's loud enough.</p>
             <p>Cue any strip in your headphones, put a pad or the bass up to half a second ahead of the beat or behind it, load your own impulse responses into the Convolution Reverb, and switch any insert on and off from a controller button or the song.</p>
           </div>
           <div class="mode-panel" role="tabpanel" id="panel-perform" aria-labelledby="tab-perform" hidden>
@@ -285,13 +286,15 @@
     <section class="section" id="development">
       <div class="shell">
         <div class="section-head">
-          <h2>New in v1.640.0</h2>
-          <p>Split drum stems into Kick, Snare and Hat, pitch-bend on SFZ instruments, and a quick two-stem preview.</p>
+          <h2>New in v1.688.0</h2>
+          <p>Pads can now be your whole DAW, and it keeps itself up to date.</p>
         </div>
         <ul>
-          <li><strong>Drum-part split.</strong> In STEMS, the AI drum stem can now be split further into Kick, Snare and Hat files.</li>
-          <li><strong>SFZ/DecentSampler pitch-bend.</strong> Instruments loaded from SFZ files that define a pitch-bend range now actually bend when you move the pitch wheel, even on notes already sounding.</li>
-          <li><strong>Quick stem preview.</strong> STEMS gets a fast vocals-vs-everything-else preview before committing to a full four-stem split -- quicker on longer files.</li>
+          <li><strong>Use as DAW.</strong> In the standalone app, the Arrange timeline plays the whole song from start to end. Sections are optional.</li>
+          <li><strong>MIDI tracks with instruments.</strong> Each MIDI track in Arrange plays a synth (up to four, each with its own patch), the pads or the bass. Double-click a clip for a docked piano roll.</li>
+          <li><strong>A mixer strip per audio track.</strong> Every Arrange audio track gets fader, pan, mute, solo and a meter in MIXER, heard live and in the song export.</li>
+          <li><strong>Delete a track.</strong> Right-click a track in ARRANGE or its strip in MIXER. Ctrl+Z brings it back.</li>
+          <li><strong>Updates itself.</strong> The standalone app checks GitHub when it opens, downloads a new version in the background and asks: Update now or Later. Uninstalling now asks whether to keep your settings.</li>
         </ul>
       </div>
     </section>
@@ -349,7 +352,7 @@
           <p class="price-help" id="priceHelp">Minimum $0. Any amount gets the same download.</p>
           <button class="button button-ink button-wide button-large" type="submit" id="buyButton">Download free</button>
           <p class="buy-note" id="buyNote" role="status" aria-live="polite"></p>
-          <p class="release-line"><span data-release-version>v1.640.0</span>, released <span data-release-date>19 November 2026</span>, <span data-release-size>Windows installer</span>. <a href="https://github.com/edensfrequency/boom-bap-producer-pads/releases">All releases and notes</a></p>
+          <p class="release-line"><span data-release-version>v1.688.0</span>, released <span data-release-date>9 December 2026</span>, <span data-release-size>Windows installer</span>. <a href="https://github.com/edensfrequency/boom-bap-producer-pads/releases">All releases and notes</a></p>
         </form>
       </div>
     </section>
@@ -384,7 +387,7 @@
           </details>
           <details>
             <summary>How do I update?</summary>
-            <p>Download the new installer and run it over the old one. Every release has notes on GitHub saying what changed.</p>
+            <p>From v1.688.0 the standalone app checks for a new version each time it opens, downloads it and asks whether to update now or later. Update now installs it and opens the app again. You can also download the new installer and run it over the old one. Every release has notes on GitHub saying what changed.</p>
           </details>
         </div>
       </div>

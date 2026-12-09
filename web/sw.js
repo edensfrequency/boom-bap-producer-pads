@@ -1,4 +1,4 @@
-const CACHE_NAME = 'bbpp-site-v27'; // v27: v1.688.0 updater + retaken screenshots
+const CACHE_NAME = 'bbpp-site-v28'; // v28: landing page brought up to v1.688.0
 const APP_SHELL = [
   './',
   './index.html',
