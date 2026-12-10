@@ -12,8 +12,15 @@
 A console-style row of vertical channel strips — one per sound source in
 the plugin (every pad in the active bank's [grid
 size](../pads/pad-grid-and-browser.md), the bass, the synth and both
-turntable decks), plus the **Master** strip pinned first on the left and
-**Bus A** and **Bus B** beside it. Everything here is the same
+turntable decks), plus the **Master** strip and the buses.
+
+Since 1.699.0 the **Master** is pinned at the right edge: it stays on
+screen however far you scroll the console. The other strips are grouped
+by role -- Buses, Returns, Pads, Instruments, Decks and loops, Audio
+tracks -- with the group's name above it and a gap between groups. Click
+a strip to select it: the panel under the strips (Dock) is its
+inspector, showing its channel strip, its effects and where it goes
+("goes to the master" or a bus). Everything here is the same
 underlying parameters the PADS/BASS/TURNTABLE tabs already control, just
 laid out side by side for a whole-kit view instead of one source at a time.
 

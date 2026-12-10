@@ -9,6 +9,54 @@ Format follows [Keep a Changelog](https://keepachangelog.com/), versioning
 follows [Semantic Versioning](https://semver.org/).
 
 
+## [1.702.0] — 2026-12-10
+
+- DISCOVER: one Send to box picks where the previewed sound goes (selected pad, next empty pad or the turntable deck), then Send.
+
+## [1.701.0] — 2026-12-10
+
+- LOOPS: each track says whether it is empty, stopped, playing or recording; the rows line up across the four tracks; Wear, Reverb and Delay open with Tone controls.
+
+## [1.700.0] — 2026-12-10
+
+- PERFORM: each macro says what it moves; an armed macro (Assign on) is outlined and says so; a held effect says HELD until you let go.
+
+## [1.699.0] — 2026-12-10
+
+- MIXER: the Master stays pinned on the right while you scroll; the strips are grouped (Buses, Returns, Pads, Instruments, Decks and loops, Audio tracks); the panel under the strips says where the selected strip goes.
+
+## [1.698.0] — 2026-12-10
+
+- SYNTH: the oscillators, filter and envelopes stay on top; the rest (modulation, inserts, character, engine, LFOs) is one tab away below them. Every setting is kept when you switch tabs.
+
+## [1.697.0] — 2026-12-10
+
+- KEYS: the note tools (Quantize, Humanize, Notes, Voicing, Stamp, Note FX) are in one Transform menu, and Import / Export MIDI in one MIDI menu, so the part, tools and scale stand out.
+
+## [1.696.0] — 2026-12-10
+
+- ARRANGE: one toolbar row instead of two, so the tracks get more room. + Add now sits right above the track names, and + Automation sits with + MIDI track and + Audio track under the timeline.
+
+## [1.695.0] — 2026-12-10
+
+- SEQ: tidier. Bank, pattern and edit mode sit right above the steps; the selected pad's Nudge, Shift and swing (or a step's locks) sit under them; generating, pattern options and exporting are three menus in the top row. Nothing was removed -- everything is still in Ctrl+K.
+
+## [1.694.0] — 2026-12-10
+
+- ARRANGE: the picture above the header is gone, so the tracks get its height.
+
+## [1.693.0] — 2026-12-10
+
+- TURNTABLE: above the chop lane's mini pads, "Next chop: Bank A pad 5" says where the next chop lands, or "Bank A is full" when no pad is free.
+
+## [1.692.0] — 2026-12-10
+
+- Start screen: carry on where you left off is the big amber button. New song, the demo song and song templates sit together below it, and the dated versions are behind Earlier versions, asking before one opens.
+
+## [1.691.0] — 2026-12-10
+
+- View > Keyboard shows or hides the keyboard strip on the tab you're on; each tab remembers its own choice, and a hidden keyboard gives its height to the tab.
+
 ## [1.690.0] — 2026-12-09
 
 - MIXER: every Arrange audio track's strip is now a full strip, like the SYNTH strips: the channel strip (high-pass, EQ, compressor, character), fader boost, Reverb 1, Reverb 2 and delay sends, an output to the master or a bus, headphone cue, link groups, solo-safe, colour and a stereo meter. Heard live and in the song export, and saved with the project. Your existing projects sound the same.

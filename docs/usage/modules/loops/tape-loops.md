@@ -20,6 +20,11 @@ Tape Loop**, then pick the track.
 
 ## Playing
 
+Each track's header says what it is doing: **EMPTY**, **STOPPED**,
+**PLAYING**, **WAITING TO RECORD** or **RECORDING** (since 1.701.0). The
+controls line up across the four tracks: transport, then Sync with its
+length (**/2**, the beats, **x2**), then speed, then Reverse and Seam.
+
 Press **PLAY** on a track; press it again (**STOP**) to stop. Loops fade
 in and out over a few milliseconds, so they never click.
 
@@ -66,6 +71,10 @@ so the join is smooth. The loop gets that little bit shorter, which you
 won't hear in Sync. Leave it off for loops that were cut cleanly.
 
 ## The knobs
+
+**Vol** and **Pan** are always there. **Wear**, **Reverb** and **Delay**
+open with **Tone controls** at the top right, for all four tracks at once;
+closing them keeps their settings.
 
 | Knob | What it does |
 |---|---|

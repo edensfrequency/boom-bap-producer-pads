@@ -1,4 +1,4 @@
-const CACHE_NAME = 'bbpp-site-v30'; // v30: 1.690.0 page text and screenshots
+const CACHE_NAME = 'bbpp-site-v31'; // v31: 1.702.0 page text and screenshots
 const APP_SHELL = [
   './',
   './index.html',

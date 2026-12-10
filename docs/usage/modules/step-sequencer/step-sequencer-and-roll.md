@@ -16,6 +16,25 @@ SEQ tab. The whole beat in one grid: a row for every pad in the active
 bank (its number and name on the left), across the 16 steps of one bar of
 4/4, grouped by beat in shaded blocks of 4.
 
+**Where things are** (since 1.695.0):
+
+- **The top row** is for tasks: Copy, Paste and Humanize for the selected
+  pad, then three menus -- **Generate** (Generate..., Surprise me,
+  Euclidean, Randomize, Randomize keeping the beat, Ghost notes, Flip),
+  **Groove**, and **Pattern options** (Speed, Meter, Swing grid, Switch
+  patterns on the beat, whether the bass line and the KEYS synth part
+  switch with the patterns, Hide empty, Heat, and Save / Load in the
+  pattern library). **Export** is on the right, with the export length and
+  the three drag-out grips beside it.
+- **Right above the steps**: the bank (A-D) and the pattern (1-16) with
+  Duplicate and Fill, then the edit mode (Steps, Accent, Ratchet, Flam,
+  Locks), the bars and the bar shown, Follow, and the lane.
+- **Under the steps**: what you are editing. Normally that is the selected
+  pad -- its Nudge, Shift / Mirror / Invert, its own swing, its row length
+  and grid. In **Locks** mode it is the step you clicked, with its locks.
+
+Every button that moved into a menu is still in Ctrl+K under the same name.
+
 - **Click a pad's name** to select that pad. The tools that work on one
   pad (Copy / Paste, Humanize, Randomize, Clear Pattern, Nudge) use the
   selected pad; it's the same selection as on the PADS tab.
@@ -80,10 +99,9 @@ bank (its number and name on the left), across the 16 steps of one bar of
   tails wrap round to its start, so the file loops cleanly; a song's ring
   out at the end.
 - **Drag straight into your DAW.** The small dotted grips skip the save
-  dialog: drag the one beside **Export WAV** for the beat as audio (as
-  many bars as chosen), beside **Export Full Song** for the song (it
-  renders first, so give it a moment), and beside **Export MIDI** for the
-  pattern as MIDI. Drop it on a track. The file is named with the tempo
+  dialog. They sit beside **Export**, left to right: the beat as audio (as
+  many bars as chosen), the pattern as MIDI, and the song (it renders
+  first, so give it a moment). Drop it on a track. The file is named with the tempo
   and key ("Boom Bap Beat - 4 bars - 90 BPM - A Minor.wav"), so a DAW that
   reads tempos from names lines it up, and it's kept in **Music > Boom Bap
   Drag Out**, by date -- your DAW keeps pointing at it, so don't empty
@@ -94,7 +112,7 @@ bank (its number and name on the left), across the 16 steps of one bar of
   outside this plugin. More formats (SoundFont, DecentSampler, sliced WAV,
   an FL Studio pack) and kit import are on the PADS tab's **Kit...** button
   -- see [Kit import & export](../pads/kit-import-export.md).
-- **More...** (beside **Export Kit**):
+- **More...** (at the bottom of the **Export** menu):
   - **Stems**: one WAV per sound -- each loaded pad, the bass, the synth --
     with its own effects, sends and bus, for this pattern (the bars
     chosen) or the whole song, into a new folder. The master's effects and

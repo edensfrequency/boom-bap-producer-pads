@@ -22,7 +22,7 @@ below): it chops whatever's on the deck straight onto your pads.
 
 - **Load...** or **drag an audio file** onto the panel to load a sample
   onto the deck. A **video** works too: its soundtrack loads like any
-  record (also from DISCOVER's **Send to Deck**).
+  record (also from DISCOVER's **Send** with **To the turntable deck**).
 - **Click-drag the platter** to scratch: dragging clockwise plays forward,
   counter-clockwise reverses, and the pitch follows how fast you drag.
   Release to resume normal playback from wherever the scratch left off.
@@ -190,7 +190,9 @@ flowchart LR
   grey pads **outlined in gold** are chops of the record you had on
   before. Tap an **empty** pad to chop onto that exact pad at the
   playhead; tap any other pad to play it. **Right-click** a pad to clear
-  it (or to clear all the old chops at once).
+  it (or to clear all the old chops at once). Above it, **Next chop: Bank A
+  pad 5** says where the next chop goes; when every pad is taken it reads
+  **Bank A is full** in amber.
 - **Markers** — each chop is a numbered flag; the number is its pad.
   Click a flag to hear the pad, **drag** it to move the chop, or select
   it and press **Left/Right** to nudge it 10ms (hold **Shift** for 1ms).

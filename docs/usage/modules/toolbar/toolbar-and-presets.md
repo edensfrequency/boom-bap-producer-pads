@@ -194,6 +194,10 @@ grew. Both rows are visible on every tab.
   is also still freely resizable by dragging any edge or corner, and always
   keeps its proportions while you do. **Ctrl +** / **Ctrl -** step the size by
   5%, **Ctrl+0** goes back to the default.
+- **Keyboard** — in the **View** menu: shows or hides the keyboard strip at
+  the bottom of the window, for the tab you're on. Each tab remembers its own
+  choice (hide it on MIXER and ARRANGE, keep it on KEYS), and a hidden
+  keyboard gives its height to the tab. Every tab starts with it shown.
 - A small readout next to the size buttons shows **Bank X** at all times,
   and — while Arrangement Mode is on — the current section's name and its
   position in the timeline (e.g. "Bank A - Chorus (2/5)"), so you always

@@ -27,17 +27,17 @@ videos are only embedded, the way any website shows them.
 
 | File | What you'll learn |
 |---|---|
-| [discover-tab.md](discover-tab.md) | [Local Files](discover-tab.md#local-files) (watch folder, add files, search, shuffle, preview, Load to Pad, Send to Deck, using videos), [YouTube Crate](discover-tab.md#youtube-crate) (watch by URL, search via a proxy, tagging, filters, Up Next, favourites) and [Convert](discover-tab.md#convert) (batch audio/video to WAV, AIFF, FLAC or OGG) |
+| [discover-tab.md](discover-tab.md) | [Local Files](discover-tab.md#local-files) (watch folder, add files, search, shuffle, preview, Send to a pad or the deck, using videos), [YouTube Crate](discover-tab.md#youtube-crate) (watch by URL, search via a proxy, tagging, filters, Up Next, favourites) and [Convert](discover-tab.md#convert) (batch audio/video to WAV, AIFF, FLAC or OGG) |
 
 ## Questions this answers
 
 - *Can it download audio from YouTube?* No, by design. It only embeds the video.
 - *Why does YouTube search need a "proxy"?* Searching needs a Google key, and a key inside an installed program could be stolen. A small relay service keeps it safe. Watching by pasting a link works without one.
-- *How do I get a sound from my downloads onto a pad?* Set that folder as the Watch Folder, pick the file, and use **Load to Pad**.
-- *Can I sample a video?* Yes. A video's soundtrack loads onto a pad or the deck like any audio file (Load to Pad, Send to Empty Pad, Send to Deck), as long as Windows can play it.
+- *How do I get a sound from my downloads onto a pad?* Set that folder as the Watch Folder, pick the file, set **Send to** on the selected pad and press **Send**.
+- *Can I sample a video?* Yes. A video's soundtrack loads onto a pad or the deck like any audio file (with **Send**), as long as Windows can play it.
 - *How do I turn a folder of videos into WAV files?* **Convert** tab: Add Folder, pick WAV, press Convert. **Watch Output Folder** then shows the results in Local Files.
 
 ## Related guides
 
-- [Pad grid](../pads/README.md): where Load to Pad puts the sound
+- [Pad grid](../pads/README.md): where Send puts the sound
 - [Turntable → Deck Chop](../turntable/README.md): chop a whole record you found

@@ -176,6 +176,15 @@ effects or export it in a kit like any sample:
 
 ## The sections
 
+Since 1.698.0 the top two rows -- the oscillators and STACK, then FILTER,
+the envelopes and PLAY -- are always on screen. Under them, five tabs pick
+one more row: **Modulation** (mod matrix, Shape, Arp, Chord, Macros),
+**Inserts and output**, **Character** (Drift, Filter 2, Response, Layers,
+MPE, FM), **Engine and more** (Arp steps, Strum, Lo-fi, Vocoder, Engine,
+Glide, Scope) and **LFOs** (LFO 1-3, mod matrix 5-8, Warp). Switching tabs
+changes nothing about the sound; every setting is kept. Hover a tab to see
+what it holds. The sections below are described in their old row order.
+
 - **OSC 1, OSC 2, OSC 3**: each has a **Wave** (Sine, Triangle, Saw, Pulse,
   Noise, Wavetable), a **Level** (0 = off), **Octave**, **Semi** and
   **Fine** (cents). **Shape** is the pulse width for Pulse and the position

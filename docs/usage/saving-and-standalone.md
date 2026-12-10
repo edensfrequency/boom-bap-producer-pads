@@ -77,7 +77,9 @@ and report, and a plugin mustn't take that over.
 
 ## The start screen
 
-When the Standalone opens it offers to **carry on**, start a **new song**,
-open the **demo song**, start from a **song template** or go back to a
-**recent version**. What was there is kept as a version first. Untick
+When the Standalone opens it offers to **carry on where you left off** --
+the big amber button, the usual choice. Below it, start something new: a
+**new song**, the **demo song**, or a **song template**. **Earlier
+versions** opens a list of the last five saved versions; picking one asks
+before it opens, and what was there is kept as a version first. Untick
 **Show this when the app starts** to skip it.

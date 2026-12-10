@@ -14,8 +14,15 @@ Build a timeline out of your 4 kit banks (see [The pad grid & sample
 browser](../pads/pad-grid-and-browser.md) for what a bank is) — sections you can
 arrange into a song structure instead of switching banks by hand.
 
-- **+ Add** — adds a new section (4 bars, same bank as the last section
-  you added).
+The toolbar is one row: on the left Play (standalone), **Use as DAW** (or
+the DAW-timeline switch in a DAW), Follow, the grid, the time display and
+where the song is; on the right Undo / Redo, Scenes, Song, Export, the
+format switch, zoom and help. Everything that adds something sits next to
+the tracks: **+ Add** above the track names, and **+ Automation**,
+**+ MIDI track** and **+ Audio track** in the strip under the timeline.
+
+- **+ Add** (above the track names) — adds a new section (4 bars, same
+  bank as the last section you added).
 - **Double-click** a section, or right-click and choose **Rename...**,
   to give it a name (e.g. "Intro", "Chorus") — leave it blank to fall
   back to showing which bank it plays.
@@ -193,7 +200,7 @@ Under the sections are three lanes: **DRUMS**, **BASS** and **SYNTH**.
 Each cell shows what that section does with the part; click it to change
 it. **M** mutes a part for the whole song, **S** solos it.
 
-**+ Automation** adds a lane for a mixer level (the master, bass, synth,
+**+ Automation** (in the strip under the timeline) adds a lane for a mixer level (the master, bass, synth,
 a deck, a bus, a return, or a pad). Click to add a point, drag to move it,
 right-click to delete it. Or turn on **R**, play the song and move that
 level in the MIXER -- the lane records it.

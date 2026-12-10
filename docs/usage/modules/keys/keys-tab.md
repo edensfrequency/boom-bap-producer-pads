@@ -41,6 +41,9 @@ row is named. It's remembered for every project.
   **Left/Right** (a grid step), **Ctrl+A**, **Ctrl+D** (a copy of the
   selection straight after it), **Ctrl+Z** / **Ctrl+Y** (undo, redo -- or
   the **Undo** and **Redo** buttons), **Esc**.
+- **Transform** (since 1.697.0) holds the note tools that used to be a row
+  of buttons: Quantize, Humanize, Notes (legato, lengths, velocities and
+  more), Voicing, Stamp and Note FX. They work as described below.
 - **Quantize** moves the selected notes (or all of them) onto the grid. It
   asks **Strength** (how far: 100% right onto the grid, less keeps some
   feel) and **Window** (only notes this close to a grid line move -- lower
@@ -159,9 +162,9 @@ row is named. It's remembered for every project.
 - **Step in:** turn it on and each note you play goes in at the cursor, a
   16th long; let go and the cursor moves on a 16th (play a chord and it
   goes in together). The button shows the step it writes next.
-- **Import MIDI...** (or drop a .mid file) brings every note of a MIDI file
-  in, up to 8 bars; **Export MIDI...** and the drag handle next to it take
-  the part out to your DAW.
+- **MIDI > Import MIDI...** (or drop a .mid file) brings every note of a
+  MIDI file in, up to 8 bars; **MIDI > Export MIDI...** and the drag handle
+  next to the MIDI button take the part out to your DAW.
 - The sound is the SYNTH tab's: pick a preset there. **Export WAV**
   includes the part.
 
@@ -227,9 +230,9 @@ velocity shows in the lane underneath.
   sequencer — this is the *same* pattern data, just a pitch-and-length-aware
   view of it. Anything you place here also shows as "on" in the plain
   [step sequencer](../step-sequencer/step-sequencer-and-roll.md), and vice versa.
-- **Export MIDI...** — saves the selected pad's pattern as a standard
+- **MIDI > Export MIDI...** — saves the selected pad's pattern as a standard
   `.mid` file, so you can drag it into your DAW's own piano roll/playlist.
-- **Import MIDI...** (button, or just drag a `.mid` file onto the panel) —
+- **MIDI > Import MIDI...** (or just drag a `.mid` file onto the panel) —
   loads a `.mid` file's notes onto the selected pad's pattern, replacing
   whatever was there. Reads the file's own tempo resolution, so patterns
   exported from other software should import correctly too.

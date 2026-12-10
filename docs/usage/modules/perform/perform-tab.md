@@ -11,7 +11,11 @@ Four **MACRO** knobs, each moving up to eight controls at once.
 
 **To put a control on a macro:**
 
-1. Click that macro's **Assign** (it lights up).
+Under each macro's name a line says what it moves ("Moves Bass cutoff
++2 more", or "No destination yet"); its value is under the knob.
+
+1. Click that macro's **Assign**. The macro is **armed**: its card gets an
+   outline and the line reads "ARMED - MIDI Learn a knob to add it".
 2. Right-click any knob or switch anywhere in the plugin -- a pad's
    Cutoff, the reverb send, Swing, the bass volume -- and pick **MIDI
    Learn**. Instead of waiting for a MIDI knob, it joins the macro, and
@@ -48,7 +52,9 @@ Let go and the song comes back.
 ## Hold-to-apply effects
 
 Along the bottom: five buttons that act on the whole mix **only while you
-hold them**.
+hold them**. While one is held it lights and the line above the row reads
+**HELD: Stutter** (or whichever); let go and it is released, and the line
+goes back to the instruction.
 
 - **Stutter** catches the next 1/16 of the song and loops it until you
   let go.

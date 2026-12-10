@@ -65,14 +65,17 @@ videos the same way any website embeds one.
   its folder and previews it. **Play** replays/toggles the current
   selection (for video). With the list focused, the **arrow keys**
   audition the next/previous file.
-- **Load to Pad** (or double-click) puts the file on the selected pad;
-  **Send to Empty Pad** puts it on the first empty pad of the current
-  bank. The line under the buttons shows how it's going ("Loading ...
-  onto pad 3", then "Loaded ..."): a long video takes a few seconds.
-- **Send to Deck** loads it onto the turntable deck and switches to the
+- **Send to** is one box and one button: pick where the sound goes --
+  **To the selected pad**, **To the next empty pad** (the first empty pad
+  of the current bank) or **To the turntable deck** -- then press
+  **Send**. Double-click still puts the file on the selected pad. The
+  line under the button shows how it's going ("Loading ... onto pad 3",
+  then "Loaded ..."): a long video takes a few seconds. Ctrl+K still
+  finds Load to Pad, Send to Empty Pad and Send to Deck by name.
+- Sent to the deck, it switches to the
   TURNTABLE tab once it's there — ready to scratch, or to chop onto pads
   with [Deck Chop](../turntable/turntable-tab.md#deck-chop).
-- **Videos work too.** All three load a video's **soundtrack**, exactly
+- **Videos work too.** All three destinations load a video's **soundtrack**, exactly
   like an audio file: chop a music video, a live clip or a phone
   recording the same way you'd chop a record. A few things to know:
   - What plays is whatever Windows itself can decode: MP4 and MOV
@@ -117,8 +120,8 @@ them all at once.
 - **The timeline** under the preview: drag the bar to move through the
   clip, **-5s** / **+5s** to skip, **Play** to pause and carry on. **In**
   and **Out** mark a region (shaded on the bar): previews start at In and
-  stop at Out -- or go round with **Loop** on -- and **Load to Pad** /
-  **Send to Empty Pad** load just that part (the pad's start and end set
+  stop at Out -- or go round with **Loop** on -- and **Send** to a pad
+  loads just that part (the pad's start and end set
   to it). **Clear** forgets the region. Each clip remembers its own.
 - **Filters** (the row over the list): loops or one-shots, a BPM range,
   key and major / minor, sound, a minimum rating, **Unheard**. A filter
