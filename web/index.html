@@ -84,7 +84,7 @@
               <span>Play a beat</span>
             </button>
           </div>
-          <p class="hero-note">Pay what you want, $0 included. Latest release: <span data-release-version>v1.702.0</span>. <a href="#development">See what is in development</a>.</p>
+          <p class="hero-note">Pay what you want, $0 included. Latest release: <span data-release-version>v1.709.0</span>. <a href="#development">See what is in development</a>.</p>
         </div>
 
         <figure class="plugin-pads" aria-label="A playable 16-pad demo kit, drawn the way the plugin draws it">
@@ -286,16 +286,14 @@
     <section class="section" id="development">
       <div class="shell">
         <div class="section-head">
-          <h2>New in v1.702.0</h2>
-          <p>Every screen got a tidy-up: the main controls up front, the rest one click away. Nothing was removed.</p>
+          <h2>New in v1.709.0</h2>
+          <p>Three screens from the design review: the deck, the bass lane and the stem splitter.</p>
         </div>
         <ul>
-          <li><strong>Start screen.</strong> Carry on where you left off is the big button. New song, the demo song and templates sit below it; older versions are behind Earlier versions.</li>
-          <li><strong>SEQ and KEYS.</strong> Bank, pattern and edit mode sit right above the steps. Generating, pattern options and exporting are three menus; in KEYS the note tools are one Transform menu and Import / Export MIDI one MIDI menu.</li>
-          <li><strong>More room in ARRANGE.</strong> One toolbar row instead of two and no picture above the header, so the tracks get the height. + Add sits right above the track names.</li>
-          <li><strong>SYNTH and MIXER.</strong> The oscillators, filter and envelopes stay on top, the rest is one tab away. In MIXER the Master stays pinned on the right, strips are grouped (Buses, Returns, Pads, Instruments, Decks and loops, Audio tracks), and the panel below says where the selected strip goes.</li>
-          <li><strong>Clearer states.</strong> PERFORM macros say what they move, and ARMED and HELD are spelled out. LOOPS tracks say empty, stopped, playing or recording, with Wear, Reverb and Delay behind Tone controls. The chop lane says where the next chop lands.</li>
-          <li><strong>Simpler sending.</strong> DISCOVER has one Send to box (selected pad, next empty pad or the turntable deck) and a Send button. View &gt; Keyboard shows or hides the keyboard strip on each tab.</li>
+          <li><strong>TURNTABLE.</strong> The record's waveform sits right under the platter instead of in the panel on the right, and your hot cues are drawn on it, so you can see where each one falls in the track.</li>
+          <li><strong>BASS.</strong> The title strip above the note lane is gone, so the lane is taller, and the Octave buttons sit next to Sound instead of a row away.</li>
+          <li><strong>CLAP.</strong> Fixed the plugin breaking a CLAP rule when a program change, a mapped MIDI control or SHIFT+SYNC moved a parameter while audio was running. Nothing changes in how any of them behave.</li>
+          <li><strong>STEMS.</strong> Until you pick a pad that has a sample on it, the panel on the right just tells you to pick one, instead of showing split and export controls that cannot do anything yet.</li>
         </ul>
       </div>
     </section>
@@ -310,16 +308,16 @@
         <div class="changelog">
           <h3>What changed lately</h3>
           <ol class="release-list" id="releaseList">
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#17090--2026-12-11"><b>v1.709.0</b><span>CLAP: fixed the plugin breaking a CLAP rule when a program change, a mapped MIDI control or SHIFT+SYNC moved a parameter while audio was running.</span><time datetime="2026-12-11">11 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#17080--2026-12-11"><b>v1.708.0</b><span>STEMS: until you pick a pad that has a sample on it, the panel on the right just tells you to pick one, instead of showing split and export controls that cannot do anything yet.</span><time datetime="2026-12-11">11 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#17070--2026-12-11"><b>v1.707.0</b><span>PADS: the pad bank uses the full width of its column again.</span><time datetime="2026-12-11">11 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#17060--2026-12-11"><b>v1.706.0</b><span>PADS: the pad bank is now square and centred, so pads stay square instead of stretching wide when the window is wide or the sample browser is closed.</span><time datetime="2026-12-11">11 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#17050--2026-12-11"><b>v1.705.0</b><span>BASS: the title strip above the note lane is gone, so the lane itself is taller, and the Octave buttons now sit next to Sound instead of a row away.</span><time datetime="2026-12-11">11 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#17040--2026-12-11"><b>v1.704.0</b><span>TURNTABLE: the record&#x27;s waveform now sits right under the platter instead of in the panel on the right, and your hot cues are drawn on it, so you can see where every cue sits in the track.</span><time datetime="2026-12-11">11 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#17030--2026-12-11"><b>v1.703.0</b><span>MY KIT: if a different copy of My Kit is already running on your computer, the tab now tells you which folder it came from instead of quietly showing that copy&#x27;s library and settings.</span><time datetime="2026-12-11">11 Dec</time></a></li>
             <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#17020--2026-12-10"><b>v1.702.0</b><span>DISCOVER: one Send to box picks where the previewed sound goes (selected pad, next empty pad or the turntable deck), then Send.</span><time datetime="2026-12-10">10 Dec</time></a></li>
             <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#17010--2026-12-10"><b>v1.701.0</b><span>LOOPS: each track says whether it is empty, stopped, playing or recording; the rows line up across the four tracks; Wear, Reverb and Delay open with Tone controls.</span><time datetime="2026-12-10">10 Dec</time></a></li>
             <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#17000--2026-12-10"><b>v1.700.0</b><span>PERFORM: each macro says what it moves; an armed macro (Assign on) is outlined and says so; a held effect says HELD until you let go.</span><time datetime="2026-12-10">10 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#16990--2026-12-10"><b>v1.699.0</b><span>MIXER: the Master stays pinned on the right while you scroll; the strips are grouped (Buses, Returns, Pads, Instruments, Decks and loops, Audio tracks); the panel under the strips says where the selected strip goes.</span><time datetime="2026-12-10">10 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#16980--2026-12-10"><b>v1.698.0</b><span>SYNTH: the oscillators, filter and envelopes stay on top; the rest (modulation, inserts, character, engine, LFOs) is one tab away below them.</span><time datetime="2026-12-10">10 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#16970--2026-12-10"><b>v1.697.0</b><span>KEYS: the note tools (Quantize, Humanize, Notes, Voicing, Stamp, Note FX) are in one Transform menu, and Import / Export MIDI in one MIDI menu, so the part, tools and scale stand out.</span><time datetime="2026-12-10">10 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#16960--2026-12-10"><b>v1.696.0</b><span>ARRANGE: one toolbar row instead of two, so the tracks get more room. + Add now sits right above the track names, and + Automation sits with + MIDI track and + Audio track under the timeline.</span><time datetime="2026-12-10">10 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#16950--2026-12-10"><b>v1.695.0</b><span>SEQ: tidier.</span><time datetime="2026-12-10">10 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#16940--2026-12-10"><b>v1.694.0</b><span>ARRANGE: the picture above the header is gone, so the tracks get its height.</span><time datetime="2026-12-10">10 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#16930--2026-12-10"><b>v1.693.0</b><span>TURNTABLE: above the chop lane&#x27;s mini pads, &quot;Next chop: Bank A pad 5&quot; says where the next chop lands, or &quot;Bank A is full&quot; when no pad is free.</span><time datetime="2026-12-10">10 Dec</time></a></li>
           </ol>
           <p><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md">Full changelog</a></p>
         </div>
@@ -353,7 +351,7 @@
           <p class="price-help" id="priceHelp">Minimum $0. Any amount gets the same download.</p>
           <button class="button button-ink button-wide button-large" type="submit" id="buyButton">Download free</button>
           <p class="buy-note" id="buyNote" role="status" aria-live="polite"></p>
-          <p class="release-line"><span data-release-version>v1.702.0</span>, released <span data-release-date>10 December 2026</span>, <span data-release-size>Windows installer</span>. <a href="https://github.com/edensfrequency/boom-bap-producer-pads/releases">All releases and notes</a></p>
+          <p class="release-line"><span data-release-version>v1.709.0</span>, released <span data-release-date>11 December 2026</span>, <span data-release-size>Windows installer</span>. <a href="https://github.com/edensfrequency/boom-bap-producer-pads/releases">All releases and notes</a></p>
         </form>
       </div>
     </section>

@@ -5,6 +5,34 @@ Format follows [Keep a Changelog](https://keepachangelog.com/), versioning
 follows [Semantic Versioning](https://semver.org/).
 
 
+## [1.709.0] — 2026-12-11
+
+- CLAP: fixed the plugin breaking a CLAP rule when a program change, a mapped MIDI control or SHIFT+SYNC moved a parameter while audio was running. Nothing changes in how any of them behave.
+
+## [1.708.0] — 2026-12-11
+
+- STEMS: until you pick a pad that has a sample on it, the panel on the right just tells you to pick one, instead of showing split and export controls that cannot do anything yet.
+
+## [1.707.0] — 2026-12-11
+
+- PADS: the pad bank uses the full width of its column again. The change in v1.706.0 left empty space on either side of the pads.
+
+## [1.706.0] — 2026-12-11
+
+- PADS: the pad bank is now square and centred, so pads stay square instead of stretching wide when the window is wide or the sample browser is closed.
+
+## [1.705.0] — 2026-12-11
+
+- BASS: the title strip above the note lane is gone, so the lane itself is taller, and the Octave buttons now sit next to Sound instead of a row away.
+
+## [1.704.0] — 2026-12-11
+
+- TURNTABLE: the record's waveform now sits right under the platter instead of in the panel on the right, and your hot cues are drawn on it, so you can see where every cue sits in the track.
+
+## [1.703.0] — 2026-12-11
+
+- MY KIT: if a different copy of My Kit is already running on your computer, the tab now tells you which folder it came from instead of quietly showing that copy's library and settings.
+
 ## [1.702.0] — 2026-12-10
 
 - DISCOVER: one Send to box picks where the previewed sound goes (selected pad, next empty pad or the turntable deck), then Send.
