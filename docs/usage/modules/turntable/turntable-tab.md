@@ -173,7 +173,10 @@ flowchart LR
   stems, a chop at the start of every vocal line (short breaths don't
   split a line; blips are skipped), so each phrase is a pad -- *Every hit*, *Only the big hits*, *Every bar*, *Every beat* (from the
   record's tempo, settling onto its real hits), *8* or *16 chops* (strong
-  phrase starts, on the beat first), or *8 random chops*. One Ctrl+Z
+  phrase starts, on the beat first), *8 random chops*, or *Where it goes
+  quiet* -- one chop per run of sound, cutting where the record falls
+  silent rather than on a grid, and nothing at all if it finds no gap
+  long enough. One Ctrl+Z
   takes the whole lot back. These are the same slice modes as the
   Sample Editor's [Slice](../sample-editor/sample-editor.md#slice) row.
   **Into the next empty bank** has the same choices, but chops into a

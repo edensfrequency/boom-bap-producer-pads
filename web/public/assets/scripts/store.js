@@ -6,6 +6,16 @@
    above $0 opens that page instead, with the amount added where the store
    accepts one. $0 always goes straight to the download. */
 (() => {
+  // A fetch that gives up, so a request that never answers does not leave the
+  // page saying it is still loading. Each call gets its own timer; nothing
+  // here shares a deadline with anything else.
+  const fetchSoon = (url, options, ms) => {
+    const stop = new AbortController();
+    const timer = setTimeout(() => stop.abort(), ms || 8000);
+    return fetch(url, Object.assign({ signal: stop.signal }, options || {}))
+      .finally(() => clearTimeout(timer));
+  };
+
   'use strict';
 
   const STORE_URL = ''; // TODO: the pay-what-you-want product link, when there is one
@@ -70,7 +80,8 @@
   // The latest release: its version, date, and the installer's own link and
   // size, so the button downloads directly. Falls back to the releases page.
   const fill = (attr, text) => document.querySelectorAll('[' + attr + ']').forEach((el) => { el.textContent = text; });
-  fetch('https://api.github.com/repos/' + REPO + '/releases/latest', { headers: { Accept: 'application/vnd.github+json' } })
+  fetchSoon('https://api.github.com/repos/' + REPO + '/releases/latest',
+            { headers: { Accept: 'application/vnd.github+json' } })
     .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
     .then((rel) => {
       if (rel.tag_name) fill('data-release-version', rel.tag_name);

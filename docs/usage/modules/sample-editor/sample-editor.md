@@ -38,6 +38,7 @@ the rest go on the pads after it. **Undo** puts it back.
 | **Beat grid** | slice length: 1 bar, 1/2 bar, 1 beat, 1/8, 1/16 | Cuts on the beat, from the sample's detected tempo, lined up with its first hit. Each line settles onto a hit that's close by, so a played loop still cuts on its real hits. |
 | **Find chops** | how many chops (2-32) | Picks strong hits that start a phrase (on the beat, especially the one) and makes a chop from each to the next, at most two bars long. The quick way to pull the best parts out of a loop. |
 | **Random** | how many slices | Cuts at random points (nudged onto nearby hits). Press again for a different set. |
+| **Split at silence** | how long a gap counts, 20-1000 ms | Cuts where the sound stops instead of on a grid. Each slice is one run of sound, from where it starts to where it ends; the quiet between them belongs to no slice. For a take of separate hits or spoken words, or a sample with space around each phrase. |
 
 - If there are more slices than pads left, the rest are skipped and a
   message by the Slice button says how many. Pick a bigger Grid Size, or
@@ -45,6 +46,11 @@ the rest go on the pads after it. **Undo** puts it back.
 - **Beat grid** needs a tempo. If none was detected in the sample, it
   estimates one from the region, and failing that uses your project's
   tempo (the message says so).
+- **Split at silence** is the one mode whose slices do not run into each
+  other. If it finds no gap long enough -- a sample with no silence in it,
+  or the gap set longer than any gap in it -- it says there is nothing to
+  cut rather than handing back one slice of everything. Quiet means under
+  about -48 dBFS; a hissy recording may need a longer gap to work with.
 - Cuts are placed a hair before each hit so the attack is never shaved
   off, and every slice fades in and out over a millisecond or so at the
   points where it was cut — no clicks, even cutting through a held note.
@@ -89,6 +95,14 @@ the rest go on the pads after it. **Undo** puts it back.
     the region).
   - **Gain +3 dB / -3 dB**, **Remove DC offset**, and **Crop to the
     region** (keeps only what's between the trim handles).
+  - **Normalize the region** brings it up to just under full scale. The
+    region's own peak sets the gain and the whole sample moves by it, so a
+    chop keeps its level against the sound either side of it instead of
+    suddenly standing proud of it. If the loudest part of the sample is
+    *outside* the region, the whole sample comes up to the ceiling instead
+    and the region lands under it -- quieter than you asked for, but never
+    pushed into distortion. Crop to the region first if you want the
+    region itself at the ceiling. Silence is left as it is.
   - **Loop seam** shows where a looping pad wraps round: the region's
     end on the left, its start on the right, zoomed in (**+** / **-**).
     A clean loop's waveform runs straight across the middle line. Drag

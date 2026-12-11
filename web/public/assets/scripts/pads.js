@@ -8,6 +8,16 @@
    - closed hat chokes open hat, the way a real hi-hat channel does
    - the meters are driven by the actual output, not faked with a timer */
 (() => {
+  // A fetch that gives up, so a request that never answers does not leave the
+  // page saying it is still loading. Each call gets its own timer; nothing
+  // here shares a deadline with anything else.
+  const fetchSoon = (url, options, ms) => {
+    const stop = new AbortController();
+    const timer = setTimeout(() => stop.abort(), ms || 8000);
+    return fetch(url, Object.assign({ signal: stop.signal }, options || {}))
+      .finally(() => clearTimeout(timer));
+  };
+
   'use strict';
 
   // pad number -> [sample id, label, choke group]
@@ -181,7 +191,7 @@
     setStatus('Loading kit…');
     const ids = [...new Set(Object.values(KIT).map((k) => k[0]))];
     loading = Promise.all(ids.map((id) =>
-      fetch(BASE + id + '.wav?v=' + KIT_VERSION)
+      fetchSoon(BASE + id + '.wav?v=' + KIT_VERSION)
         .then((r) => { if (!r.ok) throw new Error(r.status); return r.arrayBuffer(); })
         .then((buf) => new Promise((res, rej) => ensureCtx().decodeAudioData(buf, res, rej)))
         .then((audio) => { buffers.set(id, audio); peaks.set(id, computePeaks(audio, 32)); })

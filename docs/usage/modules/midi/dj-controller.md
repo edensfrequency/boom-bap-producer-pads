@@ -36,9 +36,10 @@ start with it off. The setting belongs to the profile, not to the DAW project.
 ## Shaping a knob or fader
 
 Pick a control in the list and the row of settings under it works on that
-one. They only apply to absolute knobs and faders -- a jog wheel, a note
-button or a relative encoder has nothing to shape, so they switch off for
-those.
+one. Invert, Minimum, Maximum, Curve, Dead zone and Smoothing only apply to
+absolute knobs and faders -- a jog wheel, a note button or an endless
+encoder has nothing to shape, so they switch off for those. **Layer**
+applies to every kind of control.
 
 - **Invert** flips it: full up reads as the bottom.
 - **Minimum** and **Maximum** are where the bottom and top of its travel
@@ -83,10 +84,110 @@ seems dead is usually one that is still waiting.
   out -- `MIDI34*;!*Through*` takes the controller but never its MIDI
   through port. Separate terms with `;`. A plain name still has to match
   exactly, ignoring case.
+- **Follow a built-in** keeps your changes on top of a built-in
+    controller instead of freezing a copy of it -- see
+    [Changing a built-in without freezing it](#changing-a-built-in-without-freezing-it).
 - **Reload** reads the controller again from its file, for when you have
   edited that file by hand. If the file has gone or cannot be read it says
   so and keeps the controller that is live, so a typo cannot leave you
   with no mapping in the middle of a session.
+
+## Layers: the same knobs doing more than one job
+
+A controller runs out of knobs long before the plugin runs out of things
+to turn. Layers give you four sets of jobs for the same hardware.
+
+- Each mapping has a **Layer** of its own: **Every layer**, or Layer 1 to
+  Layer 4. Leave it on Every layer and that control works wherever you
+  are -- which is what every mapping you made before this does, so nothing
+  you already have changes.
+- Two mappings on *different* layers may share the same MIDI message. That
+  is the point: one knob, four jobs. The list only marks a **(clash)**
+  when two of them could answer the same message at the same time, so a
+  Layer 2 mapping and a Layer 3 mapping on one knob is fine, while an
+  Every layer mapping and a Layer 2 mapping on it is not.
+- Teach a control the job **Select layer** and it switches to one layer --
+  the layer it picks is its number in the mapping list, so **Select layer
+  1** through **Select layer 4**. A button held down works like a Shift
+  key only if your controller sends a note off when you let go; most
+  "shift" buttons send a plain press, which switches and stays.
+- **Next layer** steps through all four and wraps around, for a controller
+  with one spare button rather than four.
+- The setup window shows which layer is live under the settings, so you
+  can see where you are without guessing.
+
+Which layer is live is not saved with your project: every time the plugin
+opens you are on Layer 1. Choosing another controller puts you back on
+Layer 1 too.
+
+## Changing pad bank from the controller
+
+Teach a button **Next bank** or **Previous bank** and it steps through the
+four pad banks, wrapping around at the ends -- the same banks as the A/B/C/D
+buttons on screen, which move with it. Handy with [Layers](#layers-the-same-knobs-doing-more-than-one-job):
+a Shift layer can turn your transport buttons into bank buttons.
+
+## Endless encoders, on anything
+
+An endless encoder has no ends: it sends "a bit more" or "a bit less"
+instead of a position. The deck's jog wheel has always understood that;
+now any mapping can.
+
+Pick the mapping and set **How the control counts**:
+
+- **Absolute (a position)** is the default and is what a normal knob or
+  fader is. Nothing changes until you pick something else.
+- **Two's complement**, **Signed bit** and **Offset (64 = still)** are the
+  three ways encoders report a turn. Which one yours uses is in its
+  manual, or try them: the right one moves the setting smoothly in the
+  direction you are turning, and a wrong one jumps about or runs the wrong
+  way.
+
+An encoder moves the setting from wherever it already is, so there is no
+jump when you start turning -- which also means Soft takeover, Minimum,
+Maximum, Curve and Dead zone have nothing to do and are ignored for it.
+One detent is about 1% of the setting.
+
+Three kinds of mapping stay absolute whatever you set here, because the
+plugin cannot read their current value back to nudge it: the **Mod** and
+**Grain** knobs, an **insert's power switch**, and a **loop layer**. A
+normal knob or fader is the answer for those.
+
+## One channel, or all sixteen
+
+A MIDI learn mapping has answered every channel until now, which is right
+for one controller on its own cable. With two controllers sending the same
+CC numbers, it isn't.
+
+- Turn on **Remember the channel** in the MIDI learn window and anything
+  you learn from then on answers only the channel it arrived on.
+- The **...** button on a mapping's row sets its channel after the fact:
+  **Any channel**, or 1 to 16. Each row shows what it is set to, as in
+  `CC 20 ch 3 (encoder) -> Swing`.
+- Mappings you already had stay on Any channel. Nothing you taught the
+  plugin before changes until you change it.
+
+A mapping you made by hand now also beats a built-in controller that was
+matched to your hardware automatically: if both want the same CC, yours
+wins, and only yours happens.
+
+## Changing a built-in without freezing it
+
+Teach a built-in controller something different and save it, and only the
+controls you actually changed are saved. Everything else keeps coming from
+the built-in, so when the built-in gains a fix or a new button, you get it
+-- instead of being stuck with a copy of how it looked the day you saved
+it.
+
+- **Follow (the built-in's name)** in the setup window is the switch. It turns on by
+  itself for a controller that came from a built-in, and is available for
+  any controller whose name or MIDI device matches one.
+- Switch it off for a controller that should stand on its own: everything
+  it has is then saved as its own, and later changes to the built-in leave
+  it alone.
+- One thing Follow cannot do: a control you **clear** comes back from the
+  built-in next time the controller loads, because an empty mapping is
+  nothing to override with. To drop a control for good, switch Follow off.
 
 ## Controllers that work straight away
 
@@ -238,6 +339,9 @@ like a hand on the vinyl. (There's no turn to measure for a knob.)
 | Pads 1-16 | Play the pads exactly as a pad controller would. Velocity-sensitive pads play soft and loud, and Live Pad Quantize, Tap Pads and recording into the pattern all apply. |
 | Tape Loop 1-4 Play | Starts or stops that track on the [LOOPS tab](../loops/tape-loops.md). Its light is on while the track plays. |
 | Tape Loop 1-4 volume | That track's Vol, from silent to full on a knob or fader. |
+| Select layer 1-4 | Switches to that layer of mappings -- see [Layers](#layers-the-same-knobs-doing-more-than-one-job). |
+| Next layer | Steps to the next layer and wraps around after the fourth. |
+| Next bank, Previous bank | Steps through the four pad banks, wrapping around at the ends. |
 
 The on-screen controls follow your hardware, and your DAW can record the
 fader and knob moves as automation.

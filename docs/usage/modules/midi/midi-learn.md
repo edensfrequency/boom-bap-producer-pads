@@ -28,3 +28,25 @@ DAW's automation list, or bind them here with MIDI Learn.
 binding across the whole plugin — every learned knob and toggle, on every
 tab — so you can review or clear a mapping without hunting down whichever
 control it's attached to.
+
+Each row reads like `CC 20 ch 3 (encoder) -> Swing`, and the **...** button
+on it sets two things about the hardware:
+
+- **Channel** — **Any channel** (how MIDI Learn has always worked, and
+  what every binding you already have stays on), or 1 to 16. Worth setting
+  when two controllers send the same CC numbers down the same cable.
+  **Remember the channel**, the switch at the top of the window, makes
+  anything you learn from then on answer only the channel it came in on.
+- **How the control counts** — **Absolute (a position)** for a normal knob
+  or fader, or one of the three endless-encoder kinds (**two's
+  complement**, **signed bit**, **offset where 64 is still**; your
+  encoder's manual says which, or try them). An encoder moves the setting
+  from where it already is, so there is no jump when you start turning.
+  The **Mod** and **Grain** knobs, an insert's power switch and a loop
+  layer stay absolute whatever you pick here -- their value cannot be read
+  back to nudge it.
+
+A binding you make here now also beats a [built-in DJ controller
+layout](dj-controller.md#controllers-that-work-straight-away) that was
+matched to your hardware automatically: if both want the same CC, yours is
+the one that happens.

@@ -5,6 +5,88 @@ Format follows [Keep a Changelog](https://keepachangelog.com/), versioning
 follows [Semantic Versioning](https://semver.org/).
 
 
+## [1.731.0] — 2026-12-11
+
+### Added
+- SAMPLE EDITOR: Normalize the region, in the Process menu. The region's own
+  peak sets the gain and the whole sample moves by it, so a chop keeps its
+  level against the sound either side of it. If the loudest part of the sample
+  is outside the region, the whole sample comes up to the ceiling instead and
+  the region stays under it -- nothing is ever pushed into distortion.
+  Silence is left alone.
+
+## [1.730.0] — 2026-12-11
+
+### Added
+- CHOP: Split at silence, a new slice mode. Each slice is one run of sound,
+  from where it starts to where it stops; the quiet between phrases belongs
+  to no slice. The slider sets how long a gap has to be to separate two
+  slices. On the deck, the Auto menu's "Where it goes quiet" does the same.
+
+## [1.729.0] — 2026-12-11
+
+### Fixed
+- WEBSITE: the demo kit, the latest-release lookup and the radio catalogue
+  each give up after 8 seconds instead of leaving the page saying it is still
+  loading, and the radio no longer tries to read an error page as a
+  catalogue.
+
+## [1.728.0] — 2026-12-11
+
+### Changed
+- Internal: the engine tests now write a fixture for every audio format the
+  plugin registers, read it back and print what each one actually does, so
+  format support is measured by the build rather than described. Formats that
+  only decode (MP3, MP4, WMA) are reported as untested rather than passed.
+
+## [1.727.0] — 2026-12-11
+
+### Added
+- CONTROLLER: "Follow the built-in". Change one control of a built-in
+  controller and only that change is saved -- every other control still comes
+  from the built-in, so a later fix to it reaches you. Switch it off for a
+  controller that should stand on its own. (A control you CLEAR comes back
+  from the built-in; switch Follow off to drop one for good.)
+
+## [1.726.0] — 2026-12-11
+
+### Added
+- CONTROLLER: two buttons for the pad banks. Learn Next pad bank and
+  Previous pad bank and the controller steps through the four banks, wrapping
+  around, switching at the next bar like any other bank change.
+
+## [1.725.0] — 2026-12-11
+
+### Added
+- CONTROLLER: control layers. Each mapping can belong to every layer (as
+  before) or to one of four, and a Layer button -- or Next layer -- on the
+  controller chooses which is live, so the same knob can do four jobs. Two
+  layers may share a MIDI message without it counting as a clash; the setup
+  window names the layer on each row and shows which layer is live.
+
+## [1.724.0] — 2026-12-11
+
+### Changed
+- MIDI: a MIDI Learn link you made by hand now wins over the automatically
+  matched controller profile on the same CC. The profile is a guess about
+  your hardware; the link is an instruction.
+
+## [1.723.0] — 2026-12-11
+
+### Added
+- MIDI: an endless encoder can drive any MIDI-learned control. Pick how the
+  encoder counts for that CC in the MIDI Map window and it nudges the
+  parameter from where it is instead of jumping to its counter. Mod and Grain
+  knobs, insert power and loop layers stay absolute-only.
+
+## [1.722.0] — 2026-12-11
+
+### Added
+- MIDI: a MIDI Learn mapping can answer one MIDI channel instead of all 16.
+  Switch on "Remember the channel" in the MIDI Map window before you learn,
+  or set the channel on a row afterwards. Off by default, and mappings you
+  already made keep answering every channel.
+
 ## [1.721.0] — 2026-12-11
 
 ### Added

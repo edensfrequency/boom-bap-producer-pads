@@ -9,7 +9,22 @@
   const title = card.querySelector('[data-radio-title]');
   const detail = card.querySelector('[data-radio-detail]');
 
-  fetch('public/radio/catalog.json').then((response) => response.json()).then((catalog) => {
+  // A fetch that gives up, so a request that never answers does not leave the
+  // page saying it is still loading. Each call gets its own timer; nothing
+  // here shares a deadline with anything else.
+  const fetchSoon = (url, options, ms) => {
+    const stop = new AbortController();
+    const timer = setTimeout(() => stop.abort(), ms || 8000);
+    return fetch(url, Object.assign({ signal: stop.signal }, options || {}))
+      .finally(() => clearTimeout(timer));
+  };
+
+  fetchSoon('public/radio/catalog.json')
+    .then((response) => {
+      if (!response.ok) throw new Error(response.status); // an error page is not a catalogue
+      return response.json();
+    })
+    .then((catalog) => {
     const tracks = Array.isArray(catalog.tracks) ? catalog.tracks : [];
     if (!tracks.length) {
       status.textContent = 'Station setup';
@@ -29,5 +44,6 @@
     } else {
       status.textContent = 'Awaiting stream';
     }
-  }).catch(() => { status.textContent = 'Station setup'; });
+    })
+    .catch(() => { status.textContent = 'Station setup'; });
 })();
