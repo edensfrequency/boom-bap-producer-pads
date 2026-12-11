@@ -33,6 +33,61 @@ Tape Loop volumes, including paired 14-bit faders. It does not change ordinary
 should move the value immediately, including motor faders. Older saved profiles
 start with it off. The setting belongs to the profile, not to the DAW project.
 
+## Shaping a knob or fader
+
+Pick a control in the list and the row of settings under it works on that
+one. They only apply to absolute knobs and faders -- a jog wheel, a note
+button or a relative encoder has nothing to shape, so they switch off for
+those.
+
+- **Invert** flips it: full up reads as the bottom.
+- **Minimum** and **Maximum** are where the bottom and top of its travel
+  land on the setting, as a percentage. A filter knob set 20-80% never
+  fully closes or opens.
+- **Curve** is how the travel reads across that range. **Linear** is
+  straight. **Logarithmic** gives fine control at the bottom, the way a
+  volume fader works. **Exponential** gives fine control at the top.
+  **Switch** makes a spare knob an on/off: below half way is the bottom of
+  the range, half way and up is the top.
+- **Dead zone** throws away that much of each end of the travel, up to
+  40%. For a fader that stops at 3 and 124 instead of 0 and 127: a small
+  dead zone lets it reach both ends of the setting again.
+- **Smoothing** is how long the setting takes to follow the control, up to
+  200 ms. A knob that sends only 128 steps across a wide range steps
+  audibly, and cheap faders jitter while held still; a few milliseconds
+  hides both. It still lands exactly on each end. Too much feels slow.
+
+The list itself shows three things per row: the control, the MIDI message
+it answers, and what the mapping does to the values ("inverted,
+Logarithmic, 10-60%, dead 8%, 35 ms"). If two controls were learned onto
+the same message, that message shows in red marked **(clash)** on both
+rows -- only one of them can get it, so re-learn one.
+
+With **Soft takeover** on, the line under the settings says what it is
+doing to the selected control: waiting for it to reach the value on
+screen, through and following, or nothing heard from it yet. A knob that
+seems dead is usually one that is still waiting.
+
+## Taking a controller to another machine
+
+- **Export** writes the controller you have open to a file you choose.
+  **Import** reads one back -- your own from another machine, or one
+  somebody with the same hardware sent you. An imported controller whose
+  name clashes with one you already have comes in as "name (imported)"
+  rather than replacing yours, and a file that is not a controller is
+  refused with the reason.
+- **MIDI device** is which MIDI port this controller is, so the Standalone
+  picks it up by itself. It can be a pattern: `MIDI34*` takes any port
+  whose name starts that way (Windows renames a port for a second copy, a
+  different USB socket or a hub), and a term starting with `!` leaves one
+  out -- `MIDI34*;!*Through*` takes the controller but never its MIDI
+  through port. Separate terms with `;`. A plain name still has to match
+  exactly, ignoring case.
+- **Reload** reads the controller again from its file, for when you have
+  edited that file by hand. If the file has gone or cannot be read it says
+  so and keeps the controller that is live, so a typo cannot leave you
+  with no mapping in the middle of a session.
+
 ## Controllers that work straight away
 
 Some controllers need no teaching at all. Plug one in and open the

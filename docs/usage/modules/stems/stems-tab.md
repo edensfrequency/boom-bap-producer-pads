@@ -169,6 +169,13 @@ its own waveform once it's been split:
   the bass stem onto the key's root on its own. The fitted stems are new
   files (the originals stay) and go onto empty pads, as one stack or each
   on its own.
+- **The model** (above the split buttons): only there if you have put a
+  second model in the AI folder yourself. The plugin downloads and uses one
+  model; if you drop another HT-Demucs-shaped `.onnx` file in beside it,
+  a list appears and you can pick which one splits. Each model's stems are
+  kept apart, so switching splits again rather than handing you the other
+  model's work. We do not supply, check or recommend any other model --
+  whatever you put there is yours.
 - **Stem cache...**: the AI split (here and on the decks) keeps every
   record's stems so it never splits the same file twice -- about 40 MB a
   minute of music. The list shows each record, when it was last used and

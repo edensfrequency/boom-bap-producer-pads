@@ -15,6 +15,15 @@ state (project/preset), same as everything else.
 
 ![MIDI Map](../../../../assets/screen-shots/midi-map.png)
 
+## Four controls over the whole kit
+
+**Kit Volume**, **Kit Pan**, **Kit Tune** and **Kit Decay** move every pad
+at once. They offset what the pads play at rather than rewriting each
+pad's own settings, so putting one back to the middle leaves the kit
+exactly as it was and the pad sliders keep showing each pad's own value.
+They have no knobs of their own in the plugin yet: reach them from your
+DAW's automation list, or bind them here with MIDI Learn.
+
 **MIDI Map** (toolbar button) opens a single popup listing every active
 binding across the whole plugin — every learned knob and toggle, on every
 tab — so you can review or clear a mapping without hunting down whichever

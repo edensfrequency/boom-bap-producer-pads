@@ -53,6 +53,11 @@ Drag audio or video from Windows Explorer (or your DAW's browser) onto:
   order), send it to the deck, add it to the DISCOVER crate, or **match the
   project tempo to it** (sets the tempo from the file's detected BPM).
 
+A file whose name does not say what it is -- the wrong extension, or none
+at all -- can still be dropped: what matters is what the file actually
+turns out to be when it is read. Browsing your sample folders still
+goes by extension, which is what keeps a big library quick to list.
+
 ## The pad grid
 
 16 pads. By default they're laid out bottom-left to top-right (pad 1

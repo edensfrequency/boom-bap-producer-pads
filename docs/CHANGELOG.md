@@ -9,6 +9,104 @@ Format follows [Keep a Changelog](https://keepachangelog.com/), versioning
 follows [Semantic Versioning](https://semver.org/).
 
 
+## [1.721.0] — 2026-12-11
+
+### Added
+- A sample with the wrong extension, or no extension at all, can now be
+  dropped onto a pad, a deck, the sample editor or the bass lane: the drop is
+  taken on what the file actually is. Sample-folder browsing still goes by
+  extension, which is what keeps scanning a big library fast.
+
+## [1.720.0] — 2026-12-11
+
+### Added
+- Loading a file now falls back to its content when its name does not help:
+  a file with no extension, an extension nothing claims, or a WAV holding a
+  codec that the WAV reader cannot decode. Files that were already loading are
+  unaffected, and a file that is not audio is still refused.
+
+## [1.719.0] — 2026-12-11
+
+### Added
+- CONTROLLER: Reload, for a profile file you edited by hand. If the file is
+  missing or broken it says so and keeps the controller that is live, rather
+  than leaving you with no mapping mid-session.
+
+## [1.718.0] — 2026-12-11
+
+### Added
+- CONTROLLER: the MIDI device a profile belongs to is now shown and editable,
+  and may be a pattern - "MIDI34*" takes any port whose name starts that way,
+  and a term starting with ! leaves one out, as in "MIDI34*;!*Through*". A
+  controller whose port is renamed on another machine, another USB socket or
+  behind a hub is picked up again. Plain names behave exactly as before.
+
+## [1.717.0] — 2026-12-11
+
+### Added
+- CONTROLLER: Export and Import, for carrying a controller you learned to
+  another machine or sending it to someone with the same hardware. An imported
+  file that clashes with a controller you already have is brought in under
+  "(imported)" rather than replacing yours, and a file that is not a profile
+  is refused with the reason.
+
+## [1.716.0] — 2026-12-11
+
+### Added
+- CONTROLLER: the mapping list now has three columns - the control, the MIDI
+  message it answers, and what the mapping does to the values ("inverted,
+  Logarithmic, 10-60%, dead 8%, 35 ms"). Two controls learned onto the same
+  message show that message in red, marked "(clash)", on both rows.
+
+## [1.715.0] — 2026-12-11
+
+### Added
+- CONTROLLER: with Soft takeover on, the setup window says what it is doing
+  to the selected knob or fader: waiting for it to reach the value on screen,
+  through and following, or nothing heard from it yet. A held-back knob used
+  to look like a broken mapping.
+
+## [1.714.0] — 2026-12-11
+
+### Added
+- CONTROLLER: Smoothing, per knob or fader, up to 200 ms. A 7-bit knob over a
+  wide range steps audibly and cheap faders jitter while held still; a few
+  milliseconds of ramp hides both. The control still lands exactly on each
+  end of its range.
+
+## [1.713.0] — 2026-12-11
+
+### Added
+- CONTROLLER: a dead zone per knob or fader, up to 40% of the travel, taken
+  off both ends. A fader that stops at 3 and 124 instead of 0 and 127 can
+  reach both ends of its parameter again.
+
+## [1.712.0] — 2026-12-11
+
+### Added
+- CONTROLLER: a response curve per knob or fader - Linear, Logarithmic (fine
+  control at the bottom, the way a volume fader works), Exponential (fine at
+  the top) or Switch (a knob acting as an on/off). The curve lands inside the
+  minimum and maximum already set for that control.
+
+## [1.711.0] — 2026-12-11
+
+### Added
+- Kit-wide macros: Kit Volume, Kit Pan, Kit Tune and Kit Decay move every
+  pad at once. They offset what the pads play at rather than rewriting each
+  pad's own settings, so putting a macro back to the middle restores the kit
+  exactly. Automate them from your DAW or assign them with MIDI learn; they
+  do not have their own knobs in the plugin yet.
+
+## [1.710.0] — 2026-12-11
+
+### Added
+- STEMS: pick which local model the AI split runs. Drop another
+  HT-Demucs-shaped `.onnx` into the AI folder beside the downloaded one and
+  a picker appears above the split buttons; with only the downloaded model
+  there, nothing changes. Each model's stems are cached separately, so
+  switching re-separates instead of handing back the other model's work.
+
 ## [1.709.0] — 2026-12-11
 
 - CLAP: fixed the plugin breaking a CLAP rule when a program change, a mapped MIDI control or SHIFT+SYNC moved a parameter while audio was running. Nothing changes in how any of them behave.
