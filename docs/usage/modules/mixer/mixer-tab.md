@@ -102,10 +102,17 @@ wood at the ends. From the top of a strip:
   shelf at 100 Hz), Mid (a bell you sweep with Freq, 200 Hz-6 kHz) and
   High (a shelf at 10 kHz), +-12 dB each; **COMP** -- **Peak red** (turn
   it up for more squeeze), **Gain** (make the level back up) and **FAST**
-  for drums, with the gain reduction beside them. Under them: the compressor's
+  for drums, with the gain reduction beside them -- and behind that bar a
+  paler trace of the last eight seconds or so of it, newest on the right,
+  so you can see whether the compressor has been working all along or only
+  caught one hit. Under them: the compressor's
   character -- **OPTO** (smooth), **FET** (fast, with grit) or **VCA** (glue),
   click to change -- **SC** (it doesn't listen to the lows, so a kick or bass
-  doesn't pump the rest) and **AUTO** (make-up gain set for you). Under the high-pass
+  doesn't pump the rest; right-click the strip and use **Compressor listens
+  above** to say where it stops hearing them -- 80, 120, 250 or 400 Hz, 120
+  by default, so a kick that sits low and a bass that sits high can both be
+  kept out of it; the menu is greyed until SC is on and shows the frequency
+  in use) and **AUTO** (make-up gain set for you). Under the high-pass
   **IN**, the **input stage** -- Warm (triode), Bite (pentode), Thick
   (transformer), Push (class A) or Tape, at four drive amounts, level-matched
   so you hear the colour, not just louder. **PROG** beside the EQ's IN makes

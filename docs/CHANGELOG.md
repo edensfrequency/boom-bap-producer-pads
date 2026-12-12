@@ -9,6 +9,79 @@ Format follows [Keep a Changelog](https://keepachangelog.com/), versioning
 follows [Semantic Versioning](https://semver.org/).
 
 
+## [1.741.0] — 2026-12-11
+
+### Added
+- MIXER: the compressor's gain reduction now leaves a trace -- the last
+  little while of it drawn behind the live bar, so you can see whether it
+  has been working all along or only caught one hit.
+
+## [1.740.0] — 2026-12-11
+
+### Added
+- MIXER: "Compressor listens above" in a strip's right-click menu -- 80,
+  120, 250 or 400 Hz. With SC on, this is where the compressor stops
+  hearing the lows, so a kick that sits low or a bass that sits high can
+  both be kept out of it. It was fixed at 120 Hz before, which is still the
+  default.
+
+## [1.739.0] — 2026-12-11
+
+### Added
+- ARRANGE: "Everything for another app, in one folder..." in the export
+  menu. One folder with the mix, the stems, the MIDI, the arrangement to
+  look at, copies of the samples your pads are playing, and a plain note
+  saying what is in it and what is not. The samples are copies -- your
+  originals stay where they are.
+
+## [1.738.0] — 2026-12-11
+
+### Added
+- SAMPLE EDITOR: the region's length is now shown in seconds and, when a
+  tempo was detected, in bars and beats, with where it starts. It follows a
+  trim handle as you drag it.
+
+## [1.737.0] — 2026-12-11
+
+### Added
+- INSERTS: Spectral Freeze. Hold catches the sound and keeps it: the
+  moment you pressed it, sounded over and over as a drone you can play
+  over. Smear moves it from a still chord towards a cloud.
+
+## [1.736.0] — 2026-12-11
+
+### Added
+- INSERTS: Pitch Delay. Every repeat lands a few semitones from the one
+  before it, so a single hit climbs or falls as it fades. Pitch goes an
+  octave either way.
+
+## [1.735.0] — 2026-12-11
+
+### Added
+- INSERTS: Reverse Delay. The sound is taken in blocks and each one comes
+  back the other way round, with Feedback flipping it again every pass.
+
+## [1.734.0] — 2026-12-11
+
+### Added
+- INSERTS: Multiband Dynamics. Three bands compressed on their own (split
+  at 200 Hz and 2 kHz), so a loud kick cannot duck the hats and the vocal
+  with it the way one wideband compressor does.
+
+## [1.733.0] — 2026-12-11
+
+### Added
+- INSERTS: Expander -- the gate's opposite number. Instead of shutting the
+  quiet parts off at a line, it leans on them by a ratio, so a loop keeps
+  breathing while the room noise between hits drops away.
+
+## [1.732.0] — 2026-12-11
+
+### Changed
+- Internal: the five new inserts below are registered the same way every
+  insert is, appended to the type list, so every saved project's insert
+  choices still point at what they always did.
+
 ## [1.731.0] — 2026-12-11
 
 ### Added

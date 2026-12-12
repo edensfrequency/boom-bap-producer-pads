@@ -19,6 +19,13 @@ currently selected.
 
 - **Trim handles** (the two vertical orange bars) — drag to set the region
   the pad actually plays. Everything outside the region is dimmed.
+- The line above the waveform reads **BPM**, **Key** and then **Region** —
+  how long the region is in seconds and, when a tempo was detected, the same
+  length in bars and beats with where it starts: `Region: 2.61 s / 1 bar
+  0.00 beats (from 0.42 s)`. It follows a trim handle as you drag one, so
+  you can see a chop land on a bar instead of guessing. The bars and beats
+  come from the same tempo the beat grid is drawn from, so the two cannot
+  disagree; with no tempo detected you get the seconds on their own.
 - **Click inside the waveform** — drops a cyan cut-point marker.
 - **Chop** — splits the current region at every cut-point marker you've
   placed, and assigns the resulting slices to this pad and the pads after

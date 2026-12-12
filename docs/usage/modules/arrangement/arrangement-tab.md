@@ -323,6 +323,19 @@ tab's **More... > Export options**
 set the bit depth, sample rate, normalise and tails for all of them.
 
 
+**Export... > Everything for another app, in one folder...** writes a
+folder called "Boom Bap Delivery" with the lot in it: `Mix.wav` (the whole
+song as one file), a `Stems` folder (one WAV per sound, all the same length
+as the mix), `Song.mid` (a track per pad, the bass and the synth),
+`Arrangement.png` (the sheet below), a `Samples` folder holding copies of
+what your pads are playing, numbered by pad, and `What is in here.txt`
+naming the tempo, what was written and what was not. Hand the folder to a
+mix engineer, or open it in another app. The samples are copies: your
+originals stay where they are, and a pad whose file has moved since you
+loaded it is listed in the note rather than silently left out. With no song
+arranged yet you still get the samples; with nothing loaded at all the
+plugin says so instead of making an empty folder.
+
 Choose **Export... > Printable arrangement sheet (PNG)** to save the song tempo and section order as a printable image. The sheet includes each section's bars, repeats, transpose, FX, notes and lyrics. Open the PNG in an image viewer to print it.
 
 ## Scoring to picture
