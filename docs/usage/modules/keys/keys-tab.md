@@ -42,8 +42,8 @@ row is named. It's remembered for every project.
   selection straight after it), **Ctrl+Z** / **Ctrl+Y** (undo, redo -- or
   the **Undo** and **Redo** buttons), **Esc**.
 - **Transform** (since 1.697.0) holds the note tools that used to be a row
-  of buttons: Quantize, Humanize, Notes (legato, lengths, velocities and
-  more), Voicing, Stamp and Note FX. They work as described below.
+  of buttons: Quantize, Humanize, Mirror, Notes (legato, lengths, velocities
+  and more), Voicing, Stamp and Note FX. They work as described below.
 - **Quantize** moves the selected notes (or all of them) onto the grid. It
   asks **Strength** (how far: 100% right onto the grid, less keeps some
   feel) and **Window** (only notes this close to a grid line move -- lower
@@ -63,6 +63,15 @@ row is named. It's remembered for every project.
   (pulled to the 16ths by **Rec... > Quantize strength**).
 - **Humanize** moves the selected notes (or all of them) a little early or
   late and a little louder or softer.
+- **Mirror...** works on the selected notes (or all of them) and offers
+  three: **Invert, around the first note** turns every interval upside down
+  while the first note stays put (60, 64, 67 becomes 60, 56, 53);
+  **Invert, around the middle of them** turns them over without leaving the
+  range they were in (60, 64, 67 becomes 67, 63, 60); **Retrograde** plays
+  them back to front -- the note that ended last now starts first, and every
+  length is kept. An inversion that would run off the end of the keyboard is
+  moved back on as a whole, so the shape never gets flattened. Doing either
+  one twice puts the notes back where they started.
 - **Notes...** works on the selected notes (or all of them): **Legato**
   holds each note until the next one starts; **Fix overlaps** cuts a note
   where the next one of its pitch begins (and removes doubles); **Length**

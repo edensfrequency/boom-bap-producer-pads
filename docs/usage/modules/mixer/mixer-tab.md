@@ -118,7 +118,16 @@ wood at the ends. From the top of a strip:
   so you hear the colour, not just louder. **PROG** beside the EQ's IN makes
   it a passive program EQ: Low boosts a broad 60 Hz shelf, a cut on Mid dips
   just above it (the round bottom), High is a broad bell, a cut on High rolls
-  the top off. **IN** switches each
+  the top off. Beside **PROG**, two more: the **order** button (**EQ>C** or
+  **C>EQ**) says whether the EQ sits before the compressor or after it --
+  before, the compressor hears the EQ, so a boost drives it harder; after,
+  the EQ shapes what the compressor has already evened out. And the **stereo
+  mode** button cycles **LINK** (one compressor gain for both sides, so the
+  image holds still), **UNLK** (each side works for itself -- a loud left no
+  longer pulls the right down with it) and **M/S** (EQ and compress the
+  centre and the sides separately; this one works per side too). Older
+  projects open on **LINK** and **EQ>C** and sound exactly as they did.
+  **IN** switches each
   section on. They come after the strip's effects.
 - The **dock** under the strips shows the selected strip's effects side by
   side: each with its on / off switch, **<** and **>** to move it earlier

@@ -87,6 +87,7 @@ about the sound or the underlying parameters changes.
   | **Buzz** | Very short slices: a robotic buzz on voices and sustained notes -- the classic jungle stretch. Push Speed further for more. |
   | **Tonal** | Long, smooth slices: held notes and chords stay steady. |
   | **Texture** | Tiny blurred grains: a soft smear for pads, drones and noise beds (not drums). |
+  | **Steady** | Uses longer frames to reduce wobble on sustained notes and pads at large stretch ratios. |
 
   Tight, Loose and Buzz are the vintage modes; picking one turns
   Time-Stretch on. They leave

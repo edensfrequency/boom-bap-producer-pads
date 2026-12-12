@@ -58,6 +58,8 @@ the plugin inside a DAW never checks.
 
 ![An update is ready](../assets/screen-shots/update-ready.png)
 
+The screenshot uses a demo update to show what the prompt looks like.
+
 Installing over an older version says so on the first page: "Updating from
 version X to Y". The **Check for Updates** shortcut in the Start Menu still
 works too: it checks, then runs the same installer wizard.

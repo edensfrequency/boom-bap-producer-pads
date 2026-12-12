@@ -5,6 +5,136 @@ Format follows [Keep a Changelog](https://keepachangelog.com/), versioning
 follows [Semantic Versioning](https://semver.org/).
 
 
+## [1.758.0] — 2026-12-12
+
+### Fixed
+- TIME-STRETCH now preserves the audio after leading silence in a sample
+  region. Previously, stretching those regions could silence the entire pad.
+
+## [1.757.0] — 2026-12-12
+
+### Added
+- PADS: a third stretch character, Steady -- stretches in longer frames, so a
+  held note or a pad wobbles much less when stretched a long way.
+
+## [1.756.0] — 2026-12-12
+
+### Added
+- KEYS: Mirror, under Transform. Turn the selected notes upside down (around
+  the first note or around the middle of them), or play them back to front.
+  Lengths are kept and nothing outside the selection moves.
+
+## [1.755.0] — 2026-12-12
+
+### Added
+- INSERTS: Split Decay Reverb. A hall where the low tail and the high tail
+  ring for different lengths -- lows ringing on under a top that dies back,
+  or the reverse. Decay, Bass and Mix.
+
+## [1.754.0] — 2026-12-12
+
+### Added
+- MIXER: the strip's EQ can sit after the compressor instead of before it.
+  Before, the compressor hears the EQ, so a boost drives it harder; after,
+  the EQ shapes what the compressor has already evened out. The button on the
+  EQ row says which (EQ>C or C>EQ).
+
+## [1.753.0] — 2026-12-12
+
+### Added
+- MIXER: the strip compressor's stereo mode, on one button -- LINK (one gain
+  for both sides, so the image holds still), UNLK (each side works for
+  itself) or M/S. Older projects stay on LINK and sound exactly as before.
+
+### Fixed
+- MIXER: M/S on a strip said it compressed the centre and the sides
+  separately; it did not, it still used one shared gain for both. It does
+  now.
+
+## [1.752.0] — 2026-12-12
+
+### Added
+- INSERTS: Shimmer Reverb. A room whose tail climbs an octave every time
+  round, so a held chord turns into a choir above itself. Decay sets the
+  room, Shimmer how much climbs.
+
+## [1.751.0] — 2026-12-12
+
+### Added
+- INSERTS: True Peak Limiter. A ceiling that holds between the samples as
+  well as on them -- which is where a file that measured fine still clips
+  once it is encoded. Lookahead, so nothing gets through before the gain is
+  down. Ceiling, Release and Drive.
+
+## [1.750.0] — 2026-12-12
+
+### Added
+- INSERTS: Diffusion. A hit smeared out into a wash, with no tail added
+  behind it -- a reverb puts a room behind the sound, this spreads the sound
+  itself. Size, Amount and Mix.
+
+## [1.749.0] — 2026-12-12
+
+### Added
+- INSERTS: Resonator. A tuned body the sound rings through: noise comes out
+  as a pitch, a drum comes out with something behind it. Note sets the
+  pitch, Decay how long it rings.
+
+## [1.748.0] — 2026-12-12
+
+### Added
+- INSERTS: Band Delay. Three bands echoing at their own times, so the lows
+  can answer late while the highs answer early (or the other way round).
+  Time sets the middle, Tilt spreads the three apart.
+
+## [1.747.0] — 2026-12-12
+
+### Fixed
+- INSERTS: Spectral Freeze no longer holds the first fraction of a second
+  after it loads. Turning Hold up straight away used to keep a quarter of
+  a window -- mush at the wrong pitch, held for good. It now waits until it
+  has heard a whole window, whatever Hold says.
+
+## [1.746.0] — 2026-12-12
+
+### Fixed
+- INSERTS: Spectral Freeze froze the left side only. The right channel
+  never measured its own sound and held silence, so a frozen stereo sample
+  collapsed to one side.
+
+## [1.745.0] — 2026-12-12
+
+### Fixed
+- INSERTS: Spectral Freeze was holding a quarter of a window with the audio
+  under the window's own fade, which is why it came out about 58 dB down.
+  It now keeps the last full window of sound, in order.
+
+## [1.744.0] — 2026-12-12
+
+### Changed
+- Internal: the engine tests can now put a signal through an insert effect
+  and measure what comes back -- a ramp, a burst, two tones at once -- and
+  there are checks for the five effects added in v1.733.0 to v1.737.0, plus
+  one across every insert type that catches a new one going wrong without
+  anybody remembering to add a case. `--suite inserts` runs them on their
+  own in seconds instead of the whole suite's ten minutes.
+
+## [1.743.0] — 2026-12-12
+
+### Fixed
+- INSERTS: Spectral Freeze turned every frequency by the same amount each
+  frame, which made the overlapping frames cancel each other out instead of
+  adding up. A held note stays at its own pitch and its own level now.
+  (At Smear 0 a note that falls between two analysis points still wavers
+  about 23 times a second -- see the notes for what that is.)
+
+## [1.742.0] — 2026-12-12
+
+### Fixed
+- INSERTS: loading Spectral Freeze silenced the pad until Hold was turned
+  up. Mix is the frozen sound's blend, not a mute: while nothing is frozen,
+  the sound passes through.
+
 ## [1.741.0] — 2026-12-11
 
 ### Added
