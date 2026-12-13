@@ -80,11 +80,18 @@
   // The latest release: its version, date, and the installer's own link and
   // size, so the button downloads directly. Falls back to the releases page.
   const fill = (attr, text) => document.querySelectorAll('[' + attr + ']').forEach((el) => { el.textContent = text; });
+  const versionParts = (tag) => /^v?(\d+)\.(\d+)\.(\d+)$/.exec(tag)?.slice(1).map(Number);
+  const pageVersion = versionParts(document.querySelector('[data-release-version]')?.textContent.trim());
   fetchSoon('https://api.github.com/repos/' + REPO + '/releases/latest',
-            { headers: { Accept: 'application/vnd.github+json' } })
+            { cache: 'no-store', headers: { Accept: 'application/vnd.github+json' } })
     .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
     .then((rel) => {
-      if (rel.tag_name) fill('data-release-version', rel.tag_name);
+      const releaseVersion = versionParts(rel.tag_name);
+      if (!releaseVersion) return;
+      // GitHub's latest-release response can lag behind the deployed page.
+      const firstChanged = pageVersion?.findIndex((part, i) => part !== releaseVersion[i]) ?? -1;
+      if (firstChanged >= 0 && releaseVersion[firstChanged] < pageVersion[firstChanged]) return;
+      fill('data-release-version', rel.tag_name);
       if (rel.published_at) {
         fill('data-release-date', new Date(rel.published_at).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }));
       }

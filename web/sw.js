@@ -1,4 +1,4 @@
-const CACHE_NAME = 'bbpp-site-v37'; // v37: 1.775.0 release content
+const CACHE_NAME = 'bbpp-site-v38'; // v38: protect release metadata from stale responses
 const APP_SHELL = [
   './',
   './index.html',
@@ -6,7 +6,7 @@ const APP_SHELL = [
   './public/assets/styles/styles.css?v=6',
   './public/assets/scripts/app.js?v=7',
   './public/assets/scripts/pads.js?v=6',
-  './public/assets/scripts/store.js?v=6'
+  './public/assets/scripts/store.js?v=7'
 ];
 
 self.addEventListener('install', (event) => {
@@ -40,7 +40,7 @@ self.addEventListener('fetch', (event) => {
   if (new URL(req.url).origin !== self.location.origin) return;
 
   event.respondWith(
-    fetch(req)
+    fetch(req, req.mode === 'navigate' ? { cache: 'no-cache' } : undefined)
       .then((res) => {
         if (res && res.ok) {
           const copy = res.clone();
