@@ -237,9 +237,11 @@ them back.
 
 All of it is saved with the pattern and its bank, copied by **Copy** /
 **Paste**, taken back by Undo, and heard the same in **Export WAV**.
-**Generate > Randomize hits with a seed** lets you enter a seed and a
+**Randomize** estimates the selected pad's density using the active
+pattern length. **Generate > Randomize hits with a seed** lets you enter a seed and a
 density. Reuse both at the same pattern length to get the same hits.
-**Reroll and apply** picks another seed and applies the result as one edit.
+**Reroll and apply** picks another seed. A roll only adds an Undo entry
+when it changes the hits.
 
 ### Previewing groove changes
 
@@ -247,6 +249,19 @@ In **Groove**, choose **Preview on the selected pad** or **Preview on every
 pad**, then choose a strength. The preview lists each affected step's
 timing offset and MIDI velocity before and after. **Apply groove** writes
 those edits as one Undo step. Closing the preview leaves the pattern as it was.
+
+### Grid shortcuts
+
+Click a step to focus the grid. **Home/End** jumps to the first or last step
+of the pattern. Hold **Shift** to extend the selected range.
+
+**Page Up/Down** moves to the previous or next page, keeping the column
+when it exists on the destination page. **Shift** extends the range.
+
+**Escape** clears a selected range and leaves the cursor in place.
+
+**+/-** raises or lowers velocity by 8 on lit steps in the selected range.
+With no range, it changes only the current lit step.
 
 ## Longer patterns
 

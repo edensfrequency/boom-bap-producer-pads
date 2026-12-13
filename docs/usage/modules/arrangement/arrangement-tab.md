@@ -228,6 +228,26 @@ touched**. Choose it to add a lane for that fader.
   pad's current settings (filter, envelope, effects), which now belong
   to the new bank. A time-stretched pad still stops at the change.
 
+### MIDI clip editor shortcuts
+
+Double-click a MIDI clip to open the editor, then click a note to focus
+the grid and select it.
+
+- **Left/Right** moves the selected note one sixteenth note. The whole note
+  must fit inside the clip.
+- **Up/Down** transposes by one semitone. Hold **Shift** to move one octave.
+  The editor scrolls vertically to keep the note in view.
+- **Alt+Left/Right** shortens or lengthens the selected note by a sixteenth,
+  keeping its start in place.
+- **Ctrl+D** places a copy immediately after the selected note if the whole
+  copy fits. The copy becomes selected.
+- **Ctrl+Left/Right** selects the previous or next note by start time.
+
+- **Escape** cancels an active note drag or clears the note selection.
+  Press Escape again with no note selected to close the editor.
+
+### Arrangement timeline shortcuts
+
 **Shortcuts:** Space play / stop, Delete, Ctrl+D duplicate, Ctrl+Z /
 Ctrl+Y undo / redo, Ctrl+A select all, Left / Right select (Shift extends,
 Ctrl moves the section), Enter play from the selection, L loop, F2
@@ -344,7 +364,12 @@ Choose **Export... > Printable arrangement sheet (PNG)** to save the song tempo 
 
 In **ARRANGE**, select **Video...** and open a local video. Drag **Start bar**
 to place it in the song, and use the two **Trim** handles to choose the part
-that plays. Use **Place...** to enter exact values. Pad projects remember
+that plays. Use **Place...** to enter exact values or select **Use playhead**
+to move the video's start to the current song position. **Reset trim** restores
+the full file at its current placement. Exact entry uses bar 1 or later,
+a nonnegative trim start, and a later trim end. Leave the end blank to play
+through the end of the file. With a readable video, the exact trim values
+must also fit its duration. Pad projects remember
 the video path, start, and trim. The reference clip plays in the Arrange
 preview. **Music video (MP4)** exports a visualizer generated from the mix.
 

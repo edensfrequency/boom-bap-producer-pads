@@ -38,9 +38,17 @@ row is named. It's remembered for every project.
   tools, **Key**, **Scale** and **Snap to scale** work here too.
 - **Double-click** or **right-click** a note to remove it.
 - **Keys**: **Delete**, **Up/Down** (transpose; **Shift**: an octave),
-  **Left/Right** (a grid step), **Ctrl+A**, **Ctrl+D** (a copy of the
-  selection straight after it), **Ctrl+Z** / **Ctrl+Y** (undo, redo -- or
-  the **Undo** and **Redo** buttons), **Esc**.
+  **Alt+Up/Down** changes velocity by 1 (**Shift**: 10).
+  **Left/Right** moves one grid step while keeping note ends inside the
+  clip. **Alt+Left/Right** resizes by one grid step. **Ctrl+A** selects every note. **Ctrl+Shift+A** adds notes
+  matching any selected pitch on this track. **Ctrl+I** inverts the
+  selection within the current track. **Ctrl+Shift+I** adds notes with
+  the same start as a selected note. **Ctrl+D** duplicates the
+  full selection at the next grid-aligned offset that fits after it.
+  **Ctrl+Z** (undo), **Ctrl+Y** or
+  **Ctrl+Shift+Z** (redo), and **Esc** to clear the selection.
+- Changing **Note** in the inspector transposes the selected notes together,
+  preserving their pitch intervals.
 - **Transform** (since 1.697.0) holds the note tools that used to be a row
   of buttons: Quantize, Humanize, Mirror, Notes (legato, lengths, velocities
   and more), Voicing, Stamp and Note FX. They work as described below.
@@ -48,7 +56,8 @@ row is named. It's remembered for every project.
   asks **Strength** (how far: 100% right onto the grid, less keeps some
   feel) and **Window** (only notes this close to a grid line move -- lower
   it and notes played off the grid on purpose stay put). Gold outlines show
-  where the notes will land; **Apply** moves them.
+  where the notes will land. **Apply** moves the notes whose full lengths
+  fit at their targets.
   **Clear** removes every note.
 - **Chords...** writes a chord progression into the part: root, scale,
   progression, rhythm (one chord a bar, two a bar, or stabs on every

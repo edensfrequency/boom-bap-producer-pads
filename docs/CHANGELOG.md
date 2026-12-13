@@ -9,6 +9,161 @@ Format follows [Keep a Changelog](https://keepachangelog.com/), versioning
 follows [Semantic Versioning](https://semver.org/).
 
 
+## [1.806.0] — 2026-12-13
+
+### Fixed
+- SEQ: A seeded roll that reproduces the current hits preserves undo and redo history.
+
+## [1.805.0] — 2026-12-13
+
+### Fixed
+- SEQ: Ordinary Randomize ignores hits beyond the active pattern length when estimating density.
+
+## [1.804.0] — 2026-12-13
+
+### Added
+- SEQ: Velocity shortcuts adjust all lit steps in the selected range while leaving unlit steps unchanged.
+
+## [1.803.0] — 2026-12-13
+
+### Added
+- SEQ: Escape clears the selected step range without moving the cursor.
+
+## [1.802.0] — 2026-12-13
+
+### Added
+- SEQ: Page Up and Page Down switch sequencer pages from the grid. The cursor keeps its column wherever possible.
+
+## [1.801.0] — 2026-12-13
+
+### Added
+- SEQ: Home and End move the step cursor to the pattern boundaries. Shift extends the selected range.
+
+## [1.800.0] — 2026-12-13
+
+### Fixed
+- ARRANGE: Exact video trim limits are checked against the decoded file duration when available.
+
+## [1.799.0] — 2026-12-13
+
+### Fixed
+- ARRANGE: Scrubbing or stopping the transport past the trimmed range parks the preview at the chosen trim end.
+
+## [1.798.0] — 2026-12-13
+
+### Fixed
+- ARRANGE: The trim slider keeps an open-ended trim when the right handle is at the end of the video.
+
+## [1.797.0] — 2026-12-13
+
+### Fixed
+- ARRANGE: Exact video placement rejects invalid numbers and empty or reversed trim ranges without applying partial edits.
+
+## [1.796.0] — 2026-12-13
+
+### Added
+- ARRANGE: Reset reference video trim to the full file while retaining its start bar.
+
+## [1.795.0] — 2026-12-13
+
+### Added
+- ARRANGE: Place a reference video at the playhead from the Place dialog.
+
+## [1.794.0] — 2026-12-13
+
+### Added
+- ARRANGE: Escape cancels an active MIDI note drag or clears the selected note before closing the editor.
+
+## [1.793.0] — 2026-12-13
+
+### Added
+- ARRANGE: Ctrl+Left/Right navigates between MIDI clip notes in time order.
+
+## [1.792.0] — 2026-12-13
+
+### Added
+- ARRANGE: Ctrl+D duplicates the selected MIDI note directly after itself when the full copy fits.
+
+## [1.791.0] — 2026-12-13
+
+### Added
+- ARRANGE: Alt+Left/Right changes a MIDI clip note length without moving its start.
+
+## [1.790.0] — 2026-12-13
+
+### Added
+- ARRANGE: Up and Down transpose a MIDI clip note by a semitone, or an octave with Shift.
+
+## [1.789.0] — 2026-12-13
+
+### Added
+- ARRANGE: Left and Right move the selected MIDI clip note by one sixteenth while preserving its duration.
+
+## [1.788.0] — 2026-12-13
+
+### Fixed
+- KEYS: Humanize keeps Synth note lengths intact at clip boundaries while still varying velocity.
+
+## [1.787.0] — 2026-12-13
+
+### Fixed
+- KEYS: Quantize previews and applies only targets that fit the full note. Applying an unchanged result preserves history.
+
+## [1.786.0] — 2026-12-13
+
+### Fixed
+- KEYS: Deleting an empty selection or clearing an empty Synth track leaves the undo and redo history intact.
+
+## [1.785.0] — 2026-12-13
+
+### Fixed
+- KEYS: Undo and Redo refresh the Synth grid immediately so a following edit uses the restored notes.
+
+## [1.784.0] — 2026-12-13
+
+### Added
+- KEYS: Ctrl+Shift+I extends the selection to all Synth notes that share a selected start tick.
+
+## [1.783.0] — 2026-12-13
+
+### Added
+- KEYS: Ctrl+I inverts the Synth piano-roll selection within the current track.
+
+## [1.782.0] — 2026-12-13
+
+### Fixed
+- KEYS: Changing the Note inspector value moves the whole Synth selection by a shared interval, limited by the highest and lowest selected pitches.
+
+## [1.781.0] — 2026-12-13
+
+### Fixed
+- KEYS: Right-arrow nudges check the entire selected note lengths against the Synth clip end.
+
+## [1.780.0] — 2026-12-13
+
+### Fixed
+- KEYS: Ctrl+D preserves complete Synth note copies and only duplicates when the whole selection fits in the clip.
+
+## [1.779.0] — 2026-12-13
+
+### Added
+- KEYS: Ctrl+Shift+Z redoes a Synth piano-roll edit alongside Ctrl+Y.
+
+## [1.778.0] — 2026-12-13
+
+### Added
+- KEYS: Ctrl+Shift+A extends the Synth selection to every note on the current track that matches a selected pitch.
+
+## [1.777.0] — 2026-12-13
+
+### Added
+- KEYS: Alt+Up/Down adjusts selected Synth note velocities relative to their current values. Hold Shift for increments of 10.
+
+## [1.776.0] — 2026-12-13
+
+### Added
+- KEYS: Resize selected Synth notes one grid step at a time with Alt+Left/Right. Note starts stay in place and the edit can be undone.
+
 ## [1.775.0] — 2026-12-13
 
 ### Added
