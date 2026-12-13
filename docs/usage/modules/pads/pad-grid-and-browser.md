@@ -39,6 +39,15 @@ Top-left panel.
 
 ### Dropping files anywhere
 
+To check the destination first, right-click an audio file in the browser
+and open **Preview pad assignment**. The submenu names the bank and pad,
+and shows what will be replaced if the pad is occupied. Audition the file
+there or choose **Assign sample** or **Replace sample**. This action targets
+a single pad, including when assigning a REX file.
+**Browse and audition nearby samples** opens a waveform preview with
+Previous and Next. Those buttons audition the adjacent file in the folder.
+The pad changes only when you confirm, and the swap keeps its sound settings.
+
 Drag audio or video from Windows Explorer (or your DAW's browser) onto:
 
 - **a pad** — loads it onto that pad; a **REX loop** (.rx2, .rex, .rcy)
@@ -59,6 +68,10 @@ turns out to be when it is read. Browsing your sample folders still
 goes by extension, which is what keeps a big library quick to list.
 
 ## The pad grid
+
+**Kit > Kit macros** opens Volume, Pan, Tune, and Decay controls. They
+affect the pads together, can be automated or MIDI-learned, and keep each
+pad's own settings.
 
 16 pads. By default they're laid out bottom-left to top-right (pad 1
 bottom-left, pad 16 top-right), matching how many hardware pad
@@ -364,6 +377,14 @@ See [Kit import & export](kit-import-export.md).
 a new sound like its own, picked from the sounds DISCOVER has analysed
 (a kick stays a kick). Lock the pads you want to keep first.
 
+
+### Inspecting pitch while chopping
+
+With a sample loaded, open **Slice > More > Pitch view** to see which pitch
+classes are present over time. Zoom, trim handles, and pending chop markers
+use the same timeline as the waveform. Choose **Pitch view** again to return
+to the previous waveform display. Use **Notes** when you want to select and
+extract notes.
 
 ### Loop export for WAV/MIDI hosts
 

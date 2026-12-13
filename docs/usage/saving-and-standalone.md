@@ -51,6 +51,27 @@ your work, so whichever you close last is what you'll find next time. If
 you open a second one, it tells you, and it doesn't save as you go -- close
 it and carry on in the first.
 
+## Finding missing media
+
+Open **Project > Missing media** to check pad banks, decks, the bass sample,
+and Arrange clips, video, and reference audio. Each entry names where the
+file is used and shows its original path. Use **Copy original path** to
+look for the file, or **Go to source page** to inspect its location. The
+report also includes unavailable paths remembered from the last project load.
+
+Choose **Project > Search folder to relink media** to search a folder and
+its subfolders. Review the candidate paths, then choose **Apply unique
+filename matches**. Files with ambiguous names stay unresolved. Use Undo
+to revert the relink as a single project edit.
+
+## Opening a portable project
+
+The Arrange delivery folder can include **Project.bbproject** and a
+**Project Media** folder. Keep them together when you move the delivery
+folder. In Pads, choose **Project > Open portable project**. If media is
+missing or an external instrument program has sample dependencies, the
+delivery note explains why the project copy couldn't be included.
+
 ## If the Standalone closes unexpectedly
 
 If the Standalone ever crashes, it saves a short **crash report** on your

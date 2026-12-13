@@ -123,11 +123,9 @@ row is named. It's remembered for every project.
 - **Play from the computer keyboard**: click the roll, then **A W S E D F
   T G Y H U J K O L** play the synth like a keyboard from C; **Z** and **X**
   move an octave down and up.
-- **Ghosts** (in the tools) shows the other part faintly behind the notes
-  -- the selected pad's melody here, the synth part in the pad melody --
-  to write one against the other. **Colour** colours the notes by
-  loudness or by pitch (every C one colour, every D another).
-  The **bass line** shows too, in faint gold, in both rolls.
+- **Ghosts** lets you show the other melodic part, the bass line, both,
+  or neither. The parts appear faintly behind the editable notes.
+  **Colour** colours the active notes by loudness or by pitch.
 - The **CC lane** (under the velocity lane): drag to draw the **Mod**
   wheel or **Slide** over time -- each value holds until the next; Alt or
   right-click removes a point. Send it somewhere in SYNTH's mod matrix

@@ -204,6 +204,8 @@ it. **M** mutes a part for the whole song, **S** solos it.
 a deck, a bus, a return, or a pad). Click to add a point, drag to move it,
 right-click to delete it. Or turn on **R**, play the song and move that
 level in the MIXER -- the lane records it.
+After you move a supported MIXER fader, **+ Automation** offers **Last
+touched**. Choose it to add a lane for that fader.
 
 ## Playing it
 
@@ -340,6 +342,10 @@ Choose **Export... > Printable arrangement sheet (PNG)** to save the song tempo 
 
 ## Scoring to picture
 
-In **ARRANGE**, select **Video...** and open a local video. The muted preview follows the arrangement from its start. The project remembers the video path. Use **Clear** beside the filename to remove it. If the file moves, choose it again.
+In **ARRANGE**, select **Video...** and open a local video. Drag **Start bar**
+to place it in the song, and use the two **Trim** handles to choose the part
+that plays. Use **Place...** to enter exact values. Pad projects remember
+the video path, start, and trim. The reference clip plays in the Arrange
+preview. **Music video (MP4)** exports a visualizer generated from the mix.
 
 To capture a deck performance, right-click an audio lane at the punch-in bar and choose **Record Deck 1 here** or **Record Deck 2 here**. Choose a length and perform while ARRANGE plays. The take includes the crossfader and deck inserts and ends up as a stereo clip.

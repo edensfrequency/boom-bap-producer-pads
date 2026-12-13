@@ -237,6 +237,17 @@ them back.
 
 All of it is saved with the pattern and its bank, copied by **Copy** /
 **Paste**, taken back by Undo, and heard the same in **Export WAV**.
+**Generate > Randomize hits with a seed** lets you enter a seed and a
+density. Reuse both at the same pattern length to get the same hits.
+**Reroll and apply** picks another seed and applies the result as one edit.
+
+### Previewing groove changes
+
+In **Groove**, choose **Preview on the selected pad** or **Preview on every
+pad**, then choose a strength. The preview lists each affected step's
+timing offset and MIDI velocity before and after. **Apply groove** writes
+those edits as one Undo step. Closing the preview leaves the pattern as it was.
+
 ## Longer patterns
 
 A bank's pattern can be **1 to 4 bars**. The row above the grid:

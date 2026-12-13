@@ -84,7 +84,7 @@
               <span>Play a beat</span>
             </button>
           </div>
-          <p class="hero-note">Pay what you want, $0 included. Latest release: <span data-release-version>v1.758.0</span>. <a href="#development">See what is in development</a>.</p>
+          <p class="hero-note">Pay what you want, $0 included. Latest release: <span data-release-version>v1.775.0</span>. <a href="#development">See what is in development</a>.</p>
         </div>
 
         <figure class="plugin-pads" aria-label="A playable 16-pad demo kit, drawn the way the plugin draws it">
@@ -286,15 +286,16 @@
     <section class="section" id="development">
       <div class="shell">
         <div class="section-head">
-          <h2>New in v1.758.0</h2>
-          <p>Six new inserts, more control over mixer compression, and new ways to reshape MIDI notes and stretch samples.</p>
+          <h2>New in v1.775.0</h2>
+          <p>Recover missing samples, move projects with their media, and preview changes from Pads to Arrange.</p>
         </div>
         <ul>
-          <li><strong>Six new inserts.</strong> Band Delay offsets echoes across three frequency bands. Resonator gives drums and noise a tuned ring. Diffusion spreads a hit into a wash. True Peak Limiter catches peaks between samples. Shimmer Reverb adds octave-up reflections, and Split Decay Reverb lets the lows and highs ring for different lengths.</li>
-          <li><strong>Mixer compression.</strong> Choose LINK for shared gain reduction, UNLK for independent left and right channels, or M/S for independent mid and side compression. Put the EQ before the compressor to change what drives gain reduction, or after it to shape the compressed sound.</li>
-          <li><strong>Mirror MIDI notes.</strong> In Keys, open Transform and choose Mirror to invert pitches around the first note or the midpoint of the pitch range, or reverse the order in time.</li>
-          <li><strong>Steady stretch.</strong> Choose Steady for sustained sounds that wobble when stretched. Samples with leading silence now play after stretching.</li>
-          <li><strong>Spectral Freeze fixes.</strong> Hold captures a full stereo window. The dry signal passes through until a freeze is ready, and sustained notes keep their pitch and level.</li>
+          <li><strong>Find and relink missing media.</strong> See which pads, decks and Arrange tracks use missing files. Search a folder, review filename matches and apply the unique matches in one undoable edit.</li>
+          <li><strong>Take a project with you.</strong> The Arrange delivery folder can include a portable Pads project and a copy of its media. Keep them together and open the project from the Project menu.</li>
+          <li><strong>Make sample edits with a preview.</strong> Inspect pitch classes on the waveform timeline, audition nearby samples before replacing a pad, save a processed region as a WAV, or enter a new target time for a warp marker.</li>
+          <li><strong>Shape patterns and melodies.</strong> Preview groove timing and velocity, randomize hits with a reusable seed, and choose which parts appear as ghost notes in Keys.</li>
+          <li><strong>Mix and arrange with more context.</strong> Check peak, headroom and loudness at Master or bus level. See insert bypass and EQ/compressor order, automate the last supported fader you moved, and drag the video start and trim controls.</li>
+          <li><strong>Keep sounds within reach.</strong> Queue and audition files in the My Kit session rack, or control kit-wide Volume, Pan, Tune and Decay from Pads.</li>
           <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md">Full notes for every release</a>.</li>
         </ul>
       </div>
@@ -310,16 +311,16 @@
         <div class="changelog">
           <h3>What changed lately</h3>
           <ol class="release-list" id="releaseList">
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#17580--2026-12-12"><b>v1.758.0</b><span>TIME-STRETCH now preserves the audio after leading silence in a sample region.</span><time datetime="2026-12-12">12 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#17570--2026-12-12"><b>v1.757.0</b><span>PADS: a third stretch character, Steady -- stretches in longer frames, so a held note or a pad wobbles much less when stretched a long way.</span><time datetime="2026-12-12">12 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#17560--2026-12-12"><b>v1.756.0</b><span>KEYS: Mirror, under Transform.</span><time datetime="2026-12-12">12 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#17550--2026-12-12"><b>v1.755.0</b><span>INSERTS: Split Decay Reverb.</span><time datetime="2026-12-12">12 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#17540--2026-12-12"><b>v1.754.0</b><span>MIXER: the strip&#x27;s EQ can sit after the compressor instead of before it.</span><time datetime="2026-12-12">12 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#17530--2026-12-12"><b>v1.753.0</b><span>MIXER: the strip compressor&#x27;s stereo mode, on one button -- LINK (one gain for both sides, so the image holds still), UNLK (each side works for itself) or M/S. MIXER: M/S on a strip said it compressed the centre and the sides separately; it did not, it still used one shared gain for both.</span><time datetime="2026-12-12">12 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#17520--2026-12-12"><b>v1.752.0</b><span>INSERTS: Shimmer Reverb.</span><time datetime="2026-12-12">12 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#17510--2026-12-12"><b>v1.751.0</b><span>INSERTS: True Peak Limiter.</span><time datetime="2026-12-12">12 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#17500--2026-12-12"><b>v1.750.0</b><span>INSERTS: Diffusion.</span><time datetime="2026-12-12">12 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#17490--2026-12-12"><b>v1.749.0</b><span>INSERTS: Resonator.</span><time datetime="2026-12-12">12 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#17750--2026-12-13"><b>v1.775.0</b><span>ARRANGE: Add a lane for the last supported mixer fader you moved.</span><time datetime="2026-12-13">13 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#17740--2026-12-13"><b>v1.774.0</b><span>ARRANGE: Drag the video lane start and trim handles, or enter exact values in the Place dialog.</span><time datetime="2026-12-13">13 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#17730--2026-12-13"><b>v1.773.0</b><span>KEYS: Choose whether the piano roll shows melody, bass, both or neither as read-only ghost notes.</span><time datetime="2026-12-13">13 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#17720--2026-12-13"><b>v1.772.0</b><span>SEQ: Randomize pad hits with a reusable seed and density, or reroll for a variation.</span><time datetime="2026-12-13">13 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#17710--2026-12-13"><b>v1.771.0</b><span>PADS: Move an existing warp marker to an exact time from the Process menu, with Undo.</span><time datetime="2026-12-13">13 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#17700--2026-12-13"><b>v1.770.0</b><span>PADS: Save the processed region to a new WAV of your choice and assign that copy to the pad.</span><time datetime="2026-12-13">13 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#17690--2026-12-13"><b>v1.769.0</b><span>PADS: Audition nearby files in a waveform preview and replace a pad sample while retaining its sound settings.</span><time datetime="2026-12-13">13 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#17680--2026-12-13"><b>v1.768.0</b><span>ARRANGE: Delivery folders can include a portable Pads project and its collected media.</span><time datetime="2026-12-13">13 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#17670--2026-12-13"><b>v1.767.0</b><span>PROJECT: Search a folder and preview filename matches before relinking missing media as one undoable edit.</span><time datetime="2026-12-13">13 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#17660--2026-12-12"><b>v1.766.0</b><span>PROJECT: Missing media lists unavailable files by source, with their original paths.</span><time datetime="2026-12-12">12 Dec</time></a></li>
           </ol>
           <p><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md">Full changelog</a></p>
         </div>
@@ -353,7 +354,7 @@
           <p class="price-help" id="priceHelp">Minimum $0. Any amount gets the same download.</p>
           <button class="button button-ink button-wide button-large" type="submit" id="buyButton">Download free</button>
           <p class="buy-note" id="buyNote" role="status" aria-live="polite"></p>
-          <p class="release-line"><span data-release-version>v1.758.0</span>, released <span data-release-date>12 December 2026</span>, <span data-release-size>Windows installer</span>. <a href="https://github.com/edensfrequency/boom-bap-producer-pads/releases">All releases and notes</a></p>
+          <p class="release-line"><span data-release-version>v1.775.0</span>, released <span data-release-date>13 December 2026</span>, <span data-release-size>Windows installer</span>. <a href="https://github.com/edensfrequency/boom-bap-producer-pads/releases">All releases and notes</a></p>
         </form>
       </div>
     </section>

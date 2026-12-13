@@ -35,6 +35,14 @@ copy instead of starting a second one.
 If MY KIT says it is not installed or needs Python, run the Boom Bap Producer Pads
 installer and keep **My Kit** ticked.
 
+## Library rack
+
+From search or a saved collection, use **Add to rack** on an audio file.
+The rack holds up to 64 sounds for the current session. **Audition** plays
+a sound in the library player, and **Open in Slice studio** opens it for
+chopping. To send a rendered kit, use **Send to Pads** in Slice studio and
+confirm the active bank of the paired instance before sending.
+
 ## Settings
 
 Open **Settings** inside MY KIT to:

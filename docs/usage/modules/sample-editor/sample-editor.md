@@ -124,12 +124,17 @@ the rest go on the pads after it. **Undo** puts it back.
     Time-Stretch on. The markers show as lines at the hits, with a tick
     where each now plays. **Alt+Shift-click** the waveform to add a marker
     (on the same grid) or take one away; **Clear the warp markers** takes
-    them all off. They're saved with the pad.
+    them all off. Use **Move a warp marker** to enter its target time in
+    seconds from the region start. The markers must stay in order.
+    They're saved with the pad.
 
   Each of these saves the edited sound as a new WAV in the "Boom Bap Pad
   Bounces" folder in your Music folder and puts it on the pad, so your
   project keeps it. The region and the pad's name stay. Undo puts the
   sound from before back.
+  **Save processed region as a copy** saves just the selected region in a
+  WAV you name, then assigns that copy to the pad. The original file is
+  still available.
 - **BPM / Key** readout — automatically detected when you load a sample
   (shows `--` for either if nothing could be estimated — a one-shot hit
   with no discernible tempo, for example). **Sync** sets this pad's Speed

@@ -93,6 +93,15 @@ wood at the ends. From the top of a strip:
 
 ## The dock and the effects browser
 
+With the dock open, select **Master** or a bus to see **Mix review**.
+It shows the current sample peak, headroom to 0 dBFS, and momentary loudness
+in LUFS. The bus reading follows its fader, pan and mute. The existing
+Master loudness meters also show true peak, short-term and integrated loudness.
+
+The selected-strip header shows the routing destination, how many insert
+slots are active or bypassed, and the EQ/compressor order when the strip
+has those controls.
+
 ![A bus selected: its effects in the dock, the effects browser on the right](../../../../assets/screen-shots/mixer-dock.png)
 
 - **Click a strip** (on its face, away from the controls) to select it --

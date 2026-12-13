@@ -1,4 +1,4 @@
-const CACHE_NAME = 'bbpp-site-v36'; // v36: 1.758.0 release content
+const CACHE_NAME = 'bbpp-site-v37'; // v37: 1.775.0 release content
 const APP_SHELL = [
   './',
   './index.html',

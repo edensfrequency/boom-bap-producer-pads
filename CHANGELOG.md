@@ -5,6 +5,92 @@ Format follows [Keep a Changelog](https://keepachangelog.com/), versioning
 follows [Semantic Versioning](https://semver.org/).
 
 
+## [1.775.0] — 2026-12-13
+
+### Added
+- ARRANGE: Add a lane for the last supported mixer fader you moved.
+
+## [1.774.0] — 2026-12-13
+
+### Added
+- ARRANGE: Drag the video lane start and trim handles, or enter exact values in the Place dialog.
+
+## [1.773.0] — 2026-12-13
+
+### Added
+- KEYS: Choose whether the piano roll shows melody, bass, both or neither as read-only ghost notes.
+
+## [1.772.0] — 2026-12-13
+
+### Added
+- SEQ: Randomize pad hits with a reusable seed and density, or reroll for a variation.
+
+## [1.771.0] — 2026-12-13
+
+### Added
+- PADS: Move an existing warp marker to an exact time from the Process menu, with Undo.
+
+## [1.770.0] — 2026-12-13
+
+### Added
+- PADS: Save the processed region to a new WAV of your choice and assign that copy to the pad.
+
+## [1.769.0] — 2026-12-13
+
+### Added
+- PADS: Audition nearby files in a waveform preview and replace a pad sample while retaining its sound settings.
+
+## [1.768.0] — 2026-12-13
+
+### Added
+- ARRANGE: Delivery folders can include a portable Pads project and its collected media.
+
+## [1.767.0] — 2026-12-13
+
+### Added
+- PROJECT: Search a folder and preview filename matches before relinking missing media as one undoable edit.
+
+## [1.766.0] — 2026-12-12
+
+### Added
+- PROJECT: Missing media lists unavailable files by source, with their original paths.
+
+## [1.765.0] — 2026-12-12
+
+### Added
+- PADS: Kit macros exposes Volume, Pan, Tune and Decay using the existing host-automatable parameters.
+
+## [1.764.0] — 2026-12-12
+
+### Added
+- MY KIT: Queue, audition and prepare library sounds from a session rack. Confirm the paired Pads destination before sending a rendered kit.
+
+## [1.763.0] — 2026-12-12
+
+### Added
+- MIXER: The selected-strip inspector shows routing, insert bypass counts and EQ/compressor order.
+
+## [1.762.0] — 2026-12-12
+
+### Added
+- MIXER: Mix Review shows sample peak, headroom and momentary loudness for the Master and buses.
+
+## [1.761.0] — 2026-12-12
+
+### Added
+- PADS: Preview and audition a sample assignment with its exact destination before replacing a sound.
+
+## [1.760.0] — 2026-12-12
+
+### Added
+- SEQ: Preview each timing and velocity change before applying a groove.
+
+## [1.759.0] — 2026-12-12
+
+### Added
+- PADS: Slice > More adds a read-only Pitch view on the sample timeline.
+  It shares zoom, trim and pending chop markers with the waveform.
+
 ## [1.758.0] — 2026-12-12
 
 ### Fixed
