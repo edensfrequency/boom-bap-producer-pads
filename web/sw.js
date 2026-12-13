@@ -1,12 +1,13 @@
-const CACHE_NAME = 'bbpp-site-v38'; // v38: protect release metadata from stale responses
+const CACHE_NAME = 'bbpp-site-v39';
 const APP_SHELL = [
   './',
   './index.html',
   './manifest.json',
-  './public/assets/styles/styles.css?v=6',
-  './public/assets/scripts/app.js?v=7',
-  './public/assets/scripts/pads.js?v=6',
-  './public/assets/scripts/store.js?v=7'
+  './public/assets/styles/styles.css?v=7',
+  './public/assets/scripts/app.js?v=8',
+  './public/assets/scripts/pads.js?v=7',
+  './public/assets/scripts/store.js?v=8',
+  './public/assets/scripts/radio.js?v=2'
 ];
 
 self.addEventListener('install', (event) => {
@@ -26,7 +27,7 @@ self.addEventListener('install', (event) => {
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys()
-      .then((keys) => Promise.all(keys.filter((k) => k !== CACHE_NAME).map((k) => caches.delete(k))))
+      .then((keys) => Promise.all(keys.filter((key) => key.startsWith('bbpp-site-v') && key !== CACHE_NAME).map((k) => caches.delete(k))))
       .then(() => self.clients.claim())
   );
 });
@@ -36,18 +37,27 @@ self.addEventListener('activate', (event) => {
 // shipped updates never reached anyone. Cache is now the offline fallback.
 self.addEventListener('fetch', (event) => {
   const req = event.request;
-  if (req.method !== 'GET') return;
+  if (req.method !== 'GET' || req.headers.has('range') || req.destination === 'video') return;
   if (new URL(req.url).origin !== self.location.origin) return;
 
   event.respondWith(
     fetch(req, req.mode === 'navigate' ? { cache: 'no-cache' } : undefined)
       .then((res) => {
-        if (res && res.ok) {
+        if (res.status === 200) {
           const copy = res.clone();
           caches.open(CACHE_NAME).then((c) => c.put(req, copy)).catch(() => {});
         }
         return res;
       })
-      .catch(() => caches.match(req).then((cached) => cached || caches.match('./index.html')))
+      .catch(async () => {
+        const cache = await caches.open(CACHE_NAME);
+        const cached = await cache.match(req);
+        if (cached) return cached;
+        if (req.mode === 'navigate') {
+          const shell = await cache.match('./index.html');
+          if (shell) return shell;
+        }
+        return Response.error();
+      })
   );
 });

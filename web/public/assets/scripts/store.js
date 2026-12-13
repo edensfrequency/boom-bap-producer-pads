@@ -33,18 +33,23 @@
   let downloadUrl = RELEASES;
 
   const amount = () => {
-    const v = parseFloat(String(input.value).replace(',', '.'));
+    const v = input.valueAsNumber;
     return Number.isFinite(v) ? v : NaN;
   };
 
   function refresh() {
     const v = amount();
-    const valid = Number.isFinite(v) && v >= 0;
+    const valid = Number.isFinite(v) && input.validity.valid;
     help.classList.toggle('is-error', !valid);
-    help.textContent = valid ? 'Minimum $0. Any amount gets the same download.' : 'Enter $0 or more.';
+    input.setAttribute('aria-invalid', String(!valid));
+    help.textContent = valid ? 'Minimum $0. Any amount gets the same download.' : 'Enter $0 or more, with up to two decimal places.';
     button.disabled = !valid;
     button.textContent = !valid || v === 0 ? 'Download free' : 'Pay $' + formatAmount(v) + ' & download';
-    chips.forEach((c) => c.classList.toggle('is-on', valid && Number(c.dataset.amount) === v));
+    chips.forEach((chip) => {
+      const selected = valid && Number(chip.dataset.amount) === v;
+      chip.classList.toggle('is-on', selected);
+      chip.setAttribute('aria-pressed', String(selected));
+    });
   }
 
   function formatAmount(v) {
@@ -60,7 +65,7 @@
   form.addEventListener('submit', (e) => {
     e.preventDefault();
     const v = amount();
-    if (!Number.isFinite(v) || v < 0) { input.focus(); return; }
+    if (!Number.isFinite(v) || !input.validity.valid) { input.focus(); return; }
 
     if (v > 0 && STORE_URL) {
       const url = new URL(STORE_URL);

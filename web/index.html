@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0f0e0c">
-  <meta name="description" content="A pad sampler and sequencer for boom bap. VST3, CLAP and standalone for Windows. Pay what you want, including nothing.">
-  <title>Boom Bap Producer Pads - EdensFrequency</title>
+  <meta name="description" content="Download Boom Bap Producer Pads, a free Windows sampler and sequencer. Chop samples, split stems, sequence drums, and arrange beats in VST3, CLAP, or standalone.">
+  <title>Boom Bap Producer Pads - Free Sampler and Sequencer for Windows</title>
   <link rel="manifest" href="./manifest.json">
   <link rel="icon" href="public/assets/images/branding/boombap-icon-transparent-512.png">
   <link rel="apple-touch-icon" href="public/assets/images/branding/boombap-icon-padded-1024.png">
@@ -15,20 +15,58 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preconnect" href="https://images.unsplash.com">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap">
-  <link rel="stylesheet" href="public/assets/styles/styles.css?v=6">
+  <link rel="stylesheet" href="public/assets/styles/styles.css?v=7">
   <link rel="canonical" href="https://edensfrequency.github.io/boom-bap-producer-pads/web/">
 
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Boom Bap Producer Pads - EdensFrequency">
-  <meta property="og:description" content="A pad sampler and sequencer for boom bap. VST3, CLAP and standalone for Windows. Pay what you want, including nothing.">
+  <meta property="og:title" content="Boom Bap Producer Pads - Free Sampler and Sequencer for Windows">
+  <meta property="og:description" content="Download Boom Bap Producer Pads, a free Windows sampler and sequencer. Chop samples, split stems, sequence drums, and arrange beats in VST3, CLAP, or standalone.">
   <meta property="og:image" content="https://edensfrequency.github.io/boom-bap-producer-pads/web/public/assets/images/screens/pads-grid.png">
+  <meta property="og:image:width" content="1496">
+  <meta property="og:image:height" content="960">
   <meta property="og:image:alt" content="The Pads tab of Boom Bap Producer Pads">
   <meta property="og:url" content="https://edensfrequency.github.io/boom-bap-producer-pads/web/">
   <meta property="og:site_name" content="EdensFrequency">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Boom Bap Producer Pads - EdensFrequency">
-  <meta name="twitter:description" content="A pad sampler and sequencer for boom bap. Pay what you want, including nothing.">
+  <meta name="twitter:title" content="Boom Bap Producer Pads - Free Sampler and Sequencer for Windows">
+  <meta name="twitter:description" content="Download Boom Bap Producer Pads, a free Windows sampler and sequencer. Chop samples, split stems, sequence drums, and arrange beats in VST3, CLAP, or standalone.">
   <meta name="twitter:image" content="https://edensfrequency.github.io/boom-bap-producer-pads/web/public/assets/images/screens/pads-grid.png">
+  <meta name="twitter:image:alt" content="The Pads tab of Boom Bap Producer Pads">
+  <meta name="robots" content="max-image-preview:large">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "@id": "https://edensfrequency.github.io/boom-bap-producer-pads/web/#application",
+  "name": "Boom Bap Producer Pads",
+  "url": "https://edensfrequency.github.io/boom-bap-producer-pads/web/",
+  "description": "Download Boom Bap Producer Pads, a free Windows sampler and sequencer. Chop samples, split stems, sequence drums, and arrange beats in VST3, CLAP, or standalone.",
+  "operatingSystem": "Windows",
+  "applicationCategory": "MultimediaApplication",
+  "featureList": [
+    "Sample chopping",
+    "Stem separation",
+    "Drum sequencing",
+    "Audio and MIDI arrangement",
+    "VST3",
+    "CLAP",
+    "Standalone"
+  ],
+  "screenshot": "https://edensfrequency.github.io/boom-bap-producer-pads/web/public/assets/images/screens/pads-grid.png",
+  "downloadUrl": "https://github.com/edensfrequency/boom-bap-producer-pads/releases/latest",
+  "softwareHelp": "https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/USAGE.md",
+  "publisher": {
+    "@type": "Organization",
+    "name": "EdensFrequency"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": 0,
+    "priceCurrency": "USD",
+    "url": "https://edensfrequency.github.io/boom-bap-producer-pads/web/#get"
+  }
+}
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -49,7 +87,7 @@
       </nav>
 
       <div class="header-actions">
-        <button class="icon-button" id="themeToggle" type="button" aria-label="Switch light or dark" title="Switch light or dark">
+        <button class="icon-button" id="themeToggle" type="button" aria-label="Light theme" aria-pressed="false" title="Switch light or dark">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v2m0 14v2M3 12h2m14 0h2M5.64 5.64l1.42 1.42m9.9 9.9 1.4 1.4m0-12.72-1.4 1.42m-9.9 9.9-1.42 1.4M12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z"/></svg>
         </button>
         <a class="button button-small button-accent" href="#get">Download</a>
@@ -68,12 +106,12 @@
     </nav>
   </header>
 
-  <main id="main">
+  <main id="main" tabindex="-1">
     <section class="hero" id="top">
       <div class="hero-photo" aria-hidden="true"></div>
       <div class="shell hero-grid">
         <div class="hero-copy">
-          <h1>Make beats with your hands</h1>
+          <h1>Boom Bap Producer Pads</h1>
           <p class="hero-lead">A pad sampler and sequencer for boom bap, with synth, electric piano, organ and string-machine voices. Chop a break, swing it until it knocks, sequence it, then arrange and mix the whole song with audio and MIDI tracks. Runs in your DAW as a VST3 or CLAP, or on its own as a DAW. Windows for now.</p>
 
           <div class="hero-actions">
@@ -105,7 +143,7 @@
       </div>
     </section>
 
-    <section class="section" id="tour">
+    <section class="section" id="tour" tabindex="-1">
       <div class="shell">
         <div class="section-head">
           <h2>The Pads tab</h2>
@@ -115,26 +153,26 @@
         <figure class="tour">
           <div class="tour-stage window">
             <img src="public/assets/images/screens/pads-grid.png" width="1496" height="960" alt="The Pads tab: a browser on the left, a four by four pad grid, the sample editor and sound controls on the right, and a keyboard along the bottom." loading="lazy" decoding="async">
-            <button class="hotspot" type="button" style="--x:9%;--y:28%" data-spot="0" aria-label="The browser">1</button>
-            <button class="hotspot" type="button" style="--x:58%;--y:12%" data-spot="1" aria-label="The tabs">2</button>
-            <button class="hotspot" type="button" style="--x:45%;--y:50%" data-spot="2" aria-label="The pads">3</button>
-            <button class="hotspot" type="button" style="--x:88%;--y:23%" data-spot="3" aria-label="The sample editor">4</button>
-            <button class="hotspot" type="button" style="--x:88%;--y:58%" data-spot="4" aria-label="The sound">5</button>
-            <button class="hotspot" type="button" style="--x:52%;--y:84%" data-spot="5" aria-label="Pattern and keys">6</button>
+            <button class="hotspot" type="button" style="--x:9%;--y:28%" data-spot="0" aria-label="The browser" aria-pressed="true">1</button>
+            <button class="hotspot" type="button" style="--x:58%;--y:12%" data-spot="1" aria-label="The tabs" aria-pressed="false">2</button>
+            <button class="hotspot" type="button" style="--x:45%;--y:50%" data-spot="2" aria-label="The pads" aria-pressed="false">3</button>
+            <button class="hotspot" type="button" style="--x:88%;--y:23%" data-spot="3" aria-label="The sample editor" aria-pressed="false">4</button>
+            <button class="hotspot" type="button" style="--x:88%;--y:58%" data-spot="4" aria-label="The sound" aria-pressed="false">5</button>
+            <button class="hotspot" type="button" style="--x:52%;--y:84%" data-spot="5" aria-label="Pattern and keys" aria-pressed="false">6</button>
           </div>
           <ol class="tour-notes" id="tourNotes">
-            <li class="is-on">Your sample folders, with favourites, recents and a preview as you scroll. Drag a sound onto a pad.</li>
-            <li>Every tab is up here, one click away. Pads, Stems, Turntable, Keys, Seq, Discover, Arrange, Bass, Synth, Mixer, Perform, Loops and My Kit, your sample library.</li>
-            <li>16 pads a bank, up to 64, and four banks. Pad 1 sits bottom left, the way it does on hardware. Choke groups, roll and note repeat.</li>
-            <li>The sample editor. Chop on the hits or in equal slices, record straight onto a pad, or Grab the last 30 seconds you played.</li>
-            <li>The sound of the selected pad: filter, envelope, pitch, the old-sampler crush modes and time-stretch. More on the Mod and Grain pages.</li>
-            <li>Swing for the pattern, groove templates, and the whole kit playable from a MIDI keyboard.</li>
+            <li class="is-on"><button type="button">Your sample folders, with favourites, recents and a preview as you scroll. Drag a sound onto a pad.</button></li>
+            <li><button type="button">Every tab is up here, one click away. Pads, Stems, Turntable, Keys, Seq, Discover, Arrange, Bass, Synth, Mixer, Perform, Loops and My Kit, your sample library.</button></li>
+            <li><button type="button">16 pads a bank, up to 64, and four banks. Pad 1 sits bottom left, the way it does on hardware. Choke groups, roll and note repeat.</button></li>
+            <li><button type="button">The sample editor. Chop on the hits or in equal slices, record straight onto a pad, or Grab the last 30 seconds you played.</button></li>
+            <li><button type="button">The sound of the selected pad: filter, envelope, pitch, the old-sampler crush modes and time-stretch. More on the Mod and Grain pages.</button></li>
+            <li><button type="button">Swing for the pattern, groove templates, and the whole kit playable from a MIDI keyboard.</button></li>
           </ol>
         </figure>
       </div>
     </section>
 
-    <section class="section section-dark" id="watch">
+    <section class="section section-dark" id="watch" tabindex="-1">
       <div class="watch-photo" aria-hidden="true"></div>
       <div class="shell">
         <div class="section-head">
@@ -144,13 +182,13 @@
         <figure class="video-frame">
           <video controls preload="none" playsinline poster="public/assets/video/trailer-poster.jpg">
             <source src="public/assets/video/boom-bap-producer-pads-trailer.mp4" type="video/mp4">
-            <a href="public/assets/video/boom-bap-producer-pads-trailer.mp4">Watch the trailer (MP4)</a>
           </video>
+          <figcaption><a href="public/assets/video/boom-bap-producer-pads-trailer.mp4">Open trailer MP4</a></figcaption>
         </figure>
       </div>
     </section>
 
-    <section class="section" id="modes">
+    <section class="section" id="modes" tabindex="-1">
       <div class="shell">
         <div class="section-head">
           <h2>The tabs</h2>
@@ -173,57 +211,57 @@
             <button class="mode-tab" role="tab" id="tab-discover" aria-controls="panel-discover" aria-selected="false" tabindex="-1">Discover</button>
           </div>
 
-          <div class="mode-panel is-on" role="tabpanel" id="panel-pads" aria-labelledby="tab-pads" data-episode="2" data-episode-title="Chop a record while it plays">
+          <div class="mode-panel is-on" role="tabpanel" tabindex="0" id="panel-pads" aria-labelledby="tab-pads" data-episode="2" data-episode-title="Chop a record while it plays">
             <div class="window"><img src="public/assets/images/screens/pads-grid.png" width="1496" height="960" alt="The Pads tab" loading="lazy" decoding="async"></div>
             <p>Load, chop and play. REX loops can spread their slices across empty pads or stay whole on one pad. Export chops as a REX loop, or save the loop WAV, individual slices and groove MIDI for your DAW.</p>
           </div>
-          <div class="mode-panel" role="tabpanel" id="panel-seq" aria-labelledby="tab-seq" data-episode="3" data-episode-title="Make it knock" hidden>
+          <div class="mode-panel" role="tabpanel" tabindex="0" id="panel-seq" aria-labelledby="tab-seq" data-episode="3" data-episode-title="Make it knock" hidden>
             <div class="window"><img src="public/assets/images/screens/sequencer.png" width="1496" height="960" alt="The Seq tab" loading="lazy" decoding="async"></div>
             <p>The whole beat in one grid. Accent, ratchet, flam and nudge on any step, and per-step changes to pan, cutoff and start. There are generators too, for when you're stuck.</p>
           </div>
-          <div class="mode-panel" role="tabpanel" id="panel-stems" aria-labelledby="tab-stems" data-episode="8" data-episode-title="Split any record" hidden>
+          <div class="mode-panel" role="tabpanel" tabindex="0" id="panel-stems" aria-labelledby="tab-stems" data-episode="8" data-episode-title="Split any record" hidden>
             <div class="window"><img src="public/assets/images/screens/stems.png" width="1496" height="960" alt="The Stems tab" loading="lazy" decoding="async"></div>
             <p>Split a loop into frequency bands, or into its drums and everything else. Solo or mute each part, then put one on a pad or drag it into your DAW.</p>
           </div>
-          <div class="mode-panel" role="tabpanel" id="panel-turntable" aria-labelledby="tab-turntable" data-episode="10" data-episode-title="Two decks" hidden>
+          <div class="mode-panel" role="tabpanel" tabindex="0" id="panel-turntable" aria-labelledby="tab-turntable" data-episode="10" data-episode-title="Two decks" hidden>
             <div class="window"><img src="public/assets/images/screens/turntable.png" width="1496" height="960" alt="The Turntable tab" loading="lazy" decoding="async"></div>
             <p>Two decks and a crossfader. Scratch something, then Deck Chop puts the cut on your pads. Load a REX loop to turn its slices into chops on empty pads, or export your deck chops as REX or WAV with slices and MIDI. No jog wheel? Scratch on a knob, the mod wheel or the pitch wheel.</p>
           </div>
-          <div class="mode-panel" role="tabpanel" id="panel-keys" aria-labelledby="tab-keys" data-episode="5" data-episode-title="Chords for days" hidden>
+          <div class="mode-panel" role="tabpanel" tabindex="0" id="panel-keys" aria-labelledby="tab-keys" data-episode="5" data-episode-title="Chords for days" hidden>
             <div class="window"><img src="public/assets/images/screens/keys.png" width="1496" height="960" alt="The Keys tab" loading="lazy" decoding="async"></div>
             <p>A piano roll for the synth, up to 32 bars, and a melody for any pad, with chords, ghost notes and a CC lane. MIDI in and out.</p>
           </div>
-          <div class="mode-panel" role="tabpanel" id="panel-synth" aria-labelledby="tab-synth" hidden>
+          <div class="mode-panel" role="tabpanel" tabindex="0" id="panel-synth" aria-labelledby="tab-synth" hidden>
             <div class="window"><img src="public/assets/images/screens/synth.png" width="1496" height="960" alt="The Synth tab" loading="lazy" decoding="async"></div>
             <p>Up to four synth tracks, each with its own sound and mixer strip. Choose Synth, Samples, Electric Piano, Organ, String Machine, FM Keys, Plucked Strings, Electric Bass, Upright Bass, Bell and Mallet or Granular. The synth still has three oscillators, wavetables, modulation, an arpeggiator and over 550 presets. The new voices share the SYNTH mixer strip, save their settings with your project and render through SYNTH-part WAV export.</p>
             <p>Shape Electric Piano with Tone, Decay and tremolo, Organ with nine drawbars and rotary, or String Machine with its envelope, tone and stereo ensemble. These three voices are built in; no sample files are needed. <a href="../docs/usage/modules/synth/organ-and-strings.md">Keyboard instrument guide</a>.</p>
             <p>Samples plays supported SFZ and DSPreset instruments. Room Upright piano and Porch Bass upright bass are optional local library packages, installed separately; their samples are not in the plugin installer. You can also load your own supported presets. <a href="../docs/usage/modules/synth/acoustic-piano-pilot.md">Sample library guide</a>.</p>
           </div>
-          <div class="mode-panel" role="tabpanel" id="panel-bass" aria-labelledby="tab-bass" data-episode="4" data-episode-title="The 808 that slides" hidden>
+          <div class="mode-panel" role="tabpanel" tabindex="0" id="panel-bass" aria-labelledby="tab-bass" data-episode="4" data-episode-title="The 808 that slides" hidden>
             <div class="window"><img src="public/assets/images/screens/bass.png" width="1496" height="960" alt="The Bass tab" loading="lazy" decoding="async"></div>
             <p>One bass line that slides. An 808, another bass sound, or your own sample, with a slide or an accent on any note.</p>
           </div>
-          <div class="mode-panel" role="tabpanel" id="panel-arrange" aria-labelledby="tab-arrange" data-episode="11" data-episode-title="A song, not a loop" hidden>
+          <div class="mode-panel" role="tabpanel" tabindex="0" id="panel-arrange" aria-labelledby="tab-arrange" data-episode="11" data-episode-title="A song, not a loop" hidden>
             <div class="window"><img src="public/assets/images/screens/arrange.png" width="1496" height="960" alt="The Arrange tab" loading="lazy" decoding="async"></div>
             <p>Chain the four banks into a song, or let it build one from your patterns, with fills and drop-outs before each hook. Give a section a Telephone, Lo-fi or Hall treatment and hear it change.</p>
             <p>Drop a vocal or a sample onto the audio lanes, or record a mic straight into the song. Launch patterns and loops on the bar and keep the take as sections. Select bars across every lane to cut, copy or duplicate, bounce a section to a pad, open a MIDI file as a song, and export a music video with a visualiser.</p>
             <p>Add MIDI tracks that each play an instrument: one of four synths, the pads or the bass. Double-click a MIDI clip to edit it in a docked piano roll. Right-click a track to delete it, with undo. Export audio tracks as aligned WAVs and MIDI clips by track. In the standalone app, Use as DAW lets the timeline play the whole song, sections optional.</p>
           </div>
-          <div class="mode-panel" role="tabpanel" id="panel-mixer" aria-labelledby="tab-mixer" data-episode="6" data-episode-title="Pump it" hidden>
+          <div class="mode-panel" role="tabpanel" tabindex="0" id="panel-mixer" aria-labelledby="tab-mixer" data-episode="6" data-episode-title="Pump it" hidden>
             <div class="window"><img src="public/assets/images/screens/mixer.png" width="1496" height="960" alt="The Mixer tab" loading="lazy" decoding="async"></div>
             <p>A strip for every sound, and one for every audio track in Arrange with its own fader, pan, mute, solo and meter. Four buses and a master rack. The master has LUFS, true peak and a correlation meter, so you can tell when it's loud enough.</p>
             <p>Cue any strip in your headphones, put a pad or the bass up to half a second ahead of the beat or behind it, load your own impulse responses into the Convolution Reverb, and switch any insert on and off from a controller button or the song.</p>
           </div>
-          <div class="mode-panel" role="tabpanel" id="panel-perform" aria-labelledby="tab-perform" hidden>
+          <div class="mode-panel" role="tabpanel" tabindex="0" id="panel-perform" aria-labelledby="tab-perform" hidden>
             <div class="window"><img src="public/assets/images/screens/perform.png" width="1496" height="960" alt="The Perform tab" loading="lazy" decoding="async"></div>
             <p>Four macros that each move up to eight controls, and four XY pads: two for the macros, a filter and a beat repeat. Put them on your controller and play the mix.</p>
           </div>
-          <div class="mode-panel" role="tabpanel" id="panel-loops" aria-labelledby="tab-loops" hidden>
+          <div class="mode-panel" role="tabpanel" tabindex="0" id="panel-loops" aria-labelledby="tab-loops" hidden>
             <div class="window"><img src="public/assets/images/screens/loops.png" width="1496" height="960" alt="The Loops tab" loading="lazy" decoding="async"></div>
             <p>Four tape loops that play beside your pads, locked to the beat like a tape machine. Half or double speed, reverse, and a Wear knob for that worn-tape wobble and hiss. They're in your exports, with their own strip on the mixer.</p>
             <p>Record a loop straight in, in time with the song, then stack layers on it like a looper pedal: switch each one in and out from your controller, turn it down, transpose or reverse it, and flatten them when you're done.</p>
           </div>
-          <div class="mode-panel" role="tabpanel" id="panel-discover" aria-labelledby="tab-discover" data-episode="9" data-episode-title="Dig the crate" hidden>
+          <div class="mode-panel" role="tabpanel" tabindex="0" id="panel-discover" aria-labelledby="tab-discover" data-episode="9" data-episode-title="Dig the crate" hidden>
             <div class="window"><img src="public/assets/images/screens/discover.png" width="1496" height="960" alt="The Discover tab" loading="lazy" decoding="async"></div>
             <p>Dig through your own crates: every file analysed for tempo, key and sound, filtered, rated and dragged straight into your DAW. And a reference crate to listen to. Nothing gets downloaded or ripped.</p>
           </div>
@@ -269,7 +307,7 @@
       </div>
     </section>
 
-    <section class="section section-dark" id="story">
+    <section class="section section-dark" id="story" tabindex="-1">
       <div class="shell story-grid">
         <figure class="story-photo">
           <img src="https://images.unsplash.com/photo-1777425147375-f262c53c1162?w=900&q=70&auto=format&fit=crop" width="900" height="1200" alt="Fingers flicking through a crate of records" loading="lazy" decoding="async">
@@ -327,7 +365,7 @@
       </div>
     </section>
 
-    <section class="get-section" id="get">
+    <section class="get-section" id="get" tabindex="-1">
       <div class="shell get-grid">
         <div class="get-copy">
           <h2>Pay what you want</h2>
@@ -343,23 +381,24 @@
         <form class="buy" id="buyForm" novalidate>
           <label class="price-field" for="priceInput">
             <span class="price-label">Your price</span>
-            <span class="price-box"><span class="currency">US$</span><input id="priceInput" name="price" type="number" inputmode="decimal" min="0" step="1" value="0" aria-describedby="priceHelp"></span>
+            <span class="price-box"><span class="currency">US$</span><input id="priceInput" name="price" type="number" inputmode="decimal" min="0" step="0.01" value="0" aria-describedby="priceHelp"></span>
           </label>
           <div class="price-chips" role="group" aria-label="Quick amounts">
-            <button type="button" data-amount="0" class="is-on">$0</button>
-            <button type="button" data-amount="5">$5</button>
-            <button type="button" data-amount="10">$10</button>
-            <button type="button" data-amount="25">$25</button>
+            <button type="button" data-amount="0" aria-pressed="true" class="is-on">$0</button>
+            <button type="button" data-amount="5" aria-pressed="false">$5</button>
+            <button type="button" data-amount="10" aria-pressed="false">$10</button>
+            <button type="button" data-amount="25" aria-pressed="false">$25</button>
           </div>
           <p class="price-help" id="priceHelp">Minimum $0. Any amount gets the same download.</p>
           <button class="button button-ink button-wide button-large" type="submit" id="buyButton">Download free</button>
           <p class="buy-note" id="buyNote" role="status" aria-live="polite"></p>
+          <noscript><p><a href="https://github.com/edensfrequency/boom-bap-producer-pads/releases/latest">Download from GitHub</a></p></noscript>
           <p class="release-line"><span data-release-version>v1.775.0</span>, released <span data-release-date>13 December 2026</span>, <span data-release-size>Windows installer</span>. <a href="https://github.com/edensfrequency/boom-bap-producer-pads/releases">All releases and notes</a></p>
         </form>
       </div>
     </section>
 
-    <section class="section" id="faq">
+    <section class="section" id="faq" tabindex="-1">
       <div class="shell faq-grid">
         <h2>Questions people ask</h2>
         <div class="faq-list">
@@ -404,7 +443,7 @@
         <div class="radio-card" data-radio-player>
           <div class="radio-art" aria-hidden="true">EF</div>
           <div class="radio-info">
-            <p class="radio-status" data-radio-status>Preparing station…</p>
+            <p class="radio-status" data-radio-status role="status">Preparing station…</p>
             <h3 data-radio-title>EdensFrequency Radio</h3>
             <p data-radio-detail>Add the first owned beats to <code>web/public/radio/catalog.json</code> to begin programming.</p>
             <div class="radio-actions">
@@ -438,15 +477,16 @@
         <a href="https://github.com/edensfrequency/boom-bap-producer-pads/releases">Releases</a>
         <a href="https://github.com/edensfrequency">GitHub</a>
         <a href="https://www.edensfrequency.online">edensfrequency.online</a>
+        <a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/USAGE.md">User guide</a>
         <a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/LICENSE.md">License</a>
       </nav>
       <p class="footer-credit">Photos from <a href="https://unsplash.com">Unsplash</a>.</p>
     </div>
   </footer>
 
-  <script src="public/assets/scripts/app.js?v=7"></script>
-  <script src="public/assets/scripts/pads.js?v=6"></script>
-  <script src="public/assets/scripts/store.js?v=7"></script>
-  <script src="public/assets/scripts/radio.js?v=1"></script>
+  <script src="public/assets/scripts/app.js?v=8"></script>
+  <script src="public/assets/scripts/pads.js?v=7"></script>
+  <script src="public/assets/scripts/store.js?v=8"></script>
+  <script src="public/assets/scripts/radio.js?v=2"></script>
 </body>
 </html>

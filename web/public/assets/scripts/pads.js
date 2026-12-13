@@ -58,7 +58,7 @@
   let ctx = null, master = null, analyser = null, data = null;
   const buffers = new Map();
   const chokes = new Map();     // group -> currently sounding gain node
-  let loading = null, armed = false, metering = false, pending = null;
+  let loading = null, metering = false, pending = null;
 
   // ---- build the grid
   const padEls = new Map();
@@ -152,7 +152,7 @@
     analyser.smoothingTimeConstant = 0.72;
     data = new Uint8Array(analyser.frequencyBinCount);
     buildGrit();
-    master.connect(analyser);
+    master.connect(gritOn ? gritIn : analyser);
     analyser.connect(ctx.destination);
     startMetering();
     return ctx;
@@ -188,8 +188,9 @@
 
   function loadKit() {
     if (loading) return loading;
+    const ids = [...new Set(Object.values(KIT).map((k) => k[0]))].filter((id) => !buffers.has(id));
+    if (!ids.length) return Promise.resolve();
     setStatus('Loading kit…');
-    const ids = [...new Set(Object.values(KIT).map((k) => k[0]))];
     loading = Promise.all(ids.map((id) =>
       fetchSoon(BASE + id + '.wav?v=' + KIT_VERSION)
         .then((r) => { if (!r.ok) throw new Error(r.status); return r.arrayBuffer(); })
@@ -198,10 +199,16 @@
         .catch(() => {})
     )).then(() => {
       drawAllWaves();
-      setStatus(buffers.size ? 'Editing pad ' + selectedPad + ' (' + KIT[selectedPad][1] + ')'
-                             : 'Kit could not load — the pads still respond.',
-                buffers.size ? '' : 'warn');
-    });
+      if (pending && !document.hidden) voice(pending.n, pending.velocity);
+      pending = null;
+      const missing = 16 - buffers.size;
+      if (missing) {
+        setStatus(buffers.size ? missing + ' sounds unavailable. Play a missing pad to retry.'
+                               : 'Kit unavailable. Play a pad to retry.', 'warn');
+      } else {
+        editing(selectedPad);
+      }
+    }).finally(() => { loading = null; });
     return loading;
   }
 
@@ -271,10 +278,13 @@
     if (!supported) return;
 
     ensureCtx();
-    if (ctx.state === 'suspended') ctx.resume();
-    if (!armed) { armed = true; loadKit(); }
-
-    if (!buffers.get(KIT[n][0])) { pending = { n: n, velocity: velocity }; return; }
+    if (ctx.state === 'suspended') ctx.resume().catch(() => setStatus('Audio could not start. Try again.', 'warn'));
+    if (!buffers.has(KIT[n][0])) {
+      pending = { n, velocity };
+      loadKit();
+      return;
+    }
+    pending = null;
     voice(n, velocity);
   }
 
@@ -346,7 +356,6 @@
   }
 
   function stopBeat() {
-    if (!beatTimer) return;
     clearInterval(beatTimer);
     beatTimer = null;
     beatButton?.setAttribute('aria-pressed', 'false');
@@ -355,16 +364,17 @@
   }
 
   beatButton?.addEventListener('click', () => {
-    if (beatTimer) { stopBeat(); return; }
+    if (beatButton.getAttribute('aria-pressed') === 'true') { stopBeat(); return; }
     if (!supported) { setStatus('Your browser cannot play audio here.', 'warn'); return; }
     ensureCtx();
-    if (ctx.state === 'suspended') ctx.resume();
-    armed = true;
+    if (ctx.state === 'suspended') ctx.resume().catch(() => setStatus('Audio could not start. Try again.', 'warn'));
     beatButton.setAttribute('aria-pressed', 'true');
     const label = beatButton.querySelector('span');
     if (label) label.textContent = 'Stop the beat';
     loadKit().then(() => {
       if (beatButton.getAttribute('aria-pressed') !== 'true') return;
+      if (!buffers.size) { stopBeat(); return; }
+      if (beatTimer) return;
       nextStep = 0;
       nextTime = ctx.currentTime + 0.08;
       scheduleBeat();
@@ -391,7 +401,7 @@
     setStatus(on ? 'Swing on: the off 16ths land late. That’s the knock.' : 'Swing off: dead on the grid. Hear how stiff it gets?');
   });
   wireSwitch('gritSwitch', 'On', 'Off', (on) => {
-    if (supported) { ensureCtx(); setGrit(on); }
+    if (supported) setGrit(on);
     setStatus(on ? 'Grit on: fewer bits, the top rolled off. Old-sampler crunch.' : 'Grit off: the clean kit.');
   });
 
@@ -426,17 +436,6 @@
     }).catch(() => setStatus('MIDI access was blocked.', 'warn'));
   });
 
-  if (supported && 'IntersectionObserver' in window) {
-    const io = new IntersectionObserver((entries) => {
-      if (!entries.some((en) => en.isIntersecting)) return;
-      io.disconnect();
-      ensureCtx();
-      armed = true;
-      loadKit();
-    }, { threshold: 0.2 });
-    io.observe(grid);
-  }
-
   // velocity from where the pad was struck: top = soft, bottom = hard
   function velocityFromPoint(el, clientY) {
     const r = el.getBoundingClientRect();
@@ -446,24 +445,21 @@
 
   grid.addEventListener('pointerdown', (e) => {
     const b = e.target.closest('.pad');
-    if (!b) return;
+    if (!b || e.button !== 0) return;
     e.preventDefault();
     trigger(Number(b.dataset.pad), velocityFromPoint(b, e.clientY));
   });
 
-  grid.addEventListener('keydown', (e) => {
-    if (e.key !== 'Enter' && e.key !== ' ') return;
-    const b = e.target.closest('.pad');
-    if (!b) return;
-    e.preventDefault();
-    trigger(Number(b.dataset.pad), 104);
+  // Native button activation covers keyboard and assistive technology clicks.
+  grid.addEventListener('click', (event) => {
+    const pad = event.target.closest('.pad');
+    if (pad && event.detail === 0) trigger(Number(pad.dataset.pad), 104);
   });
 
   document.addEventListener('keydown', (e) => {
-    if (e.metaKey || e.ctrlKey || e.altKey || e.repeat) return;
+    if (e.defaultPrevented || e.isComposing || e.metaKey || e.ctrlKey || e.altKey || e.repeat) return;
     const t = e.target;
-    if (t && (t.isContentEditable || /^(input|textarea|select)$/i.test(t.tagName))) return;
-    if (t && t.classList && t.classList.contains('pad')) return;
+    if (t?.closest?.('input, textarea, select, button, a, summary, audio, video, [contenteditable]:not([contenteditable=false])')) return;
     const n = KEYS[e.key.toLowerCase()];
     if (!n) return;
     e.preventDefault();

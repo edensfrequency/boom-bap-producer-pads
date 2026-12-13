@@ -25,25 +25,43 @@
       return response.json();
     })
     .then((catalog) => {
-    const tracks = Array.isArray(catalog.tracks) ? catalog.tracks : [];
-    if (!tracks.length) {
-      status.textContent = 'Station setup';
-      return;
-    }
-    const first = tracks[0];
-    title.textContent = first.title || 'EdensFrequency Radio';
-    detail.textContent = `${first.artist || 'EdensFrequency'} · ${first.bpm || ''} BPM${first.key ? ` · ${first.key}` : ''}`;
-    if (catalog.streamUrl) {
-      audio.src = catalog.streamUrl;
+      const tracks = Array.isArray(catalog.tracks) ? catalog.tracks : [];
+      const first = tracks[0];
+      if (first) {
+        title.textContent = first.title || catalog.station || 'EdensFrequency Radio';
+        detail.textContent = [
+          first.artist, first.bpm ? first.bpm + ' BPM' : '', first.key
+        ].filter(Boolean).join(' · ');
+      }
+      if (!catalog.streamUrl) {
+        status.textContent = 'Awaiting stream';
+        return;
+      }
+      const stream = new URL(catalog.streamUrl, document.baseURI);
+      if (stream.protocol !== 'https:' && stream.protocol !== 'http:') throw new Error('Unsupported stream protocol');
+      audio.src = stream.href;
+      const stopped = () => { play.textContent = 'Listen live'; };
+      audio.addEventListener('playing', () => {
+        play.textContent = 'Pause stream';
+        status.textContent = 'Live';
+      });
+      audio.addEventListener('pause', stopped);
+      audio.addEventListener('ended', stopped);
+      const unavailable = () => {
+        stopped();
+        status.textContent = 'Stream unavailable. Try again.';
+      };
+      audio.addEventListener('error', unavailable);
       play.disabled = false;
       status.textContent = 'Stream ready';
       play.addEventListener('click', () => {
-        if (audio.paused) { audio.play(); play.textContent = 'Pause stream'; }
-        else { audio.pause(); play.textContent = 'Listen live'; }
+        if (audio.paused) {
+          if (audio.error) audio.load();
+          audio.play().catch((error) => { if (error.name !== 'AbortError') unavailable(); });
+        } else {
+          audio.pause();
+        }
       });
-    } else {
-      status.textContent = 'Awaiting stream';
-    }
     })
-    .catch(() => { status.textContent = 'Station setup'; });
+    .catch(() => { status.textContent = 'Station unavailable'; });
 })();

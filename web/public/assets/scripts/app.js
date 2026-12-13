@@ -1,30 +1,45 @@
 (() => {
   const root = document.documentElement;
   const themeButton = document.getElementById('themeToggle');
-  const stored = localStorage.getItem('bbpp-theme');
-  if (stored) root.dataset.theme = stored;
+  const setTheme = (theme) => {
+    root.dataset.theme = theme;
+    themeButton?.setAttribute('aria-pressed', String(theme === 'light'));
+  };
+  let stored;
+  try { stored = localStorage.getItem('bbpp-theme'); } catch {}
+  setTheme(stored === 'light' ? 'light' : 'dark');
 
   themeButton?.addEventListener('click', () => {
     const next = root.dataset.theme === 'light' ? 'dark' : 'light';
-    root.dataset.theme = next;
-    localStorage.setItem('bbpp-theme', next);
+    setTheme(next);
+    try { localStorage.setItem('bbpp-theme', next); } catch {}
   });
 
   const mobileNavToggle = document.getElementById('mobileNavToggle');
   const mobileNav = document.getElementById('mobileNav');
-  mobileNavToggle?.addEventListener('click', () => {
-    const isOpen = !mobileNav.hidden;
-    mobileNav.hidden = isOpen;
-    mobileNavToggle.setAttribute('aria-expanded', String(!isOpen));
-  });
-  mobileNav?.querySelectorAll('a').forEach((link) => {
-    link.addEventListener('click', () => {
-      mobileNav.hidden = true;
-      mobileNavToggle?.setAttribute('aria-expanded', 'false');
+  const setMenu = (open, restoreFocus = false) => {
+    mobileNav.hidden = !open;
+    mobileNavToggle.setAttribute('aria-expanded', String(open));
+    mobileNavToggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    if (restoreFocus) mobileNavToggle.focus();
+  };
+  if (mobileNavToggle && mobileNav) {
+    mobileNavToggle.addEventListener('click', () => setMenu(mobileNav.hidden));
+    mobileNav.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => {
+        const section = document.getElementById(link.hash.slice(1));
+        setMenu(false, !section);
+        section?.focus({ preventScroll: true });
+      });
     });
-  });
-
-
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && !mobileNav.hidden) setMenu(false, true);
+    });
+    document.addEventListener('pointerdown', (event) => {
+      if (!mobileNav.hidden && !mobileNav.contains(event.target)
+          && !mobileNavToggle.contains(event.target)) setMenu(false);
+    });
+  }
 
   // mode viewer: roving-tabindex tablist
   const tablist = document.querySelector('.mode-tabs');
@@ -37,7 +52,11 @@
         t.setAttribute('aria-selected', String(on));
         t.tabIndex = on ? 0 : -1;
         const panel = document.getElementById(t.getAttribute('aria-controls'));
-        if (panel) { panel.hidden = !on; panel.classList.toggle('is-on', on); }
+        if (panel) {
+          panel.hidden = !on;
+          panel.classList.toggle('is-on', on);
+          if (!on) panel.querySelector('video')?.pause();
+        }
       });
     };
     tablist.addEventListener('click', (e) => {
@@ -69,11 +88,14 @@
   const spots = [...document.querySelectorAll('.hotspot')];
   const notes = [...document.querySelectorAll('#tourNotes li')];
   const pick = (i) => {
-    spots.forEach((b, j) => b.classList.toggle('is-on', j === i));
+    spots.forEach((b, j) => {
+      b.classList.toggle('is-on', j === i);
+      b.setAttribute('aria-pressed', String(j === i));
+    });
     notes.forEach((li, j) => li.classList.toggle('is-on', j === i));
   };
   spots.forEach((b) => b.addEventListener('click', () => pick(Number(b.dataset.spot))));
-  notes.forEach((li, i) => li.addEventListener('click', () => pick(i)));
+  notes.forEach((li, i) => li.querySelector('button').addEventListener('click', () => pick(i)));
   if (spots.length) pick(0);
 
   // each tab that has one gets its one-minute episode: a button under the
@@ -81,27 +103,50 @@
   document.querySelectorAll('.mode-panel[data-episode]').forEach((panel) => {
     const n = panel.dataset.episode;
     const frame = panel.querySelector('.window');
+    if (!frame) return;
+    const screenshot = frame.firstElementChild;
     const button = document.createElement('button');
+    const watchLabel = 'Watch: ' + panel.dataset.episodeTitle;
     button.type = 'button';
     button.className = 'watch-button';
-    button.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>'
-      + '<span>Watch it: ' + panel.dataset.episodeTitle + ' <small>1 min</small></span>';
-    frame.after(button);
+    button.textContent = watchLabel;
+    const message = document.createElement('p');
+    message.setAttribute('role', 'status');
+    message.hidden = true;
+    frame.after(button, message);
+    let video;
+    const showScreenshot = () => {
+      video.pause();
+      video.removeAttribute('src');
+      video.load();
+      video = null;
+      frame.replaceChildren(screenshot);
+      button.textContent = watchLabel;
+      button.focus();
+    };
     button.addEventListener('click', () => {
-      const video = document.createElement('video');
+      message.hidden = true;
+      if (video) {
+        showScreenshot();
+        return;
+      }
+      video = document.createElement('video');
       video.controls = true;
       video.playsInline = true;
-      video.preload = 'auto';
+      video.setAttribute('aria-label', panel.dataset.episodeTitle);
       video.poster = 'public/assets/video/episodes/ep' + n + '.jpg';
       video.src = 'public/assets/video/episodes/ep' + n + '.mp4';
+      video.addEventListener('error', (event) => {
+        if (event.target !== video) return;
+        showScreenshot();
+        message.hidden = false;
+        message.textContent = 'Video unavailable. Try again.';
+      }, { once: true });
       frame.replaceChildren(video);
+      button.textContent = 'Back to screenshot';
+      video.focus();
       video.play().catch(() => {});
-      button.remove();
     });
-  });
-  // a video still playing when you switch tabs stops
-  document.querySelector('.mode-tabs')?.addEventListener('click', () => {
-    document.querySelectorAll('.mode-panel[hidden] video').forEach((v) => v.pause());
   });
 
   // Version history is generated from the public changelog, including untagged versions.
