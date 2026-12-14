@@ -2,5 +2,10 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://edensfrequency.github.io/boom-bap-producer-pads/web/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <image:image xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+      <image:loc>https://edensfrequency.github.io/boom-bap-producer-pads/web/public/assets/images/screens/pads-grid.png</image:loc>
+      <image:title>Boom Bap Producer Pads pad grid sampler and sequencer</image:title>
+    </image:image>
   </url>
 </urlset>

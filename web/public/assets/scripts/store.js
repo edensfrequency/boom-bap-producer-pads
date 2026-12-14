@@ -19,6 +19,7 @@
   'use strict';
 
   const STORE_URL = ''; // TODO: the pay-what-you-want product link, when there is one
+  const paymentsEnabled = STORE_URL.length > 0;
 
   const REPO = 'edensfrequency/boom-bap-producer-pads';
   const RELEASES = 'https://github.com/' + REPO + '/releases/latest';
@@ -42,9 +43,11 @@
     const valid = Number.isFinite(v) && input.validity.valid;
     help.classList.toggle('is-error', !valid);
     input.setAttribute('aria-invalid', String(!valid));
-    help.textContent = valid ? 'Minimum $0. Any amount gets the same download.' : 'Enter $0 or more, with up to two decimal places.';
+    help.textContent = !paymentsEnabled
+      ? 'Payments are not enabled yet. The download is free; an entered amount will not be charged.'
+      : valid ? 'Minimum $0. Any amount gets the same download.' : 'Enter $0 or more, with up to two decimal places.';
     button.disabled = !valid;
-    button.textContent = !valid || v === 0 ? 'Download free' : 'Pay $' + formatAmount(v) + ' & download';
+    button.textContent = !valid || !paymentsEnabled || v === 0 ? 'Download free' : 'Pay $' + formatAmount(v) + ' & download';
     chips.forEach((chip) => {
       const selected = valid && Number(chip.dataset.amount) === v;
       chip.classList.toggle('is-on', selected);
@@ -75,7 +78,7 @@
       return;
     }
     note.textContent = v > 0
-      ? 'Thank you! Paying isn’t switched on yet, so the download is free for now. As an early adopter you get this free.'
+      ? 'Payments are not enabled yet, so no amount was charged. Your free download is starting.'
       : 'Enjoy it. Your download is starting.';
     window.location.href = downloadUrl;
   });

@@ -68,14 +68,14 @@ The app is intentionally relative-path based, so it works under:
 
 `https://edensfrequency.github.io/boom-bap-producer-pads/web/`
 
-## Current feature copy
+## Release maintenance
 
-The v1.580.0 page adds, per tab, the song work (audio clips, recording,
-launching, bar selection, bounce, MIDI songs, music video), the mixer's cue,
-timing, Convolution Reverb and insert switching, loop recording with layers,
-the four newer keyboard voices, and a "New in v1.580.0" list in place of the
-development preview. Screenshots are the reviewed v1.580.0 neutral-demo
-images (Tools/TakeScreenshots.ps1, copied from assets/screen-shots).
-Cache revision v19 refreshes the PWA.
+The landing page shows the current release and its recent changelog entries.
+Run `python Tools/UpdateWebChangelog.py` after changing the end-user
+changelog; `Tools/CheckWebsite.ps1` checks that the release heading, version,
+history and screenshots agree before public sync. Update `sw.js`'s cache
+revision when changing cached shell assets.
 
-The page currently uses remote Google Fonts. If fully offline operation is required, vendor the fonts locally and update `styles.css`.
+The page uses a remote Google Font and hotlinked Unsplash photos. Those
+elements need an internet connection; the locally stored app shell and demo
+audio remain available after the PWA has been visited.

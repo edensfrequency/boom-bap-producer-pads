@@ -3,9 +3,10 @@
 
 # Website screenshots
 
-Screenshots shown in the website's "twelve tabs"
-feature viewer, one per tab. Copies of the user guides' pictures in
-`assets/screen-shots/`, taken with the neutral demo session.
+Screenshots shown in the website's feature viewer. Copies of the user
+guides' pictures in `assets/screen-shots/`, taken with the neutral demo
+session. MY KIT has a separate user guide and is not included in this
+viewer yet; add it after a reviewed screenshot is available.
 
 | File | Shows |
 |---|---|

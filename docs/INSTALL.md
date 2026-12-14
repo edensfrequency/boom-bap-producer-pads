@@ -29,8 +29,9 @@ flowchart TD
 
 ## Recommended: the installer
 
-Download `BoomBapProducerPadsSetup-X.Y.Z.exe` from the project's Releases
-page and run it. The wizard installs both the VST3 (into the shared system
+Download the latest `BoomBapProducerPadsSetup-X.Y.Z.exe` from the
+[project's Releases page](https://github.com/edensfrequency/boom-bap-producer-pads/releases/latest)
+and run it. The wizard installs both the VST3 (into the shared system
 VST3 folder every host scans, or a folder you choose) and the standalone
 app, and silently installs the WebView2 Runtime if it isn't already on your
 system (needed for the DISCOVER tab's YouTube embed — most Windows 11

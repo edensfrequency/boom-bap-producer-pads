@@ -219,6 +219,7 @@ h2 { font-size: clamp(2.8rem, 6.4vw, 5.2rem); }
 .mode-tab:hover { color: var(--text); }
 .mode-tab.is-on { color: var(--text); text-decoration-color: var(--amber); }
 .mode-panel p { margin-top: 22px; max-width: 44rem; color: var(--text-2); font-size: 1.05rem; }
+.mode-panel p.screen-caption { margin-top: 8px; color: var(--text-3); font-size: 0.9rem; }
 .mode-panel.is-on .window { animation: rise 0.4s var(--ease) both; }
 @keyframes rise { from { opacity: 0.4; transform: translateY(6px); } }
 
@@ -402,6 +403,7 @@ h2 { font-size: clamp(2.8rem, 6.4vw, 5.2rem); }
 .mode-tab:hover { color: var(--text); }
 .mode-tab.is-on { color: var(--text); text-decoration-color: var(--amber); }
 .mode-panel p { margin-top: 22px; max-width: 44rem; color: var(--text-2); font-size: 1.05rem; }
+.mode-panel p.screen-caption { margin-top: 8px; color: var(--text-3); font-size: 0.9rem; }
 .mode-panel.is-on .window { animation: rise 0.4s var(--ease) both; }
 @keyframes rise { from { opacity: 0.4; transform: translateY(6px); } }
 
