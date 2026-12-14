@@ -55,7 +55,8 @@ videos the same way any website embeds one.
     until the project is closed, but won't find the file next time. The
     **Delete** key does the same from the list.
   - **Right-click** a clip for all of the above, plus Play, Load to Pad,
-    Send to Empty Pad, Send to Deck, Show in Explorer and Remove from
+    Send to Empty Pad, Send to Deck, Send to Deck & Auto Chop, Show in
+    Explorer and Remove from
     Crate. Right-click a folder to open it or show it in Explorer. Folders
     themselves are never renamed or deleted from here.
 - Click a file to select and preview it. Audio plays through the
@@ -75,6 +76,16 @@ videos the same way any website embeds one.
 - Sent to the deck, it switches to the
   TURNTABLE tab once it's there — ready to scratch, or to chop onto pads
   with [Deck Chop](../turntable/turntable-tab.md#deck-chop).
+- **Send to Deck & Auto Chop** in a clip's right-click menu combines those
+  steps. Choose **8 or 16 strong phrases**, a **low, medium or high sensitivity**
+  transient split, **Every bar**, **Every beat**, **4, 8 or 16 even slices**,
+  **8 random slices** or **Split at silence**. The record loads on deck 1; the chosen recipe then
+  chops the marked In/Out range (an In alone runs to the end; no markers uses
+  the whole record) and
+  fills empty pads in the active bank, leaving occupied pads alone. The
+  TURNTABLE tab opens with the new chop markers and the first chop selected.
+  The entire chop is one Undo step. If the bank has no empty pads, the lane
+  explains why it could not make chops.
 - **Videos work too.** All three destinations load a video's **soundtrack**, exactly
   like an audio file: chop a music video, a live clip or a phone
   recording the same way you'd chop a record. A few things to know:

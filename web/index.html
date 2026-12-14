@@ -122,7 +122,7 @@
               <span>Play a beat</span>
             </button>
           </div>
-          <p class="hero-note">Pay what you want, $0 included. Latest release: <span data-release-version>v1.806.0</span>. <a href="#development">See what is in development</a>.</p>
+          <p class="hero-note">Pay what you want, $0 included. Latest release: <span data-release-version>v1.813.0</span>. <a href="#development">See what is in development</a>.</p>
         </div>
 
         <figure class="plugin-pads" aria-label="A playable 16-pad demo kit, drawn the way the plugin draws it">
@@ -336,16 +336,16 @@
     <section class="section" id="development">
       <div class="shell">
         <div class="section-head">
-          <h2>New in v1.806.0</h2>
-          <p>Edit notes and steps from the keyboard, and place reference video precisely in Arrange.</p>
+          <h2>New in v1.813.0</h2>
+          <p>Chop samples from Discover, preview slicing before applying it, and reshape warp playback directly in the waveform.</p>
         </div>
         <ul>
-          <li><strong>Edit Synth notes as a group.</strong> Select notes by matching pitch or start time, adjust velocity and length, and transpose chords without changing their intervals.</li>
-          <li><strong>Keep note edits inside the clip.</strong> Synth duplication preserves whole notes, and quantize and humanize respect note lengths at the clip boundary.</li>
-          <li><strong>Edit Arrange MIDI with the keyboard.</strong> Move, transpose, resize, duplicate and navigate individual notes. Escape cancels an active drag or clears the selection.</li>
-          <li><strong>Score to picture.</strong> Place a reference video at the playhead, reset its trim, and enter exact times checked against the file duration.</li>
-          <li><strong>Navigate and edit drum patterns.</strong> Use Home, End, Page Up and Page Down in the step grid, then adjust velocity across the lit steps in a selected range.</li>
-          <li><strong>Keep randomization predictable.</strong> Ordinary Randomize gets density from the active steps, and a seeded roll that changes nothing leaves Undo history intact.</li>
+          <li><strong>Drag warp playback targets.</strong> Move a marker’s playback point in the waveform while its source hit stays fixed; each drag is one undo step.</li>
+          <li><strong>Chop Discover clips onto pads.</strong> Send a local clip to Turntable and choose phrase, transient, beat, even, random or silence-split recipes, bounded by its marked range.</li>
+          <li><strong>Preview slicing before Apply.</strong> Audition the exact destination regions, check pad capacity and commit the cached plan in one undo step.</li>
+          <li><strong>Work faster with computer keys.</strong> See key legends on pads and move the active 4×4 key window with [ and ].</li>
+          <li><strong>Shape manual chops with confidence.</strong> Audition destination pads; markers stay ordered, respect capacity and follow trim edits.</li>
+          <li><strong>Edit the pattern and arrangement by keyboard.</strong> Navigate sequencer pages, edit selected velocities, and place or trim reference video precisely.</li>
           <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md">Full notes for every release</a>.</li>
         </ul>
       </div>
@@ -361,16 +361,16 @@
         <div class="changelog">
           <h3>What changed lately</h3>
           <ol class="release-list" id="releaseList">
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#18130--2026-12-14"><b>v1.813.0</b><span>PADS: Drag the playback handles on warp markers directly in the waveform.</span><time datetime="2026-12-14">14 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#18120--2026-12-14"><b>v1.812.0</b><span>DISCOVER: Auto Chop offers phrase, transient, beat-grid, even, random and silence-split recipes, using the clip&#x27;s marked range.</span><time datetime="2026-12-14">14 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#18110--2026-12-14"><b>v1.811.0</b><span>DISCOVER: Send a local clip to deck 1 and chop its marked range onto empty pads with a phrase, transient or beat recipe.</span><time datetime="2026-12-14">14 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#18100--2026-12-14"><b>v1.810.0</b><span>PADS: Preview any slicing mode using the exact regions Apply will commit.</span><time datetime="2026-12-14">14 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#18090--2026-12-14"><b>v1.809.0</b><span>PADS: Audition manual chops from their highlighted destination pads.</span><time datetime="2026-12-14">14 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#18080--2026-12-14"><b>v1.808.0</b><span>PADS: Use [ and ] to move through the active bank&#x27;s computer-key pad window; each bank remembers its window for the editor session.</span><time datetime="2026-12-14">14 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#18070--2026-12-14"><b>v1.807.0</b><span>PADS: Key Pads displays the computer-key mapping on each reachable pad.</span><time datetime="2026-12-14">14 Dec</time></a></li>
             <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#18060--2026-12-13"><b>v1.806.0</b><span>SEQ: A seeded roll that reproduces the current hits preserves undo and redo history.</span><time datetime="2026-12-13">13 Dec</time></a></li>
             <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#18050--2026-12-13"><b>v1.805.0</b><span>SEQ: Ordinary Randomize ignores hits beyond the active pattern length when estimating density.</span><time datetime="2026-12-13">13 Dec</time></a></li>
             <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#18040--2026-12-13"><b>v1.804.0</b><span>SEQ: Velocity shortcuts adjust all lit steps in the selected range while leaving unlit steps unchanged.</span><time datetime="2026-12-13">13 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#18030--2026-12-13"><b>v1.803.0</b><span>SEQ: Escape clears the selected step range without moving the cursor.</span><time datetime="2026-12-13">13 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#18020--2026-12-13"><b>v1.802.0</b><span>SEQ: Page Up and Page Down switch sequencer pages from the grid.</span><time datetime="2026-12-13">13 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#18010--2026-12-13"><b>v1.801.0</b><span>SEQ: Home and End move the step cursor to the pattern boundaries.</span><time datetime="2026-12-13">13 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#18000--2026-12-13"><b>v1.800.0</b><span>ARRANGE: Exact video trim limits are checked against the decoded file duration when available.</span><time datetime="2026-12-13">13 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#17990--2026-12-13"><b>v1.799.0</b><span>ARRANGE: Scrubbing or stopping the transport past the trimmed range parks the preview at the chosen trim end.</span><time datetime="2026-12-13">13 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#17980--2026-12-13"><b>v1.798.0</b><span>ARRANGE: The trim slider keeps an open-ended trim when the right handle is at the end of the video.</span><time datetime="2026-12-13">13 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#17970--2026-12-13"><b>v1.797.0</b><span>ARRANGE: Exact video placement rejects invalid numbers and empty or reversed trim ranges without applying partial edits.</span><time datetime="2026-12-13">13 Dec</time></a></li>
           </ol>
           <p><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md">Full changelog</a></p>
         </div>
@@ -405,7 +405,7 @@
           <button class="button button-ink button-wide button-large" type="submit" id="buyButton">Download free</button>
           <p class="buy-note" id="buyNote" role="status" aria-live="polite"></p>
           <noscript><p><a href="https://github.com/edensfrequency/boom-bap-producer-pads/releases/latest">Download from GitHub</a></p></noscript>
-          <p class="release-line"><span data-release-version>v1.806.0</span>, released <span data-release-date>13 December 2026</span>, <span data-release-size>Windows installer</span>. <a href="https://github.com/edensfrequency/boom-bap-producer-pads/releases">All releases and notes</a></p>
+          <p class="release-line"><span data-release-version>v1.813.0</span>, released <span data-release-date>14 December 2026</span>, <span data-release-size>Windows installer</span>. <a href="https://github.com/edensfrequency/boom-bap-producer-pads/releases">All releases and notes</a></p>
         </form>
       </div>
     </section>

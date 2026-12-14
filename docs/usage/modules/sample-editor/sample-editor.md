@@ -64,7 +64,17 @@ the rest go on the pads after it. **Undo** puts it back.
   A pad playing a whole sample keeps its instant attack.
 - To reverse one slice, select its pad and turn on **Reverse** in the
   sound controls — each slice is its own pad.
-- **More** has two extras:
+- **More** has additional preview and export actions:
+  - **Preview selected Slice mode:** previews the mode and amount currently
+    selected. The waveform marks each planned region and the destination pads
+    show where they will land. Click a destination pad to hear that exact
+    region, then press **Apply** beside the Slice controls to commit the same
+    plan in one undo step. Random keeps the same cuts between preview and
+    apply. Changing the pad, bank, trim, mode or amount clears the preview.
+  - **Preview Auto Chop** and **Preview Even Chop:** add editable cut markers
+    to the waveform. Adjust them by clicking the waveform, audition a slice
+    with Alt-click, then use **Chop** to commit.
+  - **Pitch view:** shows the pitch analysis on the sample timeline.
   - **Slice into the next empty bank:** the same slices, but onto pads
     1 onward of the next bank that has no sounds and no pattern. The
     plugin switches to that bank, and your current kit isn't touched. While
@@ -122,10 +132,12 @@ the rest go on the pads after it. **Undo** puts it back.
     song's tempo), and Time-Stretch stretches each part between them on
     its own, so the hits land on the grid and nothing else moves. It turns
     Time-Stretch on. The markers show as lines at the hits, with a tick
-    where each now plays. **Alt+Shift-click** the waveform to add a marker
+    where each now plays. Drag a marker's diamond handle at the bottom of
+    the waveform to move its playback time; the hit line stays fixed, and
+    the markers cannot cross. One drag is one Undo step. **Alt+Shift-click** the waveform to add a marker
     (on the same grid) or take one away; **Clear the warp markers** takes
     them all off. Use **Move a warp marker** to enter its target time in
-    seconds from the region start. The markers must stay in order.
+    seconds from the region start for precise entry. The markers must stay in order.
     They're saved with the pad.
 
   Each of these saves the edited sound as a new WAV in the "Boom Bap Pad

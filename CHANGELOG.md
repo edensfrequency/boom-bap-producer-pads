@@ -5,6 +5,41 @@ Format follows [Keep a Changelog](https://keepachangelog.com/), versioning
 follows [Semantic Versioning](https://semver.org/).
 
 
+## [1.813.0] — 2026-12-14
+
+### Improved
+- PADS: Drag the playback handles on warp markers directly in the waveform. Marker order and source hits stay fixed; each drag commits as one undo step.
+
+## [1.812.0] — 2026-12-14
+
+### Improved
+- DISCOVER: Auto Chop offers phrase, transient, beat-grid, even, random and silence-split recipes, using the clip's marked range.
+
+## [1.811.0] — 2026-12-14
+
+### Added
+- DISCOVER: Send a local clip to deck 1 and chop its marked range onto empty pads with a phrase, transient or beat recipe.
+
+## [1.810.0] — 2026-12-14
+
+### Improved
+- PADS: Preview any slicing mode using the exact regions Apply will commit. Audition destinations, inspect capacity and apply the cached plan in one undo step.
+
+## [1.809.0] — 2026-12-14
+
+### Improved
+- PADS: Audition manual chops from their highlighted destination pads. Cut markers respect available pads, stay ordered and follow trim edits.
+
+## [1.808.0] — 2026-12-14
+
+### Added
+- PADS: Use `[` and `]` to move through the active bank's computer-key pad window; each bank remembers its window for the editor session.
+
+## [1.807.0] — 2026-12-14
+
+### Added
+- PADS: Key Pads displays the computer-key mapping on each reachable pad.
+
 ## [1.806.0] — 2026-12-13
 
 ### Fixed

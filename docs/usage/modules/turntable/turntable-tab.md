@@ -179,6 +179,10 @@ flowchart LR
   long enough. One Ctrl+Z
   takes the whole lot back. These are the same slice modes as the
   Sample Editor's [Slice](../sample-editor/sample-editor.md#slice) row.
+  From DISCOVER, **Send to Deck & Auto Chop** runs a quick 8-phrase,
+  16-phrase, transient or every-beat recipe and opens this lane with the
+  first new chop selected. If you marked an In/Out range on that Discover
+  clip, the recipe chops only that section; an In without an Out runs to the end.
   **Into the next empty bank** has the same choices, but chops into a
   fresh bank (one with no sounds and no pattern) and switches to it, so
   your current kit stays as it is.
