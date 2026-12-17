@@ -35,7 +35,7 @@ flowchart LR
     PD -. "reverb send" .-> RV["Shared reverb"] --> M
     S["Bass / Synth / Deck"] --> SD["Duck"] --> R
     R -- "Master" --> M["Master rack\n(3 slots)"]
-    R -- "Bus A / Bus B" --> B["Bus\n(3 effects, pan, volume)"] --> M
+    R -- "Bus A / Bus B" --> B["Bus\n(5 effects, pan, volume)"] --> M
     M --> V["Master fader"] --> L["Limiter"] --> O["Output"]
 ```
 
@@ -108,8 +108,11 @@ has those controls.
   it's outlined. The master is selected at first.
 - The dock starts with the strip's **channel strip**: **PRE** -- a
   high-pass filter (HPF, 20-400 Hz) to clear rumble; **EQ** -- Low (a
-  shelf at 100 Hz), Mid (a bell you sweep with Freq, 200 Hz-6 kHz) and
-  High (a shelf at 10 kHz), +-12 dB each; **COMP** -- **Peak red** (turn
+  shelf at 100 Hz by default), Mid (a bell you sweep with Freq, 200 Hz-6 kHz)
+  and High (a shelf at 10 kHz by default), +-12 dB each -- right-click the
+  strip and use **EQ bands** to move either shelf (60-320 Hz, 4-14 kHz), to set
+  how wide Mid is (a broad tilt through to a surgical notch), and to make Mid
+  **dynamic** so it only works while that band is loud enough; **COMP** -- **Peak red** (turn
   it up for more squeeze), **Gain** (make the level back up) and **FAST**
   for drums, with the gain reduction beside them -- and behind that bar a
   paler trace of the last eight seconds or so of it, newest on the right,
@@ -175,8 +178,8 @@ button beside each slot.
 ## Insert chains
 
 Click any strip's effect slot (a pad, a bus or the bass) for **Insert
-chains**: **Save this strip's chain...** keeps its three effects, their
-knobs and Mix under a name, and every saved chain is listed to load onto
+chains**: **Save this strip's chain...** keeps its effects, their
+knobs and Mix under a name (a pad has eight slots, a bus or the bass five), and every saved chain is listed to load onto
 that strip. They're the same chains as a pad's own menu, so a chain made
 on a pad loads on a bus or the master rack, and the other way round. What
 a strip can't hold is left out: an EQ loads onto the bass as an empty

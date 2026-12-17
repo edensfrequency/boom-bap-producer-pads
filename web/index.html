@@ -122,7 +122,7 @@
               <span>Play a beat</span>
             </button>
           </div>
-          <p class="hero-note">Pay what you want, $0 included. Release candidate: <span data-release-version>v1.853.0</span>. <a href="#development">See what is in development</a>.</p>
+          <p class="hero-note">Pay what you want, $0 included. Release candidate: <span data-release-version>v1.871.0</span>. <a href="#development">See what is in development</a>.</p>
         </div>
 
         <figure class="plugin-pads" aria-label="A playable 16-pad demo kit, drawn the way the plugin draws it">
@@ -336,13 +336,17 @@
     <section class="section" id="development">
       <div class="shell">
         <div class="section-head">
-          <h2>New in v1.853.0</h2>
-          <p>Open Sample Lab beside Slice, then keep the same source slice selected across the Sample Editor, Deck Chop and Chop Lanes.</p>
+          <h2>New in v1.871.0</h2>
+          <p>Eighteen releases since v1.853.0: eight insert effects on a pad, automation you can draw and shape, and a mixer EQ whose bands move.</p>
         </div>
         <ul>
-          <li><strong>Find Sample Lab.</strong> Open it from the button beside Slice in the Sample Editor, then choose the selected Slice mode preview.</li>
-          <li><strong>Follow a slice between tools.</strong> Select it in Sample Lab, Deck Chop or Chop Lanes; matching source regions stay highlighted.</li>
-          <li><strong>Keep the selection through edits.</strong> Boundary moves, split, merge and keep/skip preserve or move the selected slice deliberately.</li>
+          <li><strong>Eight insert effects on a pad.</strong> Slots 6-8 live in the pad's right-click FX menu; "Hear only this one" switches the rest off so you can tell what one of them is doing, and the menu says how late a chain plays when an effect holds the sound back.</li>
+          <li><strong>Draw and shape automation.</strong> In ARRANGE, hold Alt and drag across a lane to draw a run of points instead of clicking them in one at a time. Right-click a point to pick the shape it uses to reach the next one: a line, ease, hold then move, move then hold, or hold then jump.</li>
+          <li><strong>A mixer EQ whose bands move.</strong> Retune the low shelf (60-320 Hz) and the high (4-14 kHz), set the Mid band's width from a broad tilt to a surgical notch, and make the Mid dynamic so it only works above a level you choose.</li>
+          <li><strong>More in the piano roll.</strong> Copy, cut and paste notes between clips and tracks, scale velocities while keeping the performance's shape, and show the clip's other synth tracks faint behind the one you are editing.</li>
+          <li><strong>Slice plans that travel.</strong> Export a plan as a cue sheet, import one, or save it under a name and recall it on any pad - trim and reverse included, now that each slice carries both.</li>
+          <li><strong>Swap a sound, keep the setup.</strong> Right-click a pad, or a clip in DISCOVER, to change what it plays without losing its name, trim, level or effects.</li>
+          <li><strong>Smaller things.</strong> Name a saved version, keep the folders that relink missing media, and a welcome tour that picks up where you left it. A tempo-synced delay now slides to a new tempo instead of clicking.</li>
           <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md">Full notes for every release</a>.</li>
         </ul>
       </div>
@@ -358,16 +362,16 @@
         <div class="changelog">
           <h3>What changed lately</h3>
           <ol class="release-list" id="releaseList">
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#18530--2026-12-14"><b>v1.853.0</b><span>PADS: Document cross-selection and add tests for path, timing and invalid identities.</span><time datetime="2026-12-14">14 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#18520--2026-12-14"><b>v1.852.0</b><span>PADS: Keep slices from different source files from sharing a selection highlight.</span><time datetime="2026-12-14">14 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#18510--2026-12-14"><b>v1.851.0</b><span>PADS: Refresh an open Chop Lanes window when another panel changes selection.</span><time datetime="2026-12-14">14 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#18500--2026-12-14"><b>v1.850.0</b><span>PADS: Outline the matching Chop Lanes column across all lane views.</span><time datetime="2026-12-14">14 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#18490--2026-12-14"><b>v1.849.0</b><span>PADS: Select a chop from its Chop Lanes column as it is painted.</span><time datetime="2026-12-14">14 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#18480--2026-12-14"><b>v1.848.0</b><span>PADS: Clear selection when its Deck Chop is removed.</span><time datetime="2026-12-14">14 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#18470--2026-12-14"><b>v1.847.0</b><span>PADS: Update the selected slice identity after a keyboard nudge.</span><time datetime="2026-12-14">14 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#18460--2026-12-14"><b>v1.846.0</b><span>PADS: Publish the updated slice identity after a marker drag is committed.</span><time datetime="2026-12-14">14 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#18450--2026-12-14"><b>v1.845.0</b><span>PADS: Map external selection back to its matching Deck Chop marker and pad.</span><time datetime="2026-12-14">14 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#18440--2026-12-14"><b>v1.844.0</b><span>PADS: Select a Deck Chop from the mini pad grid.</span><time datetime="2026-12-14">14 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#18710--2026-12-17"><b>v1.871.0</b><span>ARRANGE: hold Alt and drag across an automation lane to draw a run of points instead of clicking them in one at a time.</span><time datetime="2026-12-17">17 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#18700--2026-12-17"><b>v1.870.0</b><span>Changing the tempo while a tempo-synced delay (Multi-Tap, Bucket-Brigade Delay) was ringing used to click, because the echoes jumped to their new spacing mid-tail.</span><time datetime="2026-12-17">17 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#18690--2026-12-17"><b>v1.869.0</b><span>If you close the app part-way through the welcome tour, it picks up at the step you were on next time instead of starting over.</span><time datetime="2026-12-17">17 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#18680--2026-12-17"><b>v1.868.0</b><span>PADS: if a pad&#x27;s effects hold the sound back - Noise Reduction and the True Peak Limiter both do, by design - its right-click menu now tells you how late it plays, so a part that sounds slightly behind has an answer instead of a mystery.</span><time datetime="2026-12-17">17 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#18670--2026-12-17"><b>v1.867.0</b><span>ARRANGE: right-click an automation point and pick the shape it uses to reach the next one - a straight line as before, ease (slow at both ends), hold, then move, move, then hold, or hold, then jump for a stepped change. ARRANGE: right-clicking an automation point now opens a small menu - Remove this point is the first item, the shapes are under it.</span><time datetime="2026-12-17">17 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#18660--2026-12-17"><b>v1.866.0</b><span>PADS: in a pad&#x27;s Insert FX menu, Hear only this one switches the other effects off so you can tell what that one is doing - handy now that a pad holds eight.</span><time datetime="2026-12-17">17 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#18650--2026-12-17"><b>v1.865.0</b><span>PADS: a pad now holds eight insert effects instead of five.</span><time datetime="2026-12-17">17 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#18640--2026-12-17"><b>v1.864.0</b><span>KEYS: in the piano roll&#x27;s note menu - Velocity: 10% louder, 10% softer and Velocity: scale by...</span><time datetime="2026-12-17">17 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#18630--2026-12-17"><b>v1.863.0</b><span>Right-click the undo-history button and pick Name a version... to give a saved version a name like &quot;before I changed the drums&quot;.</span><time datetime="2026-12-17">17 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#18620--2026-12-17"><b>v1.862.0</b><span>MIXER: right-click a strip &gt; EQ bands to move the low shelf (60-320 Hz) and the high shelf (4-14 kHz), and to set how wide the Mid band is - from a broad tilt to a surgical notch. MIXER: Mid acts only above a level (dynamic) makes the Mid band work like a dynamic EQ - it only moves while that band is loud enough, so you can tame a resonance on the loud notes without dulling the quiet ones.</span><time datetime="2026-12-17">17 Dec</time></a></li>
           </ol>
           <p><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md">Full changelog</a></p>
         </div>
@@ -402,7 +406,7 @@
           <button class="button button-ink button-wide button-large" type="submit" id="buyButton">Download free</button>
           <p class="buy-note" id="buyNote" role="status" aria-live="polite"></p>
           <noscript><p><a href="https://github.com/edensfrequency/boom-bap-producer-pads/releases/latest">Download from GitHub</a></p></noscript>
-          <p class="release-line"><span data-release-version>v1.853.0</span>, prepared <span data-release-date>14 December 2026</span>, <span data-release-size>Windows installer</span>. <a href="https://github.com/edensfrequency/boom-bap-producer-pads/releases">All releases and notes</a></p>
+          <p class="release-line"><span data-release-version>v1.871.0</span>, prepared <span data-release-date>17 December 2026</span>, <span data-release-size>Windows installer</span>. <a href="https://github.com/edensfrequency/boom-bap-producer-pads/releases">All releases and notes</a></p>
         </form>
       </div>
     </section>

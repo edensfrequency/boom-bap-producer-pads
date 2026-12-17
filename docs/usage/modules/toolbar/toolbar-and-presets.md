@@ -62,7 +62,10 @@ grew. Both rows are visible on every tab.
   but clicking it has no effect there. Running standalone, it's a genuine
   Play/Stop for the whole plugin. Right-click **History** for the project's
   saved versions -- one is kept on every autosave (standalone) and every DAW
-  save -- and load one back (what you have now is kept as a version first). Right-click it to choose what Stop does: go
+  save -- and load one back (what you have now is kept as a version first).
+  **Name a version...** in the same menu gives one a name like "before I
+  changed the drums"; its date and time stay with it, and a blank name takes
+  the name off again. Right-click it to choose what Stop does: go
   back to the start, or stay where it stopped. **Ctrl+Left / Right** move
   the playhead a beat (**Shift**: a bar). Right-click **Tap** to tap the tempo
   from a MIDI key or the sustain pedal.

@@ -81,11 +81,24 @@ the rest go on the pads after it. **Undo** puts it back.
     preview fade length, normalize kept slices to -1 dBFS, and name applied
     slices from the source name plus a number or source timestamp. The chosen
     attack/release fades are used both in the preview and on the applied pads.
+    **Trim the slice you clicked** pulls one slice down on its own, from 0 to
+    -24 dB, and **Play this slice backwards** lands that one slice reversed on
+    its pad. Both apply to the slice you last clicked or auditioned, and the
+    waveform label shows the trim and `rev` so you can see them before you
+    apply. A trim follows its slice when you split or merge it; the audition
+    still plays forwards, and applying never turns a pad's own reverse off.
     The selected source slice stays highlighted when the same audio is open
     in **Deck Chop** or **Chop Lanes**. Select it by auditioning a preview
     slice, clicking its Deck Chop marker or pad, or painting its Chop Lanes
     column. The selection follows the source and start time, so it is not
     tied to a destination pad number.
+  - **Slice plans:** **Export this plan as a cue sheet** writes one line a
+    slice - start time, end time, label - which Audacity and most editors read.
+    **Import a cue sheet as the plan** reads one back for the selected pad,
+    dropping anything outside its region and saying how many. **Save this plan
+    under a name** keeps it whole, trims and reverse included, and the saved
+    names appear under the same menu to load onto any pad. A cue sheet keeps
+    times and names only; a saved plan keeps everything.
   - **Preview Auto Chop** and **Preview Even Chop:** add editable cut markers
     to the waveform. Adjust them by clicking the waveform, audition a slice
     with Alt-click, then use **Chop** to commit.

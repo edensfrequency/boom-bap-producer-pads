@@ -64,6 +64,16 @@ its subfolders. Review the candidate paths, then choose **Apply unique
 filename matches**. Files with ambiguous names stay unresolved. Use Undo
 to revert the relink as a single project edit.
 
+Pads remembers each folder you search, newest first and up to twelve of
+them. **Project > Search remembered folders to relink media** then searches
+all of them in one pass with no folder picker, which is what you want when
+your library lives in two or three fixed places. **Project > Remembered
+search folders...** lists them - each one says whether it is available right
+now - and lets you add another or forget one. A folder on a drive that is not
+plugged in is skipped quietly rather than reported as an error. A filename
+found in more than one remembered folder still counts as ambiguous and stays
+unresolved.
+
 ## Opening a portable project
 
 The Arrange delivery folder can include **Project.bbproject** and a

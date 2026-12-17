@@ -9,6 +9,159 @@ Format follows [Keep a Changelog](https://keepachangelog.com/), versioning
 follows [Semantic Versioning](https://semver.org/).
 
 
+## [1.871.0] — 2026-12-17
+
+### Added
+- ARRANGE: hold **Alt** and drag across an automation lane to **draw** a run of
+  points instead of clicking them in one at a time. Clicking and dragging work
+  exactly as before.
+
+## [1.870.0] — 2026-12-17
+
+### Fixed
+- Changing the tempo while a tempo-synced delay (**Multi-Tap**,
+  **Bucket-Brigade Delay**) was ringing used to click, because the echoes jumped
+  to their new spacing mid-tail. Now the delay slides to the new tempo over
+  about a second, the way tape does, so a tempo ramp sounds like a tempo ramp.
+
+## [1.869.0] — 2026-12-17
+
+### Changed
+- If you close the app part-way through the welcome tour, it picks up at the
+  step you were on next time instead of starting over.
+
+## [1.868.0] — 2026-12-17
+
+### Added
+- PADS: if a pad's effects hold the sound back - **Noise Reduction** and the
+  **True Peak Limiter** both do, by design - its right-click menu now tells
+  you how late it plays, so a part that sounds slightly behind has an answer
+  instead of a mystery. Move the part a touch earlier to line it up.
+
+## [1.867.0] — 2026-12-17
+
+### Added
+- ARRANGE: right-click an automation point and pick the **shape** it uses to
+  reach the next one - a straight line as before, **ease** (slow at both ends),
+  **hold, then move**, **move, then hold**, or **hold, then jump** for a stepped
+  change. The points themselves never move, only the path between them.
+
+### Changed
+- ARRANGE: right-clicking an automation point now opens a small menu -
+  **Remove this point** is the first item, the shapes are under it.
+
+## [1.866.0] — 2026-12-17
+
+### Added
+- PADS: in a pad's **Insert FX** menu, **Hear only this one** switches the
+  other effects off so you can tell what that one is doing - handy now that a
+  pad holds eight. Pick it again and they all come back on (note: it turns
+  every loaded slot on, so a slot you had bypassed yourself comes back too).
+
+## [1.865.0] — 2026-12-17
+
+### Changed
+- PADS: a pad now holds **eight** insert effects instead of five. Right-click a
+  pad and open its FX menu to reach slots 6-8; the MIXER strip still shows the
+  first five buttons, and saved kits, chains and projects open exactly as they
+  were.
+
+## [1.864.0] — 2026-12-17
+
+### Added
+- KEYS: in the piano roll's note menu - **Velocity: 10% louder**, **10% softer**
+  and **Velocity: scale by...** Unlike "all 100", these keep the performance's
+  shape: everything moves together, loud notes stay the loud ones.
+
+## [1.863.0] — 2026-12-17
+
+### Added
+- Right-click the undo-history button and pick **Name a version...** to give a
+  saved version a name like "before I changed the drums". The date and time stay
+  with it, and a blank name takes the name off again.
+
+## [1.862.0] — 2026-12-17
+
+### Added
+- MIXER: right-click a strip > **EQ bands** to move the low shelf (60-320 Hz)
+  and the high shelf (4-14 kHz), and to set how wide the Mid band is - from a
+  broad tilt to a surgical notch. Everything starts where it always sat, so
+  nothing you have already mixed changes.
+- MIXER: **Mid acts only above a level (dynamic)** makes the Mid band work like
+  a dynamic EQ - it only moves while that band is loud enough, so you can tame
+  a resonance on the loud notes without dulling the quiet ones. Pick the level
+  it starts at under **Dynamic mid above**.
+
+## [1.861.0] — 2026-12-17
+
+### Added
+- KEYS: **Show the other synth tracks behind these notes** on the Notes menu -
+  the clip's other tracks appear faint grey behind the one you are editing, so
+  you can write a part against the others without switching back and forth.
+
+## [1.860.0] — 2026-12-17
+
+### Added
+- KEYS: **Copy**, **Cut** and **Paste** notes on the Notes menu. Copy a phrase
+  in one clip or track and paste it into another - it lands at the playhead, or
+  at the clip's start when the transport is stopped. Anything that would fall
+  past the end of the clip is left out, and it tells you when nothing fits.
+
+## [1.859.0] — 2026-12-17
+
+### Added
+- Pads now remembers where to look for missing samples. Pick a search folder
+  once and it is kept (up to 12, newest first); after that **Search remembered
+  folders to relink media** checks all of them at once with no folder picker.
+  **Remembered search folders...** lists them, adds another, or forgets one.
+  A drive that is not plugged in is skipped quietly.
+
+## [1.858.0] — 2026-12-17
+
+### Added
+- Sample Lab: slice plans can now leave and come back. Under **Slice plans**,
+  export the open plan as a cue sheet (a plain text list of start and end times
+  other editors read), import a cue sheet as this pad's plan, or save the plan
+  under a name and recall it on any pad later. A cue sheet keeps the times and
+  names; a saved plan also keeps each slice's trim and reverse. Imported slices
+  outside the pad's region are dropped, and it tells you how many.
+
+## [1.857.0] — 2026-12-17
+
+### Added
+- Sample Lab: each slice in a preview can now be set up before you apply it.
+  Click a slice, then use "Trim the slice you clicked" to pull a loud one down
+  (up to -24 dB), or "Play this slice backwards" for a reversed hit or tail.
+  The waveform shows the trim and "rev" on the slice, and Apply puts both on
+  the pad that slice lands on. Trims follow a slice when you split or merge it.
+
+## [1.856.0] — 2026-12-17
+
+### Added
+- KEYS: Capture no longer always stops at the last phrase. Under Notes... >
+  Capture takes, pick the last phrase (what it always did), the last few bars,
+  or everything it still remembers, and set how many bars each of those means.
+  Useful when you played straight through with no gap for it to find. Your
+  choice is saved with the project.
+
+## [1.855.0] — 2026-12-17
+
+### Added
+- DISCOVER: Right-click a clip in the crate and choose "Swap onto the selected
+  pad, keeping its settings" to change what that pad plays without disturbing
+  its name, trim, level or effects. Note that the clip's own In and Out points
+  are not used here -- the pad keeps its own trim. Load the clip the ordinary
+  way if you want its In and Out instead.
+
+## [1.854.0] — 2026-12-17
+
+### Added
+- PADS: Right-click a pad and choose "Swap the sound, keep the settings..." to
+  put a different sample under a pad you have already set up. Its name, trim
+  and level stay as they were; only the sound changes. If the new sound is
+  shorter than your trim, the trim shrinks to fit, and if it cannot fit at all
+  the pad plays the whole new sound rather than nothing.
+
 ## [1.853.0] — 2026-12-14
 
 ### Improved

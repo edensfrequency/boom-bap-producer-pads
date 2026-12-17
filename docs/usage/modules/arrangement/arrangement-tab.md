@@ -202,7 +202,12 @@ it. **M** mutes a part for the whole song, **S** solos it.
 
 **+ Automation** (in the strip under the timeline) adds a lane for a mixer level (the master, bass, synth,
 a deck, a bus, a return, or a pad). Click to add a point, drag to move it,
-right-click to delete it. Or turn on **R**, play the song and move that
+hold **Alt** and drag across the lane to draw a run of points (one per grid
+step), right-click one for **Remove this point** and for the **shape** it uses to
+reach the next point: a straight line (as before), **ease** (slow at both
+ends), **hold, then move**, **move, then hold**, or **hold, then jump** for a
+stepped change. The points themselves stay where they are -- only the path
+between them changes. Or turn on **R**, play the song and move that
 level in the MIXER -- the lane records it.
 After you move a supported MIXER fader, **+ Automation** offers **Last
 touched**. Choose it to add a lane for that fader.

@@ -86,7 +86,9 @@ row is named. It's remembered for every project.
   where the next one of its pitch begins (and removes doubles); **Length**
   sets them to one grid step, or doubles or halves them; **Velocity**
   makes them rise or fall from soft to loud, evens them out, varies them a
-  little, or sets them all to 100.
+  little, or sets them all to 100 -- and **10% louder**, **10% softer** or
+  **scale by...** move them all together, keeping the shape the performance
+  had, so the loud notes stay the loud ones.
   **Knife** cuts them in two or chops them into 4 or 8 even pieces;
   **Stretch** makes them twice as long (x2), twice as fast (x1/2), x3/2, or
   into triplets (x2/3), counting from the first one.
@@ -117,6 +119,22 @@ row is named. It's remembered for every project.
   the synth (its MIDI channel or the keys strip), record or not, goes into
   the synth part -- where it fell in the loop if the song was playing, or
   from bar 1. A phrase ends at two bars of silence. Undo takes it back.
+- **Notes... > Capture takes**: how much Capture lifts -- **The last phrase**
+  (what it has always done), **The last N bars**, or **Everything still kept**.
+  **How many bars...** sets the window for the second of those (and switches to
+  it), and **What counts as a gap between phrases...** sets the silence the
+  first one looks for. Reach for the last-N-bars option when you played
+  straight through and left no gap for it to find. Saved with the project.
+- **Notes... > Copy / Cut / Paste these notes**: copies the selected notes, or
+  every note when nothing is selected. The clipboard is shared across clips and
+  tracks, so you can copy a phrase here and paste it into another synth track
+  or another song. Paste puts the notes at the playhead while the transport is
+  running, or at the clip's start when it is stopped, snapped to the grid.
+  Anything that would land past the end of the clip is left out, and it says so
+  when nothing fits.
+- **Notes... > Show the other synth tracks behind these notes**: the clip's
+  other tracks appear faint grey behind the one you are editing, so you can
+  write a part against what the others play. Off by default.
 - **Notes... > Chase notes** (on): start the song inside a long note and
   it sounds at once, for what's left of it.
 - **Notes... > Pitch line**: the selected notes get a **fall** at the end
