@@ -64,13 +64,28 @@ the rest go on the pads after it. **Undo** puts it back.
   A pad playing a whole sample keeps its instant attack.
 - To reverse one slice, select its pad and turn on **Reverse** in the
   sound controls — each slice is its own pad.
-- **More** has additional preview and export actions:
-  - **Preview selected Slice mode:** previews the mode and amount currently
+- **Sample Lab** (beside Slice) has preview and export actions:
+  - **Open Sample Lab: preview the selected Slice mode:** previews the mode and amount currently
     selected. The waveform marks each planned region and the destination pads
     show where they will land. Click a destination pad to hear that exact
     region, then press **Apply** beside the Slice controls to commit the same
     plan in one undo step. Random keeps the same cuts between preview and
     apply. Changing the pad, bank, trim, mode or amount clears the preview.
+    While a plan is open, drag a boundary to move it between its neighboring
+    slices. **Shift-click** inside a slice to split it; **Ctrl-click** near a
+    boundary to merge the two slices; **right-click** a slice to keep or skip
+    it. Skipped slices are left out when you apply. **Left/Right** auditions
+    the previous or next kept slice, and **Space** plays the kept slices in
+    order. The waveform labels show source time and, when a tempo is known,
+    bar and beat. The **Sample Lab** menu lets you set a fixed slicing tempo and
+    preview fade length, normalize kept slices to -1 dBFS, and name applied
+    slices from the source name plus a number or source timestamp. The chosen
+    attack/release fades are used both in the preview and on the applied pads.
+    The selected source slice stays highlighted when the same audio is open
+    in **Deck Chop** or **Chop Lanes**. Select it by auditioning a preview
+    slice, clicking its Deck Chop marker or pad, or painting its Chop Lanes
+    column. The selection follows the source and start time, so it is not
+    tied to a destination pad number.
   - **Preview Auto Chop** and **Preview Even Chop:** add editable cut markers
     to the waveform. Adjust them by clicking the waveform, audition a slice
     with Alt-click, then use **Chop** to commit.
@@ -83,7 +98,7 @@ the rest go on the pads after it. **Undo** puts it back.
   - **Save slices as MIDI...:** saves this pad's slices as a MIDI file that
     plays them in their original order and timing. Drag it into your DAW
     and the loop plays back from the pads, ready to rearrange. Or skip the
-    dialog: drag the small dotted grip beside **More** straight onto a
+    dialog: drag the small dotted grip beside **Sample Lab** straight onto a
     track.
 - **Quantize** toggle — when on, placing a cut point or dragging a trim
   handle snaps to the nearest beat-grid line (shown as faint vertical

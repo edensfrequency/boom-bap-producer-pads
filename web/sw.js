@@ -1,4 +1,4 @@
-const CACHE_NAME = 'bbpp-site-v41';
+const CACHE_NAME = 'bbpp-site-v42';
 const APP_SHELL = [
   './',
   './index.html',

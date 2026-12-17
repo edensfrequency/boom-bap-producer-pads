@@ -5,6 +5,177 @@ Format follows [Keep a Changelog](https://keepachangelog.com/), versioning
 follows [Semantic Versioning](https://semver.org/).
 
 
+## [1.853.0] — 2026-12-14
+
+### Improved
+- PADS: Document cross-selection and add tests for path, timing and invalid identities.
+## [1.852.0] — 2026-12-14
+
+### Improved
+- PADS: Keep slices from different source files from sharing a selection highlight.
+## [1.851.0] — 2026-12-14
+
+### Improved
+- PADS: Refresh an open Chop Lanes window when another panel changes selection.
+## [1.850.0] — 2026-12-14
+
+### Improved
+- PADS: Outline the matching Chop Lanes column across all lane views.
+## [1.849.0] — 2026-12-14
+
+### Improved
+- PADS: Select a chop from its Chop Lanes column as it is painted.
+## [1.848.0] — 2026-12-14
+
+### Improved
+- PADS: Clear selection when its Deck Chop is removed.
+## [1.847.0] — 2026-12-14
+
+### Improved
+- PADS: Update the selected slice identity after a keyboard nudge.
+## [1.846.0] — 2026-12-14
+
+### Improved
+- PADS: Publish the updated slice identity after a marker drag is committed.
+## [1.845.0] — 2026-12-14
+
+### Improved
+- PADS: Map external selection back to its matching Deck Chop marker and pad.
+## [1.844.0] — 2026-12-14
+
+### Added
+- PADS: Select a Deck Chop from the mini pad grid.
+## [1.843.0] — 2026-12-14
+
+### Added
+- PADS: Select a Deck Chop from its waveform marker.
+## [1.842.0] — 2026-12-14
+
+### Improved
+- PADS: Clear the shared selection when every preview region is skipped.
+## [1.841.0] — 2026-12-14
+
+### Improved
+- PADS: Move selection to a kept slice when the current region is skipped.
+## [1.840.0] — 2026-12-14
+
+### Improved
+- PADS: Keep slice selection stable when adjacent planned regions are merged.
+## [1.839.0] — 2026-12-14
+
+### Improved
+- PADS: Keep slice selection stable when a planned region is split.
+## [1.838.0] — 2026-12-14
+
+### Improved
+- PADS: Preserve the selected slice identity while moving a preview boundary.
+## [1.837.0] — 2026-12-14
+
+### Improved
+- PADS: Refresh selection while a preview plan is open, including external changes.
+## [1.836.0] — 2026-12-14
+
+### Improved
+- PADS: Highlight the matching slice inside the cached preview plan.
+## [1.835.0] — 2026-12-14
+
+### Improved
+- PADS: Highlight the selected source region on the Sample Editor waveform.
+## [1.834.0] — 2026-12-14
+
+### Improved
+- PADS: Keep selection in sync while the full slice sequence auditions.
+## [1.833.0] — 2026-12-14
+
+### Improved
+- PADS: Publish selection when a preview slice is auditioned by mouse or keyboard.
+## [1.832.0] — 2026-12-14
+
+### Improved
+- PADS: Select the first planned slice when a Sample Lab preview opens.
+## [1.831.0] — 2026-12-14
+
+### Improved
+- PADS: Expose shared selection through Sample Editor, Deck Chop and Chop Lanes engine ports.
+## [1.830.0] — 2026-12-14
+
+### Improved
+- PADS: Keep one session selection in the processor for all three editing surfaces.
+## [1.829.0] — 2026-12-14
+
+### Improved
+- PADS: Reject missing sources, non-finite positions and empty time ranges.
+## [1.828.0] — 2026-12-14
+
+### Improved
+- PADS: Quantize source positions to microseconds for stable cross-panel matching.
+## [1.827.0] — 2026-12-14
+
+### Improved
+- PADS: Normalize source paths so case and slash differences still refer to the same file.
+## [1.826.0] — 2026-12-14
+
+### Improved
+- PADS: Identify a slice by its source file and start time, independently of its pad number.
+## [1.825.0] — 2026-12-14
+
+### Added
+- PADS: Open the selected Slice mode preview directly from Sample Lab.
+## [1.824.0] — 2026-12-14
+
+### Added
+- PADS: Show Sample Lab as a direct button beside Slice in the Sample Editor.
+
+## [1.823.0] — 2026-12-14
+
+### Added
+- PADS: Preview options can name each applied slice with its source name and slice number or timestamp.
+
+## [1.822.0] — 2026-12-14
+
+### Added
+- PADS: Normalize kept preview slices independently to a shared -1 dBFS peak target.
+
+## [1.821.0] — 2026-12-14
+
+### Added
+- PADS: Set slice attack and release fades; audition preview slices with those fades before applying.
+
+## [1.820.0] — 2026-12-14
+
+### Added
+- PADS: Lock Beat Grid slicing to an entered tempo and show the chosen tempo in the preview.
+
+## [1.819.0] — 2026-12-14
+
+### Improved
+- PADS: Preview boundaries show source time and bar/beat position when tempo is available.
+
+## [1.818.0] — 2026-12-14
+
+### Added
+- PADS: Split a preview with Shift-click or merge the nearest boundary with Ctrl-click; Apply remains one undo step.
+
+## [1.817.0] — 2026-12-14
+
+### Added
+- PADS: Right-click preview regions to keep or skip them before applying.
+
+## [1.816.0] — 2026-12-14
+
+### Improved
+- PADS: Drag preview boundaries to refine two adjacent slices before applying.
+
+## [1.815.0] — 2026-12-14
+
+### Added
+- PADS: Step through preview slices with Left/Right and audition the full plan in order with Space.
+
+## [1.814.0] — 2026-12-14
+
+### Added
+- PADS: Audition every planned slice in order from the Sample Editor preview menu.
+
 ## [1.813.0] — 2026-12-14
 
 ### Improved
