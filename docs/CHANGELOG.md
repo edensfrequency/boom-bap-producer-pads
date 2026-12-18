@@ -9,6 +9,93 @@ Format follows [Keep a Changelog](https://keepachangelog.com/), versioning
 follows [Semantic Versioning](https://semver.org/).
 
 
+## [1.907.0] — 2026-12-18
+
+### Fixed
+- RENDER: **a bounce says when the disk is too full, before it starts**
+  (ADR-1007). Bouncing a strip or consolidating a track used to write the file
+  and fail part way through on a full disk, leaving an unfinished file and a
+  message that looked like a fault in the plugin. Now it works out roughly what
+  the render needs, compares it with what the disk has, and tells you both
+  numbers instead of starting. A disk that cannot be asked never blocks a
+  render. (v1.907.0)
+## [1.906.0] — 2026-12-18
+
+### Added
+- ARRANGE: **markers from the sections** (ADR-1006). Right-click the ruler and
+  pick "Markers from the sections" to get one marker per section, at its first
+  bar, named for it - ready for the number keys. Markers you typed between
+  sections are left exactly where they are, and if any of yours sit on a
+  section start you are told how many before anything is rebuilt. (v1.906.0)
+## [1.905.0] — 2026-12-18
+
+### Added
+- MIXER: **Mix Prep ends with the mix** (ADR-1005). Under the channel rows,
+  one more line: the whole mix's loudness and whether it is on target, over the
+  target's peak ceiling, or short of it. Channels are judged on peak, because
+  that is the headroom they owe the mix; the mix is judged on loudness, because
+  that is what the listener hears. (v1.905.0)
+## [1.904.0] — 2026-12-18
+
+### Added
+- MIXER: **an audio track can be bounced in place too** (ADR-1004). The bounce
+  from the last release took pads and buses; now a whole audio track - its
+  clips, its channel strip, its effects - renders to a single clip, and the
+  track it came from is muted rather than cleared. Bouncing the last track puts
+  the result on a new track instead of on top of itself. (v1.904.0)
+## [1.903.0] — 2026-12-18
+
+### Added
+- ARRANGE: **consolidate every track at once** (ADR-1003). The same 4, 8, 16 or
+  32 bars as "Consolidate this track", but across every audio track that has
+  two or more clips over those bars. Tracks with a single clip are left exactly
+  as they are rather than rendered into a copy of themselves. (v1.903.0)
+## [1.902.0] — 2026-12-18
+
+### Added
+- PROJECT: **captures this project does not use** (ADR-1002). The captures
+  folder fills up with recordings, deck grabs and bounces that nothing points
+  at any more. The project menu now lists them - how many, how big - and, if
+  you say yes, sends them to the recycle bin. Nothing is deleted without
+  asking, nothing outside the captures folder is touched, and the dialog says
+  plainly that a capture another project uses will look spare here, because a
+  project only knows its own files. (v1.902.0)
+## [1.901.0] — 2026-12-18
+
+### Added
+- CONTROLLER: **the returns can be mapped too** (ADR-1001). Reverb 1, Reverb 2
+  and the Delay each get a level and a mute a control layer can learn, next to
+  the four buses from the last release - so a surface can ride the reverb, not
+  just the channels going into it. Soft takeover and fine (14-bit) control work
+  as they do on a bus fader. (v1.901.0)
+## [1.900.0] — 2026-12-18
+
+### Added
+- MIXER: **the loudness target now says what it means** (ADR-1000). Under the
+  integrated reading, a line in words: on target, louder or quieter by so much,
+  or over that target's true-peak ceiling. Each target carries its own ceiling
+  instead of one line for all of them, and three more targets join the list -
+  loud streaming (-9), club PA (-8) and tape or vinyl (-18). It measures and
+  says; it never moves your master for you. (v1.900.0)
+## [1.899.0] — 2026-12-18
+
+### Added
+- PROJECT: **a project made by another version says what could not be read**
+  (ADR-0999). Projects now record which version saved them. Open one made by a
+  newer version and anything it carries that this version does not understand
+  is named, with a warning that saving over the file would drop those parts and
+  a suggestion to save under a new name instead. Projects from older versions
+  open quietly, as before. (v1.899.0)
+## [1.898.0] — 2026-12-18
+
+### Added
+- ARRANGE: **several clips rendered into one** (ADR-0998). Right-click a bare
+  part of an audio track and pick "Consolidate this track": 4, 8, 16 or 32 bars
+  from there. Everything on that track over those bars - trimmed, gained,
+  faded, repeated, each at its own tempo - becomes one file and one clip that
+  sounds the same and is one thing to move. The file is cut to the bars the
+  clips actually cover, and the item stays greyed until there are at least two
+  clips to join. (v1.898.0)
 ## [1.897.0] — 2026-12-18
 
 ### Added

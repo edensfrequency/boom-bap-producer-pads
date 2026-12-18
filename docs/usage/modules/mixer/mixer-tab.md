@@ -387,6 +387,14 @@ synth and a deck through a shared delay.
   reverb or the delay too -- reverb into a glue bus, or the delay sharing
   a filter with what feeds it. Saved with the project and with a mixer
   snapshot; anything saved before this still goes to the master.
+- **Mix Prep** ends with a line for the mix itself: its loudness, and
+  whether that is on target, over the target's peak ceiling, or short of
+  it. The channels above it are judged on their peaks, because headroom
+  is what a channel owes the mix; the mix is judged on loudness, because
+  that is what a listener hears. Pick the target in the loudness panel --
+  streaming, loud streaming, Apple Music, broadcast, club PA, or tape and
+  vinyl -- and each carries its own peak ceiling.
+
 - **Right-click** any pad, the Bass, Synth or a deck, then **Sends...**:
   how much goes to each return. A pad's sends can be **before the fader**,
   so its reverb stays when you pull the pad down.
@@ -397,7 +405,12 @@ synth and a deck through a shared delay.
   was. It needs an arranged song to render and an audio track to land on,
   and it says so when either is missing. The bass, the synth, the returns
   and LOOPS are not offered: each mutes somewhere else, and a bounce that
-  could not mute its source would double the sound.
+  could not mute its source would double the sound. An **audio track**
+  can be bounced the same way -- its clips, its strip and its effects
+  become one clip; if the track you bounce is the last one, the result
+  gets a new track of its own rather than landing on top of itself.
+  Before it renders, it checks the disk has room and says so, with both
+  numbers, instead of leaving half a file behind.
 
 - **Ducking...** (top row): two duck groups. Each **follows** the pads
   marked **D**, the bass, the synth, a deck, or the **sidechain input**

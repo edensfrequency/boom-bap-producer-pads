@@ -354,6 +354,27 @@ loaded there: a LOOPS track plays it in time with the song once you press
 its Play; a pad of the bank that's playing gets it to chop. The WAV is
 kept in Music > Boom Bap Recordings > Bounces.
 
+### Consolidating
+
+Right-click a bare part of an audio track and choose **Consolidate this
+track**: 4, 8, 16 or 32 bars from where you clicked. Everything on that
+track over those bars -- trimmed, gained, faded, repeated, each clip at
+its own tempo -- is rendered into one file and one clip that sounds the
+same and is one thing to move. **Consolidate every track** does the same
+span across every audio track that has two or more clips in it; a track
+with a single clip is left alone rather than copied. The item stays
+greyed until there is something to join, the new file is cut to the bars
+the clips actually cover, and the WAV goes to Music > Boom Bap Captures.
+
+### Markers from the sections
+
+Right-click the ruler and choose **Markers from the sections** to get one
+marker per section, at its first bar, named for it (or "Section 2" where
+a section has no name) -- ready for the number keys. Markers you typed
+between sections stay exactly where they are. If any marker of yours sits
+on a section's first bar it cannot be told from one this made before, so
+you are told how many would be renamed and asked before anything changes.
+
 ### Music video
 
 **Export...** > **Music video (MP4)** makes a video of the song with a

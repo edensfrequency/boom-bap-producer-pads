@@ -381,6 +381,16 @@ like a hand on the vinyl. (There's no turn to measure for a knob.)
 The on-screen controls follow your hardware, and your DAW can record the
 fader and knob moves as automation.
 
+## The returns from the controller
+
+Next to the four buses, the three returns -- Reverb 1, Reverb 2 and the
+Delay -- each have a **level** and a **mute** a layer can learn, so a
+surface can ride the reverb itself and not only what feeds it. They work
+like a bus fader: soft takeover, so a knob picks the value up where it
+is rather than jumping, and fine (14-bit) control where your controller
+sends it. With a return sent through a bus, one layer can be a whole
+mixer page.
+
 ## Good to know
 
 - **Two decks that send the same numbers.** Many controllers send the same

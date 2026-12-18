@@ -122,7 +122,7 @@
               <span>Play a beat</span>
             </button>
           </div>
-          <p class="hero-note">Pay what you want, $0 included. Release candidate: <span data-release-version>v1.897.0</span>. <a href="#development">See what is in development</a>.</p>
+          <p class="hero-note">Pay what you want, $0 included. Release candidate: <span data-release-version>v1.907.0</span>. <a href="#development">See what is in development</a>.</p>
         </div>
 
         <figure class="plugin-pads" aria-label="A playable 16-pad demo kit, drawn the way the plugin draws it">
@@ -336,19 +336,18 @@
     <section class="section" id="development">
       <div class="shell">
         <div class="section-head">
-          <h2>New in v1.897.0</h2>
-          <p>Twenty-six releases since v1.871.0: clips you can repeat, trim by typing and edit several at once, a mixer that prepares your mix for you, and a controller that can reach the buses.</p>
+          <h2>New in v1.907.0</h2>
+          <p>Ten releases since v1.897.0: a track of many clips becomes one, the mixer tells you whether the mix is finished, and the housekeeping that used to be yours is the plugin's.</p>
         </div>
         <ul>
-          <li><strong>Clips that repeat, and clips edited together.</strong> In ARRANGE, set a clip to play 2, 4, 8 or 16 times instead of pasting copies. Ctrl-click to pick several and move, copy, duplicate or delete them as one; type a clip's bar, offset and length exactly; or make a clip its own file so trimming it leaves the original alone.</li>
-          <li><strong>Mix Prep, and Before / After matched for level.</strong> A row per channel with its loudest point, its headroom and what it is clashing with - and a Before / After switch that compares your processing at the same loudness, so you judge the sound and not the volume.</li>
-          <li><strong>De-essing and air on every channel strip.</strong> Sibilance tames the "s" sounds where they live; Air adds top end made from harmonics rather than an EQ lift, so it brightens without hissing.</li>
-          <li><strong>A controller that can reach the mixer.</strong> Bus A to D now have a fader and a mute a mapping can learn, so a control layer can be a mixer page. A mapping can also belong to one project instead of all of them, and a learned control records the MIDI port it was heard on.</li>
-          <li><strong>Bounce a strip in place.</strong> Right-click a pad or a bus and render it to an audio track with its own effects; the strip it came from is muted, not cleared, so deleting the clip puts it back.</li>
-          <li><strong>A return can go through a bus.</strong> Reverb 1, Reverb 2 and the Delay used to go straight to the master. Send one through a bus instead and that bus's effects, fader and pan are on the reverb too.</li>
-          <li><strong>Pads that stretch and loop better.</strong> Set the vintage stretch's grain by hand, move a run of warp markers together, loop between two hits of a break, and the Process menu now says what each item will do before you pick it.</li>
-          <li><strong>Launch quantize and a cued stop.</strong> Scenes start on the beat you choose rather than the moment you click, and a cued stop ends the one playing at the same boundary. The sequencer's generators take a seed, so "that one" can be found again.</li>
-          <li><strong>Smaller things.</strong> Portable projects copy each recording once instead of once per spelling of its path, and DISCOVER's relink no longer guesses between two files of the same name - it reports them.</li>
+          <li><strong>Consolidate a track.</strong> Right-click a bare part of an audio track and turn 4, 8, 16 or 32 bars of clips - trimmed, faded, repeated, each at its own tempo - into one file and one clip that sounds the same. Or do the same span across every track at once; tracks with a single clip are left alone.</li>
+          <li><strong>Bounce a whole audio track in place.</strong> Its clips, its channel strip and its effects become one clip, and the track it came from is muted rather than cleared, so deleting the clip puts it back.</li>
+          <li><strong>The mixer says whether the mix is finished.</strong> Mix Prep now ends with the mix itself: its loudness, and whether that is on target, short of it, or over the target's own true-peak ceiling. Three more targets join the list - loud streaming, club PA, and tape or vinyl - each with its own ceiling.</li>
+          <li><strong>Markers from the sections.</strong> One marker per section, at its first bar, named for it, ready for the number keys. Markers you typed between sections stay exactly where they are.</li>
+          <li><strong>The returns on your controller.</strong> Reverb 1, Reverb 2 and the Delay each get a level and a mute a control layer can learn, alongside the four buses - so a surface can ride the reverb, not only what feeds it.</li>
+          <li><strong>Captures you are not using.</strong> The captures folder fills up with recordings and bounces nothing points at any more. The project menu lists them, with how much space they take, and sends them to the recycle bin if you say yes.</li>
+          <li><strong>A project made by another version says so.</strong> Open a project saved by a newer version and anything it carries that this one cannot read is named, rather than dropped quietly the next time you save.</li>
+          <li><strong>No more half-written renders.</strong> A bounce or a consolidation works out what it needs and compares it with what the disk has left, and tells you both numbers instead of failing part way through.</li>
           <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md">Full notes for every release</a>.</li>
         </ul>
       </div>
@@ -364,16 +363,16 @@
         <div class="changelog">
           <h3>What changed lately</h3>
           <ol class="release-list" id="releaseList">
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#18970--2026-12-18"><b>v1.897.0</b><span>MIXER: a return can go through a bus (ADR-0996).</span><time datetime="2026-12-18">18 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#18960--2026-12-18"><b>v1.896.0</b><span>CONTROLLER: learn says which port it heard (ADR-0995).</span><time datetime="2026-12-18">18 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#18950--2026-12-18"><b>v1.895.0</b><span>CONTROLLER: a control layer can reach the mixer (ADR-0994).</span><time datetime="2026-12-18">18 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#18940--2026-12-18"><b>v1.894.0</b><span>CONTROLLER: a mapping that belongs to the project (ADR-0993).</span><time datetime="2026-12-18">18 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#18930--2026-12-18"><b>v1.893.0</b><span>EXPORT: the same media is copied once (ADR-0992).</span><time datetime="2026-12-18">18 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#18920--2026-12-18"><b>v1.892.0</b><span>MIXER: bounce a strip in place (ADR-0991).</span><time datetime="2026-12-18">18 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#18910--2026-12-17"><b>v1.891.0</b><span>ARRANGE: automation that still points at something real (ADR-0990).</span><time datetime="2026-12-17">17 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#18900--2026-12-17"><b>v1.890.0</b><span>ARRANGE: automation drawn in steps (ADR-0989).</span><time datetime="2026-12-17">17 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#18890--2026-12-17"><b>v1.889.0</b><span>ARRANGE: Make its own file (ADR-0988). ARRANGE: Insert room (ADR-0988).</span><time datetime="2026-12-17">17 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#18880--2026-12-17"><b>v1.888.0</b><span>ARRANGE: several clips at once (ADR-0987).</span><time datetime="2026-12-17">17 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19070--2026-12-18"><b>v1.907.0</b><span>RENDER: a bounce says when the disk is too full, before it starts (ADR-1007).</span><time datetime="2026-12-18">18 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19060--2026-12-18"><b>v1.906.0</b><span>ARRANGE: markers from the sections (ADR-1006).</span><time datetime="2026-12-18">18 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19050--2026-12-18"><b>v1.905.0</b><span>MIXER: Mix Prep ends with the mix (ADR-1005).</span><time datetime="2026-12-18">18 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19040--2026-12-18"><b>v1.904.0</b><span>MIXER: an audio track can be bounced in place too (ADR-1004).</span><time datetime="2026-12-18">18 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19030--2026-12-18"><b>v1.903.0</b><span>ARRANGE: consolidate every track at once (ADR-1003).</span><time datetime="2026-12-18">18 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19020--2026-12-18"><b>v1.902.0</b><span>PROJECT: captures this project does not use (ADR-1002).</span><time datetime="2026-12-18">18 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19010--2026-12-18"><b>v1.901.0</b><span>CONTROLLER: the returns can be mapped too (ADR-1001).</span><time datetime="2026-12-18">18 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19000--2026-12-18"><b>v1.900.0</b><span>MIXER: the loudness target now says what it means (ADR-1000).</span><time datetime="2026-12-18">18 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#18990--2026-12-18"><b>v1.899.0</b><span>PROJECT: a project made by another version says what could not be read (ADR-0999).</span><time datetime="2026-12-18">18 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#18980--2026-12-18"><b>v1.898.0</b><span>ARRANGE: several clips rendered into one (ADR-0998).</span><time datetime="2026-12-18">18 Dec</time></a></li>
           </ol>
           <p><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md">Full changelog</a></p>
         </div>
@@ -408,7 +407,7 @@
           <button class="button button-ink button-wide button-large" type="submit" id="buyButton">Download free</button>
           <p class="buy-note" id="buyNote" role="status" aria-live="polite"></p>
           <noscript><p><a href="https://github.com/edensfrequency/boom-bap-producer-pads/releases/latest">Download from GitHub</a></p></noscript>
-          <p class="release-line"><span data-release-version>v1.897.0</span>, prepared <span data-release-date>18 December 2026</span>, <span data-release-size>Windows installer</span>. <a href="https://github.com/edensfrequency/boom-bap-producer-pads/releases">All releases and notes</a></p>
+          <p class="release-line"><span data-release-version>v1.907.0</span>, prepared <span data-release-date>18 December 2026</span>, <span data-release-size>Windows installer</span>. <a href="https://github.com/edensfrequency/boom-bap-producer-pads/releases">All releases and notes</a></p>
         </form>
       </div>
     </section>

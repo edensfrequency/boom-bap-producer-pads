@@ -81,6 +81,27 @@ under two different names, which is compared byte for byte rather than guessed
 at. Delivery folders used to carry `Kick.wav` and `Kick (1).wav` side by side;
 they no longer do.
 
+## Captures this project does not use
+
+The captures folder (Music > Boom Bap Captures) fills up: every
+recording, deck grab, bounce and consolidation writes a file there, and
+deleting the clip never deletes the file. The project menu's **Captures
+this project does not use...** lists what nothing in the open project
+points at -- how many files and how much space -- and, if you say yes,
+sends them to the recycle bin rather than deleting them outright.
+
+One thing it cannot know: a project only knows its own files, so a
+capture that another project of yours uses looks spare here. That is why
+it asks first and why they go to the recycle bin.
+
+## A project made by another version
+
+Projects record which version saved them. Open one that was saved by a
+newer version and anything it carries that your version does not
+understand is named, with a warning that saving over the file would drop
+those parts -- save under a new name to keep the original as it is.
+Projects from older versions open quietly, as they always have.
+
 ## Opening a portable project
 
 The Arrange delivery folder can include **Project.bbproject** and a
