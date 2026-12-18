@@ -74,6 +74,13 @@ plugged in is skipped quietly rather than reported as an error. A filename
 found in more than one remembered folder still counts as ambiguous and stays
 unresolved.
 
+Each recording is copied once. The same file referenced two ways -- one pad
+loaded from `C:\Kits\Kick.wav` and another from `c:/kits/kick.wav` -- lands as
+one file with both pads pointing at it, and so does the same recording saved
+under two different names, which is compared byte for byte rather than guessed
+at. Delivery folders used to carry `Kick.wav` and `Kick (1).wav` side by side;
+they no longer do.
+
 ## Opening a portable project
 
 The Arrange delivery folder can include **Project.bbproject** and a

@@ -9,6 +9,244 @@ Format follows [Keep a Changelog](https://keepachangelog.com/), versioning
 follows [Semantic Versioning](https://semver.org/).
 
 
+## [1.897.0] — 2026-12-18
+
+### Added
+- MIXER: **a return can go through a bus** (ADR-0996). Reverb 1, Reverb 2 and
+  the Delay went straight to the master and nowhere else. Right-click a return
+  strip and send it through Bus A to D instead, so the bus's effects, fader and
+  pan are on the reverb too - reverb into the glue bus, or the delay sharing a
+  filter with what feeds it. Saved with the project and with a mixer snapshot;
+  anything saved before this still goes to the master.
+
+## [1.896.0] — 2026-12-18
+
+### Added
+- CONTROLLER: **learn says which port it heard** (ADR-0995). A binding learned
+  in the Standalone records the port it came from and the mapping list shows
+  it, so two surfaces are visibly two surfaces. Where two controls on different
+  ports send one message, the list says so and says why a DAW cannot tell them
+  apart - the host merges MIDI before the plugin sees it. Nothing is filtered:
+  a mapping answers exactly what it answered before.
+
+## [1.895.0] — 2026-12-18
+
+### Added
+- CONTROLLER: **a control layer can reach the mixer** (ADR-0994). The four
+  buses now have a fader and a mute a profile can learn, on any layer, so a
+  layer can be a mixer page instead of only decks and pads. The master is not
+  among them on purpose - its level is a host parameter, and the controller
+  reads on the audio thread.
+
+## [1.894.0] — 2026-12-18
+
+### Added
+- CONTROLLER: **a mapping that belongs to the project** (ADR-0993). Every
+  project uses the same controller mapping, as before - unless you turn this
+  on, and then the project remembers which profile it was built around and asks
+  for it again when it is opened. A project that wants a profile this machine
+  does not have says so and leaves the mapping in use alone.
+
+## [1.893.0] — 2026-12-18
+
+### Fixed
+- EXPORT: **the same media is copied once** (ADR-0992). A portable project
+  copied a file again for every way its path was spelled - `C:\Kits\Kick.wav`
+  and `c:/kits/kick.wav` are one file - and again for the same recording under
+  a second name, so a delivery folder carried `Kick.wav` and `Kick (1).wav`
+  with one pad pointing at each. One copy now, with every reference resolved
+  to it.
+
+## [1.892.0] — 2026-12-18
+
+### Added
+- MIXER: **bounce a strip in place** (ADR-0991). A pad or a bus can be
+  rendered with its own effects and dropped onto an audio track, and the strip
+  it came from is muted - the sound committed, the CPU back. Muted, not
+  cleared: delete the clip and the strip is exactly as it was. A live freeze is
+  still a separate piece of work.
+
+## [1.891.0] — 2026-12-17
+
+### Added
+- ARRANGE: **automation that still points at something real** (ADR-0990).
+  Emptying an insert slot left behind a lane that switched nothing, and
+  swapping two slots left each lane switching the other effect - neither said
+  so. An emptied slot's lane is now removed with the effect, a slot given a
+  different effect keeps its lane (on and off still mean on and off there), and
+  two slots that trade places take their automation with them.
+
+## [1.890.0] — 2026-12-17
+
+### Added
+- ARRANGE: **automation drawn in steps** (ADR-0989). Alt-drag draws a run of
+  points at the pointer's height, which suits a ramp and not a staircase. The
+  height can now snap to a grid of its own - off / on, or 3, 4, 5, 9 or 13
+  even steps - picked by right-clicking bare lane, which did nothing before.
+  Off is the default and nothing changes with it off. It applies to the drawn
+  run and to a single clicked point alike.
+
+## [1.889.0] — 2026-12-17
+
+### Added
+- ARRANGE: **Make its own file** (ADR-0988). A clip menu item that bounces that
+  placement - trim, repeats, tempo-follow, gain and fades baked in - to a file
+  of its own in Boom Bap Captures and points the clip at it, so it stops
+  following the original.
+- ARRANGE: **Insert room** (ADR-0988). Right-click bare track: 1, 2, 4 or 8
+  bars of room made at that bar, on that track or on every track, moving the
+  clips at or after it later. Ripple delete has been there since the audio
+  lanes arrived; making room has not.
+
+## [1.888.0] — 2026-12-17
+
+### Added
+- ARRANGE: **several clips at once** (ADR-0987). Ctrl-click adds a clip to the
+  selection and shift-click takes the run, exactly as the section blocks have
+  always worked. Copy, paste, duplicate and delete - from the menu or with
+  Ctrl+C / Ctrl+V / Ctrl+D and Delete - act on the whole picked passage,
+  keeping the gaps between its clips and the spacing between its tracks. A
+  right-click on a clip outside the selection still acts on that clip alone.
+
+## [1.887.0] — 2026-12-17
+
+### Added
+- ARRANGE: **Place & trim exactly...** (ADR-0986). Type a clip's bar, where in
+  the file it starts and how long it plays, instead of only dragging its edges.
+  An empty field keeps what the clip has; the file's own length holds the rest
+  in range. The video lane has had this since v1.639.0.
+
+## [1.886.0] — 2026-12-17
+
+### Added
+- ARRANGE: **a clip that repeats** (ADR-0985). A clip's menu can set it to play
+  2, 4, 8 or 16 times instead of placing the same file over and over. The
+  repeats are drawn with a divider at each pass and an "x4", the fades still
+  run once over the whole thing, and trimming still works on one pass.
+
+## [1.885.0] — 2026-12-17
+
+### Added
+- ARRANGE: **choose when a scene lands, and cue a stop.** Scenes used to switch
+  on the next bar whatever you were playing; now you can ask for Now, 1, 2 or
+  4 bars, counted from when playback started - so a scene can land on the
+  phrase instead of in the middle of it. You can also cue a **stop** on the
+  same boundary. Right-click the Scenes grid. One bar is still the default, so
+  nothing changes unless you ask for it.
+
+## [1.884.0] — 2026-12-17
+
+### Added
+- PADS: **loop between the hits.** In the Process menu, snap the loop to the
+  hits either side of your region - then move it on, or back, one hit at a time
+  with the same number of hits inside it. Walk a loop through a break without
+  it changing length. If there are no clear hits, it says so and leaves the pad
+  alone.
+
+## [1.883.0] — 2026-12-17
+
+### Added
+- SEQUENCER: **a seed, so you can get a pattern back.** Generate, Continue and
+  Humanize used to make something different every time with no way back to the
+  one you liked. Each generation now shows its seed; type that seed in and you
+  get that exact pattern again. Leave the box empty and it picks one for you,
+  as before.
+
+## [1.882.0] — 2026-12-17
+
+### Added
+- PADS: **Grain** - set the vintage stretch's cycle length and overlap
+  yourself, from the Stretch Mode menu. Tight, Loose and Buzz are now starting
+  points rather than the only three options: short cycles buzz, long ones
+  warble, and everything between is yours. Leave it at 0 and the mode decides,
+  exactly as before.
+
+## [1.881.0] — 2026-12-17
+
+### Added
+- PADS: **move a run of warp markers together.** Shift several markers at once
+  and the timing between them stays exactly as it was - which is the whole
+  point of a groove. The run stops when it reaches the next marker, and
+  everything in it stops together.
+
+## [1.880.0] — 2026-12-17
+
+### Changed
+- PADS: **the Process menu now tells you what it is about to do** - that it
+  writes a new audio file and puts it on the pad, and that the file you loaded
+  is not changed. For Gain +3 dB and Gain -3 dB it offers the pad's own trim
+  instead, which does the same thing and can be taken back at any time.
+
+### Fixed
+- DISCOVER: **relinking no longer picks the wrong file.** If the same file name
+  existed in more than one folder, relink used whichever it happened to find
+  first and told you it had worked. Now it leaves those alone and says so - you
+  get three numbers: how many were relinked, how many it could not choose
+  between, and how many it could not find.
+
+## [1.878.0] — 2026-12-17
+
+### Fixed
+- PADS: **swapping a sound inside an instrument stays in tune.** Replacing one
+  sample of a multi-sampled instrument left the old sample's pitch behind, so
+  the new sound played at the wrong pitch across its keys. It is now measured
+  from the new sound - and when there is no pitch to measure, like a drum, the
+  instrument's tuning is left exactly as it was.
+
+## [1.877.0] — 2026-12-17
+
+### Added
+- MIXER: **Before / After**. One button switches every channel strip out so you
+  hear the mix untreated - and it **matches the level** between the two, so you
+  are judging the processing rather than the loudness it added. The button
+  shows the match it applied. It resets when you reopen the project, because
+  it is a thing you do while listening, not a setting.
+
+## [1.876.0] — 2026-12-17
+
+### Added
+- MIXER: **Mix Prep** - one table showing every channel's loudest point,
+  whether that level is clipping, hot, fine, quiet or silent, and the trim
+  that would give it proper headroom. Rows that need attention are highlighted.
+  Click a row to tick it off once you have dealt with it, or right-click to set
+  its trim straight away. The ticks are saved with the project.
+
+## [1.875.0] — 2026-12-17
+
+### Added
+- New insert effect: **Early / Late Reverb**. Every reverb until now was a tail
+  only. This one also gives you the *first bounces off the near walls* - the
+  part that tells your ear how big the room is - and a Balance control between
+  them. Turn Balance down for a tight room with a clear front, up for a wash
+  with no front, or leave it in the middle, which is what a real room sounds
+  like. Size moves those first reflections further out as the room grows.
+
+## [1.874.0] — 2026-12-17
+
+### Added
+- MIXER: **Air** on the channel strip, under "Sibilance and air". Unlike a
+  treble control, which can only lift top end that is already there, this
+  **makes** it from the harmonics of the sound itself - so a dull or dark
+  recording gains a sheen instead of just getting hissier. Pick where it starts
+  (5 to 14 kHz) and how much.
+
+## [1.873.0] — 2026-12-17
+
+### Added
+- MIXER: **de-essing on the channel strip**. Right-click a strip and look under
+  "Sibilance" - pick where the "s" sits (4 to 9 kHz) and how far to duck it (up
+  to 18 dB). It listens only to that band, so a harsh vocal calms down while
+  the body of the sound is left alone, and it no longer costs you an insert
+  slot to do it.
+
+## [1.872.0] — 2026-12-17
+
+### Fixed
+- Switching an insert effect off used to cut its sound dead - a reverb or delay
+  still ringing stopped mid-tail. Now the tail **rings out** and fades the way
+  it would have, while the dry sound carries on untouched. Effects with nothing
+  to ring, like an EQ or a compressor, still switch off instantly.
+
 ## [1.871.0] — 2026-12-17
 
 ### Added

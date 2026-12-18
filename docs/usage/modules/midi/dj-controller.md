@@ -120,6 +120,41 @@ Which layer is live is not saved with your project: every time the plugin
 opens you are on Layer 1. Choosing another controller puts you back on
 Layer 1 too.
 
+## The mixer, from the controller
+
+Besides the decks and the pads, a mapping can take **Bus A** to **Bus D**:
+each bus's **volume** and its **mute** are jobs in the mapping list like any
+other, so a layer can be a mixer page. Teach four knobs the four bus volumes
+on Layer 2 and that layer is your bus mix, while Layer 1 stays on the decks.
+
+The master fader is not among them. Its level is a parameter your DAW owns and
+automates, and the controller is read in the audio engine -- writing a host
+parameter from there is the one thing the plugin will not do.
+
+## Which controller this project was made for
+
+Normally one controller mapping is live in every project: it follows the
+hardware on your desk, not the song. Turn on **This project uses its own
+mapping** in the setup window and the project remembers which profile it was
+built around and asks for it again every time it is opened -- worth it for a
+live set, or for a project you are sending to someone with the same
+controller.
+
+A project that asks for a profile this machine does not have changes nothing:
+the mapping already in use stays live, and the window says which profile the
+project wanted so you can import it. The project saves the profile's *name*,
+not a copy of it, so your own mapping is never overwritten by opening someone
+else's song.
+
+## Which port a mapping was learned on
+
+Teach a control in the Standalone and the mapping records the MIDI port it was
+heard on, shown in the list as *from MIDI34*. With two surfaces plugged in, the
+list tells you which is which -- and if two controls on different ports send
+the same message, it says so, and says why that cannot be sorted out in a DAW:
+the host merges every MIDI port before the plugin sees any of it. Nothing is
+filtered by port; a mapping answers exactly what it answered before.
+
 ## Changing pad bank from the controller
 
 Teach a button **Next bank** or **Previous bank** and it steps through the

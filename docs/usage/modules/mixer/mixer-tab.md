@@ -112,6 +112,8 @@ has those controls.
   and High (a shelf at 10 kHz by default), +-12 dB each -- right-click the
   strip and use **EQ bands** to move either shelf (60-320 Hz, 4-14 kHz), to set
   how wide Mid is (a broad tilt through to a surgical notch), and to make Mid
+
+**Sibilance and air** on the same menu: de-essing (where the "s" sits, 4 to 9 kHz, and how far to duck it) and Air, which makes top end from the sound's own harmonics rather than lifting what is already there - so a dull recording gains a sheen instead of only getting hissier.
   **dynamic** so it only works while that band is loud enough; **COMP** -- **Peak red** (turn
   it up for more squeeze), **Gain** (make the level back up) and **FAST**
   for drums, with the gain reduction beside them -- and behind that bar a
@@ -152,6 +154,10 @@ has those controls.
   does. **Drag** one onto a strip to add it there, or **double-click** it
   to add it to the selected strip. Type in the search box to find one.
 - **Effects** and **Dock** (at the top) show or hide them.
+
+**Mix Prep...** opens one table of every channel: its loudest point, whether that level is clipping, hot, fine, quiet or silent, and the trim that would give it proper headroom. Rows needing attention are highlighted. Click a row to tick it off once you have dealt with it, or right-click to set its trim straight away - the ticks are saved with the project.
+
+**Before / After** switches every channel strip out so you hear the mix untreated, and matches the level between the two sides, so you are judging the processing rather than the loudness it added. The button shows the match it applied. It resets when the project reopens, because it is something you do while listening, not a setting.
 
 ## The Bass strip's effects
 
@@ -376,9 +382,23 @@ synth and a deck through a shared delay.
 - **Reverb 1, Reverb 2, Delay**: the return strips after the buses. Each
   has a level, a mute and a meter. Click a reverb's name for its
   **Size**, **Damping** and **Width**. Reverb 2 starts as a bigger hall.
+  Right-click a return for **Goes to**: the master, as it always has, or
+  through Bus A to D, so that bus's effects, fader and pan are on the
+  reverb or the delay too -- reverb into a glue bus, or the delay sharing
+  a filter with what feeds it. Saved with the project and with a mixer
+  snapshot; anything saved before this still goes to the master.
 - **Right-click** any pad, the Bass, Synth or a deck, then **Sends...**:
   how much goes to each return. A pad's sends can be **before the fader**,
   so its reverb stays when you pull the pad down.
+- **Bounce in place** (right-click a pad or a bus): renders that strip
+  with its own effects, puts it on an audio track in ARRANGE, and mutes
+  the strip it came from. The sound is committed and the CPU is back.
+  Muted, not cleared -- delete the clip and the strip is exactly as it
+  was. It needs an arranged song to render and an audio track to land on,
+  and it says so when either is missing. The bass, the synth, the returns
+  and LOOPS are not offered: each mutes somewhere else, and a bounce that
+  could not mute its source would double the sound.
+
 - **Ducking...** (top row): two duck groups. Each **follows** the pads
   marked **D**, the bass, the synth, a deck, or the **sidechain input**
   (route a track to the plugin's sidechain -- in FL Studio, from the

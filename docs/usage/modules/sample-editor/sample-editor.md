@@ -127,7 +127,16 @@ the rest go on the pads after it. **Undo** puts it back.
   nearest zero crossing (within 5 ms), so a slice's edges don't click.
   With Quantize on too, they snap to the beat or transient first, then to
   the crossing beside it.
-- **Process...** — edits for the sound itself:
+- **Process...** — edits for the sound itself. Every one of these says
+  what it will do before it does it: it writes a new audio file and puts it on
+  the pad, leaving the file you loaded untouched. For **Gain +3 dB** and
+  **Gain -3 dB** it offers the pad's own trim instead, which does the same
+  thing and can be taken back at any time.
+  - **Loop between the hits either side of the region** puts the loop on the
+    sample's own hits, and **Move the loop on / back one hit** walks it
+    through them with the same number of hits inside it, so a loop keeps its
+    length as it moves. If no clear hits are found it says so and leaves the
+    pad alone.
   - **Trim silence** trims leading and trailing silence (below roughly
     -48dBFS) from the current region automatically. Only scans within the
     region you've already set, so running it again after a manual trim

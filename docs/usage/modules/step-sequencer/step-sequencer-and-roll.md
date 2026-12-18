@@ -57,6 +57,10 @@ Every button that moved into a menu is still in Ctrl+K under the same name.
   it, so you can lock in a part you like and keep regenerating the rest.
 - **Shift-click Randomize** to keep the steps on the beat (1, 2, 3, 4)
   and redraw only the ones between.
+- Each generation has a **seed**, shown beside the Generate button. Type a
+  seed back in and you get that exact pattern again; leave the box empty and
+  one is picked for you. Continue and Humanize use the same seeds, so the
+  readout always says what the last press ran with.
 - **Generate...** builds a whole drum pattern across several pads at
   once from a genre template — different from Randomize/Flip, which
   each work on one pad's existing pattern. 19 styles, from Boom Bap and

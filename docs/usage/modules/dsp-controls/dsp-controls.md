@@ -94,6 +94,14 @@ about the sound or the underlying parameters changes.
   the pitch where it was to within a few hertz (that small drift is the
   warble). Time-Stretch and its mode are kept with the project, the pad's
   bank and a saved kit.
+  **Grain...**, the last item in the Stretch Mode menu, opens the cycle
+  length and overlap themselves, so Tight, Loose and Buzz become starting
+  points rather than the only three sounds: short cycles buzz at their own
+  rate, long ones warble, and everything between is yours. Leave Grain at
+  0 ms and the mode decides, exactly as before. Overlap is a share of the
+  cycle and stops at half of it - past that two fades would run into each
+  other and the join turns to smear. The panel shows the cycle and fade
+  the stretch will actually use.
   **Key Snap** (in the FX row) rounds Tune to notes that are actually in
   the project's key (KEYS > Key and Scale) -- or, with the scale on None,
   the pad's detected key -- instead of any raw semitone; the pad's detected

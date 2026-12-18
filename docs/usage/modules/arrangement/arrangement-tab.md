@@ -212,6 +212,18 @@ level in the MIXER -- the lane records it.
 After you move a supported MIXER fader, **+ Automation** offers **Last
 touched**. Choose it to add a lane for that fader.
 
+Right-click a lane *away from* any point for **Snap the height to**: off (the
+default -- the value is wherever the pointer is), **off / on**, or 3, 4, 5, 9
+or 13 even steps. With a grid chosen, every point you draw or click lands on
+one of those heights, so a staircase comes out as a staircase and an insert's
+on / off lane only ever reads on or off. It is a drawing aid: the points are
+ordinary points, and nothing about the project changes when you turn it off.
+
+Automation for an insert's **on / off** follows the effect it was drawn for.
+Empty that slot and the lane goes with the effect; put a different effect in
+the slot and the lane stays, still switching that place in the chain; swap two
+slots and their lanes swap too.
+
 ## Playing it
 
 - **Play** / **Stop** (the standalone; Space too). In a DAW, its own
@@ -222,7 +234,11 @@ touched**. Choose it to add a lane for that fader.
   bar the song's bar, so moving the DAW's playhead (FL Studio's song
   position too) moves the song.
 - **Scenes** shows the sections as big buttons: while playing, click one
-  and the song goes there at the next bar.
+  and the song goes there at the next bar. **Right-click the grid** to choose
+  when a scene lands - Now, 1, 2 or 4 bars, counted from when playback started
+  - so it can arrive on the phrase instead of in the middle of it. The same
+  menu can **cue a stop** on that boundary. One bar is the default, as it has
+  always been.
 - The time label shows where the song is and how long it is; **Bars** /
   **Time** switches the ruler. **Grid** sets what sections and points snap
   to.
@@ -274,6 +290,37 @@ play at their own speed (they don't follow tempo changes).
 Right-click a track's name for its instrument, its colour, or **Delete
 track**: the track and its clips go, and the tracks below move up.
 **Ctrl+Z** brings it back. Adding a track can be undone the same way.
+
+**Repeat** (in a clip's menu) plays the same clip 2, 4, 8 or 16 times in
+place, instead of dropping the file over and over. A repeating clip is drawn
+with a thin line at each pass and an **x4** in its corner. Its fades still run
+once -- in at the very start, out at the very end -- and dragging its edges
+still trims one pass, so the whole thing follows. Split is only offered on a
+clip that plays once.
+
+**Place & trim exactly...** types the numbers instead of dragging them: the
+bar the clip starts on (bar 1 is the song's start), how far into the file it
+starts, and how long it plays. Leave a field empty to keep what it has. The
+file's own length holds the rest in range, so you can't trim past its end.
+
+**Make its own file** writes this clip -- its trim, repeats, tempo-follow,
+gain and fades all baked in -- to a new WAV in **Boom Bap Captures** and points
+the clip at it. Use it when a placement should stop following the file the
+other copies share. The clip keeps its place in the song; everything that was
+baked in resets, because the file now holds it.
+
+To make room, right-click bare track and choose **Insert room on this track**
+or **on every track**: 1, 2, 4 or 8 bars, with the clips at or after that bar
+moving later. (Ripple *delete*, in a clip's own menu, is the opposite.)
+
+**Several clips at once:** **Ctrl-click** adds a clip to the selection and
+**Shift-click** takes the run between them, the same way the section blocks
+work. Every picked clip is outlined. Copy, paste, duplicate and delete -- from
+the menu or with **Ctrl+C**, **Ctrl+V**, **Ctrl+D** and **Delete** -- then act
+on all of them, keeping the gaps between the clips and the spacing between
+their tracks: a duplicated passage lands immediately after itself, and a paste
+lands where you click. Right-click a clip that *isn't* in the selection and
+the menu is about that clip alone. **Esc** clears the selection.
 
 ### Launching
 
