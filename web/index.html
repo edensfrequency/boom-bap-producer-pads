@@ -122,7 +122,7 @@
               <span>Play a beat</span>
             </button>
           </div>
-          <p class="hero-note">Pay what you want, $0 included. Release candidate: <span data-release-version>v1.907.0</span>. <a href="#development">See what is in development</a>.</p>
+          <p class="hero-note">Pay what you want, $0 included. Release candidate: <span data-release-version>v1.913.0</span>. <a href="#development">See what is in development</a>.</p>
         </div>
 
         <figure class="plugin-pads" aria-label="A playable 16-pad demo kit, drawn the way the plugin draws it">
@@ -336,18 +336,16 @@
     <section class="section" id="development">
       <div class="shell">
         <div class="section-head">
-          <h2>New in v1.907.0</h2>
-          <p>Ten releases since v1.897.0: a track of many clips becomes one, the mixer tells you whether the mix is finished, and the housekeeping that used to be yours is the plugin's.</p>
+          <h2>New in v1.913.0</h2>
+          <p>Six releases since v1.907.0, all of them about the first hour: five steps to a beat that tick themselves off your project, the sounds to do it with, and a way back to the tour.</p>
         </div>
         <ul>
-          <li><strong>Consolidate a track.</strong> Right-click a bare part of an audio track and turn 4, 8, 16 or 32 bars of clips - trimmed, faded, repeated, each at its own tempo - into one file and one clip that sounds the same. Or do the same span across every track at once; tracks with a single clip are left alone.</li>
-          <li><strong>Bounce a whole audio track in place.</strong> Its clips, its channel strip and its effects become one clip, and the track it came from is muted rather than cleared, so deleting the clip puts it back.</li>
-          <li><strong>The mixer says whether the mix is finished.</strong> Mix Prep now ends with the mix itself: its loudness, and whether that is on target, short of it, or over the target's own true-peak ceiling. Three more targets join the list - loud streaming, club PA, and tape or vinyl - each with its own ceiling.</li>
-          <li><strong>Markers from the sections.</strong> One marker per section, at its first bar, named for it, ready for the number keys. Markers you typed between sections stay exactly where they are.</li>
-          <li><strong>The returns on your controller.</strong> Reverb 1, Reverb 2 and the Delay each get a level and a mute a control layer can learn, alongside the four buses - so a surface can ride the reverb, not only what feeds it.</li>
-          <li><strong>Captures you are not using.</strong> The captures folder fills up with recordings and bounces nothing points at any more. The project menu lists them, with how much space they take, and sends them to the recycle bin if you say yes.</li>
-          <li><strong>A project made by another version says so.</strong> Open a project saved by a newer version and anything it carries that this one cannot read is named, rather than dropped quietly the next time you save.</li>
-          <li><strong>No more half-written renders.</strong> A bounce or a consolidation works out what it needs and compares it with what the disk has left, and tells you both numbers instead of failing part way through.</li>
+          <li><strong>Your first beat.</strong> Five steps - sounds on the pads, write a kick, add a snare or a hat, press play, keep it - and each one ticks when the plugin can see you have done it, not when you press a Next button. It is counted from the project, so closing the plugin does not reset it, and doing the steps out of order still counts.</li>
+          <li><strong>It takes you to the step.</strong> The step you are on has a button that opens the tab it happens on, and the checklist then moves to a corner instead of disappearing, so you can read it while you do the thing it describes.</li>
+          <li><strong>The sounds to do it with.</strong> The first step offers the sixteen drums the plugin already shipped with - kicks, snares, hats, clap, rim, toms, perc, crash, shaker - straight onto the pads, without the demo's beat or tempo. Dragging in your own folder ticks the same step: what counts is what is on the pads.</li>
+          <li><strong>New song, show me how.</strong> A fifth choice on the start screen: the same empty project as New song, with the checklist already open.</li>
+          <li><strong>Templates explain themselves.</strong> Pick a song template and a line under the chooser says what that arrangement actually is, so the five can be compared before you commit to one.</li>
+          <li><strong>Show the tour again.</strong> In the project menu, from the first step - it used to be shown once and never again.</li>
           <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md">Full notes for every release</a>.</li>
         </ul>
       </div>
@@ -363,16 +361,16 @@
         <div class="changelog">
           <h3>What changed lately</h3>
           <ol class="release-list" id="releaseList">
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19130--2026-12-18"><b>v1.913.0</b><span>Show the tour again.</span><time datetime="2026-12-18">18 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19120--2026-12-18"><b>v1.912.0</b><span>Sounds on the pads in one press.</span><time datetime="2026-12-18">18 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19110--2026-12-18"><b>v1.911.0</b><span>New song, show me how.</span><time datetime="2026-12-18">18 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19100--2026-12-18"><b>v1.910.0</b><span>Templates explain themselves.</span><time datetime="2026-12-18">18 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19090--2026-12-18"><b>v1.909.0</b><span>The checklist takes you there.</span><time datetime="2026-12-18">18 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19080--2026-12-18"><b>v1.908.0</b><span>Your first beat.</span><time datetime="2026-12-18">18 Dec</time></a></li>
             <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19070--2026-12-18"><b>v1.907.0</b><span>RENDER: a bounce says when the disk is too full, before it starts (ADR-1007).</span><time datetime="2026-12-18">18 Dec</time></a></li>
             <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19060--2026-12-18"><b>v1.906.0</b><span>ARRANGE: markers from the sections (ADR-1006).</span><time datetime="2026-12-18">18 Dec</time></a></li>
             <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19050--2026-12-18"><b>v1.905.0</b><span>MIXER: Mix Prep ends with the mix (ADR-1005).</span><time datetime="2026-12-18">18 Dec</time></a></li>
             <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19040--2026-12-18"><b>v1.904.0</b><span>MIXER: an audio track can be bounced in place too (ADR-1004).</span><time datetime="2026-12-18">18 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19030--2026-12-18"><b>v1.903.0</b><span>ARRANGE: consolidate every track at once (ADR-1003).</span><time datetime="2026-12-18">18 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19020--2026-12-18"><b>v1.902.0</b><span>PROJECT: captures this project does not use (ADR-1002).</span><time datetime="2026-12-18">18 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19010--2026-12-18"><b>v1.901.0</b><span>CONTROLLER: the returns can be mapped too (ADR-1001).</span><time datetime="2026-12-18">18 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19000--2026-12-18"><b>v1.900.0</b><span>MIXER: the loudness target now says what it means (ADR-1000).</span><time datetime="2026-12-18">18 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#18990--2026-12-18"><b>v1.899.0</b><span>PROJECT: a project made by another version says what could not be read (ADR-0999).</span><time datetime="2026-12-18">18 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#18980--2026-12-18"><b>v1.898.0</b><span>ARRANGE: several clips rendered into one (ADR-0998).</span><time datetime="2026-12-18">18 Dec</time></a></li>
           </ol>
           <p><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md">Full changelog</a></p>
         </div>
@@ -407,7 +405,7 @@
           <button class="button button-ink button-wide button-large" type="submit" id="buyButton">Download free</button>
           <p class="buy-note" id="buyNote" role="status" aria-live="polite"></p>
           <noscript><p><a href="https://github.com/edensfrequency/boom-bap-producer-pads/releases/latest">Download from GitHub</a></p></noscript>
-          <p class="release-line"><span data-release-version>v1.907.0</span>, prepared <span data-release-date>18 December 2026</span>, <span data-release-size>Windows installer</span>. <a href="https://github.com/edensfrequency/boom-bap-producer-pads/releases">All releases and notes</a></p>
+          <p class="release-line"><span data-release-version>v1.913.0</span>, prepared <span data-release-date>18 December 2026</span>, <span data-release-size>Windows installer</span>. <a href="https://github.com/edensfrequency/boom-bap-producer-pads/releases">All releases and notes</a></p>
         </form>
       </div>
     </section>

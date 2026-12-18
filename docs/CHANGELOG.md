@@ -9,6 +9,44 @@ Format follows [Keep a Changelog](https://keepachangelog.com/), versioning
 follows [Semantic Versioning](https://semver.org/).
 
 
+## [1.913.0] — 2026-12-18
+
+### Added
+- **Show the tour again.** In the project menu, whenever you want it - it
+  starts at the beginning and ends with the first-beat checklist.
+
+## [1.912.0] — 2026-12-18
+
+### Added
+- **Sounds on the pads in one press.** The checklist's first step can load the
+  sixteen drums that ship with the plugin - just the sounds, not the demo beat.
+
+## [1.911.0] — 2026-12-18
+
+### Added
+- **New song, show me how.** On the start screen, next to New song: the same
+  empty project, with the five-step checklist already open.
+
+## [1.910.0] — 2026-12-18
+
+### Changed
+- **Templates explain themselves.** Pick one on the start screen and a line
+  under it says what the arrangement actually is.
+
+## [1.909.0] — 2026-12-18
+
+### Added
+- **The checklist takes you there.** The step you are on has a button that
+  opens the right tab, and the list moves to the corner so you can still read
+  it while you work.
+
+## [1.908.0] — 2026-12-18
+
+### Added
+- **Your first beat.** Five steps to a beat, ticked off as you do them - not as
+  you click Next. Shown after the tour, and in the project menu whenever you
+  want it back.
+
 ## [1.907.0] — 2026-12-18
 
 ### Fixed

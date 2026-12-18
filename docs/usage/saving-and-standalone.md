@@ -81,6 +81,30 @@ under two different names, which is compared byte for byte rather than guessed
 at. Delivery folders used to carry `Kick.wav` and `Kick (1).wav` side by side;
 they no longer do.
 
+## Your first beat
+
+New to this, or to pad samplers generally: the project menu's **Make your
+first beat...** opens a five-step checklist -- put sounds on the pads,
+write a kick, add a snare or a hat, press play, keep it. It also comes up
+when the first-launch tour finishes, and the start screen's **New song,
+show me how** is the same empty project with the checklist already open.
+
+Two things about it are worth knowing. Each step ticks when the plugin
+can see you have done it, not when you press a button, so it is never
+ahead of where you actually are, and closing the plugin does not reset
+it -- the project is the record. And the step you are on has a button
+that opens the tab it happens on, after which the checklist moves to a
+corner so you can read it while you work.
+
+The first step offers **the kit that ships with the plugin**: sixteen
+drums -- kicks, snares, hats, clap, rim, toms, perc, crash, shaker --
+straight onto the pads, with no beat or tempo attached. That is a
+shortcut, not the lesson: dragging your own folder onto the grid ticks
+the same step, because what counts is what is on the pads.
+
+**Show the tour again** in the same menu runs the first-launch tour from
+its first step, and ends in the checklist the way a first run does.
+
 ## Captures this project does not use
 
 The captures folder (Music > Boom Bap Captures) fills up: every
@@ -142,3 +166,9 @@ the big amber button, the usual choice. Below it, start something new: a
 versions** opens a list of the last five saved versions; picking one asks
 before it opens, and what was there is kept as a version first. Untick
 **Show this when the app starts** to skip it.
+
+Two of those choices say more than their names. Pick a **song template**
+and the line under the chooser tells you what that arrangement actually
+is, so the five can be compared before you start one. And **New song,
+show me how** is the empty project the New song button makes, with the
+five-step checklist above already open.
