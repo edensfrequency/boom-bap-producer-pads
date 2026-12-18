@@ -9,6 +9,124 @@ Format follows [Keep a Changelog](https://keepachangelog.com/), versioning
 follows [Semantic Versioning](https://semver.org/).
 
 
+## [1.930.0] — 2026-12-18
+
+### Added
+- **MIDI for your chops.** A **MIDI** button on the chop bar, in Discover and
+  on the deck -- drag it into your DAW and it plays the chops in order, on
+  the pads they landed on.
+
+### Fixed
+- **Dragged-out MIDI keeps its dynamics.** Exported parts came out with every
+  note the same volume and dead on the grid; they now carry the accents and
+  the feel you hear in Pads.
+
+## [1.929.0] — 2026-12-18
+
+### Added
+- **Melodies over more than one bar.** Pick **Bars** in the melody generator
+  and you get a phrase -- call, answer, call again, turnaround -- instead of
+  the same bar repeated.
+
+## [1.928.0] — 2026-12-18
+
+### Changed
+- **Melodies sound like phrases now.** Notes fall where a player would put
+  them and notes outside the chord resolve into it. Both can be switched off
+  in the melody generator (**Phrase it**, **Resolve notes outside the
+  chord**).
+
+## [1.927.0] — 2026-12-18
+
+### Added
+- **Chord rhythms.** Chords no longer always land on the four beats: choose
+  **pushed**, **stabs**, **two chords held** or **charleston** in the chord
+  generator.
+
+## [1.926.0] — 2026-12-18
+
+### Changed
+- **Generated melodies and chords now sound played.** Accents on the strong
+  beats, ghost notes between, and a touch behind the beat instead of every
+  note at the same volume. The melody generator has a **Feel** slider for how
+  much of that you want, and a seed box so a line you liked comes back.
+
+## [1.925.0] — 2026-12-18
+
+### Added
+- **Chop to pads.** In DISCOVER's chop bar, **Chop to pads** puts the chops
+  you just heard onto the empty pads without touching the deck. **On the
+  deck** does it the old way when you want the record there too.
+
+## [1.924.0] — 2026-12-18
+
+### Added
+- **Hear the chops first, on the deck too.** DECK CHOP > **Auto... > Hear the
+  chops first**: listen to the chops on the deck before they go onto pads.
+
+## [1.923.0] — 2026-12-18
+
+### Changed
+- **Auto-chop now keeps the best chops**, spread across the whole clip,
+  instead of whichever came first. Hover **Chop it** to see what it kept.
+
+## [1.922.0] — 2026-12-18
+
+### Added
+- **Tap chop.** In DISCOVER, press **Tap chop**, play the clip, and tap on
+  each cut you want. Press it again to turn your taps into chops you can
+  hear before applying. Works on a video as well as a sample.
+
+## [1.921.0] — 2026-12-18
+
+### Added
+- **Hear the chops first.** Right-click a clip in DISCOVER > **Hear the chops
+  first**, pick a recipe, and listen to the chops one by one before anything
+  is chopped. **Chop it** when you like them, **Discard** when you do not.
+
+## [1.920.0] — 2026-12-18
+
+### Fixed
+- **Videos now get a waveform, a tempo and a key** like any other file in
+  DISCOVER, so search by sound, Similar, the chop recipes and Fit to song all
+  work on a clip without converting it first.
+
+## [1.919.0] — 2026-12-18
+
+### Added
+- **Held parts.** Tick Kick (or any role) on the drum generator and Generate
+  leaves that pattern alone while the rest are written again.
+
+## [1.918.0] — 2026-12-18
+
+### Added
+- **This bar is...** on the drum generator: main groove, intro, build or
+  turnaround. It sets the knobs for you and shows you what it set.
+
+## [1.917.0] — 2026-12-18
+
+### Added
+- **Match key.** On the deck: pitches the loop to your song's key in one
+  press, by the shortest move. Hover it to see what the move will be.
+
+## [1.916.0] — 2026-12-18
+
+### Added
+- **Flip the chops.** Kit menu: same sounds, new order, one press. Lock the
+  pads you want to keep first.
+
+## [1.915.0] — 2026-12-18
+
+### Added
+- **Drag the loop to your DAW.** From the strip under the deck's pitch fader,
+  straight into your arrangement - tempo and key in the file name.
+
+## [1.914.0] — 2026-12-18
+
+### Added
+- **Half and 2x on the deck.** One press each, at the end of the pitch fader.
+  Press again to come back. With Key Lock on they change tempo without pitch.
+
 ## [1.913.0] — 2026-12-18
 
 ### Added

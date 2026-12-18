@@ -279,8 +279,19 @@ velocity shows in the lane underneath.
       A["Load the SAME sustained\nsample onto several pads\n(these become your 'voice pads')"] --> B["Click Chords..."]
       B --> C["Check which pads are voice pads,\npick a root note, scale, and progression"]
       C --> D["Click Generate"]
-      D --> E["Each voice pad gets one note\nof the chord at steps 1/5/9/13 —\nplaying together, they sound as a chord"]
+      D --> E["Each voice pad gets one note\nof the chord —\nplaying together, they sound as a chord"]
   ```
+
+  - **Rhythm** decides where the chords land. **On the beats** is one chord
+    per beat held until the next, which is what Pads always wrote.
+    **Pushed** lands each chord a 16th before its beat — that lean forward
+    is most of what a comp sounds like. **Stabs** are short with the space
+    left open. **Two chords, held** plays two of the four across the bar,
+    and **Charleston** plays the 1 and the and of 2 and then nothing. Hover
+    the choice to read what it does; where a rhythm plays only two of your
+    four chords, it says so.
+  - The first chord of a bar is never pushed: there is no earlier bar for it
+    to lean out of.
 
   - This needs pads with the **same sustained sample already loaded** —
     the button doesn't load anything for you, it only writes pitch/timing
@@ -298,6 +309,42 @@ velocity shows in the lane underneath.
   - **Export as .mid...** (inside the same popup) saves whichever
     checked pads' patterns as one MIDI file — works even before you've
     clicked Generate, so you can export a chord you built by hand too.
+
+### What the generators write
+
+Every note Pads generates now comes out played rather than typed. Velocity
+follows where the note sits in the bar — the downbeat strongest, the
+backbeat leaned on, the sixteenths between them ghosted — and the line
+sits a touch behind the beat, with the lead leaning further back than the
+chords under it so the two sound like two players rather than one late take.
+A strong note holds through the sixteenth after it where there is room.
+
+The melody generator has four controls for this:
+
+- **Feel** — how played the line is. At 0 every note is identical, exactly
+  what Pads wrote before this; at 100 the spread is at its widest. The
+  downbeat never wanders whatever you set, because a bar whose first note
+  lands somewhere different each time sounds broken, not human.
+- **Bars** — how long the phrase is. **Fill the pattern** writes a real
+  phrase across the bars your pattern holds: call, answer, call again,
+  turnaround. The answer keeps the call's rhythm with its shape turned over,
+  "call again" moves a single note so the repeat is not identical, and the
+  turnaround walks home over its last beat. **1 bar, repeated** writes one
+  bar and copies it, which is what it used to do.
+- **Phrase it** — notes fall where a player would put them. The downbeat
+  always plays, quarters nearly always do, and the sixteenths between are
+  the first to be left out. Off spreads them evenly across all sixteen
+  steps.
+- **Resolve notes outside the chord** — a note that is not in the chord
+  moves one step into it rather than hanging there. Needs **Chord-aware**,
+  since without a progression there is no chord to resolve into.
+
+The **seed** box next to Generate brings a line back: write the number Pads
+reports under it and you get the same melody again, dynamics included. Leave
+it empty and Pads picks one and tells you what it was.
+
+Swing and these dynamics do not fight: where the pattern is already swung,
+the off-beat notes are not moved a second time.
 
 - **Melody...** generates a melody on the currently selected pad —
   unlike Chords, this only ever touches one pad. **Shape** sets how the

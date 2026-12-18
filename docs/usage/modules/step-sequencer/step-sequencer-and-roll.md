@@ -267,6 +267,29 @@ when it exists on the destination page. **Shift** extends the range.
 **+/-** raises or lowers velocity by 8 on lit steps in the selected range.
 With no range, it changes only the current lit step.
 
+## This bar is...
+
+The drum generator asks what the bar is FOR, under the template:
+
+- **Main groove** -- the pattern as the template plays it. Nothing is
+  changed, so this is the generator exactly as it always was.
+- **Intro - stripped back** -- fewer hits and nothing in the way, so
+  something can come in over it.
+- **Build - rising** -- busier, with the later bars moving further from
+  the first, ending in a fill so the bar after it lands.
+- **Turnaround - last bar** -- turns around into the next part.
+
+A role is not a separate kind of generation: it sets Density, Complexity,
+Variation and Fill for you and then leaves those controls showing what it
+chose, so your next press starts from there instead of from a mystery.
+
+### Held parts
+
+The row of ticks -- Kick, Snare, Hat, Open, Clap, Perc -- says which
+parts Generate will leave alone. Tick Kick and the kick you like survives
+while everything else is written again. A role with no pad assigned is
+greyed out: there is nothing to hold.
+
 ## Longer patterns
 
 A bank's pattern can be **1 to 4 bars**. The row above the grid:

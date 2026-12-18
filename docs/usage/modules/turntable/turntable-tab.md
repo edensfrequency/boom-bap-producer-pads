@@ -146,6 +146,36 @@ switch your controller on, and teach the plugin its jog wheels,
 Play/Cue/Sync, faders, EQ, crossfader and pads: both decks follow it. See
 [Using a DJ controller](../midi/dj-controller.md).
 
+## Half, 2x and Match key
+
+Two buttons sit at the end of the pitch fader. **Half** drops the record
+to half speed -- an octave down, which is where a chop usually starts
+sounding like it belongs -- and **2x** doubles it. Press the one you are
+on to come back to normal. With **Key Lock** on they are tempo moves
+instead: the speed changes and the pitch does not. Hover either button
+and it tells you which of the two you are about to get.
+
+**Match key** pitches the loop to your song's key in one press. It always
+takes the shorter way round and never moves more than six semitones --
+past that you are not in the key, you are an octave out. Hover it to read
+the move first ("D Minor to C Minor, 2 semitones down"). It greys out
+when the deck has no detected key or KEYS has no key set. One thing it
+cannot do: a pitch shift never turns a minor loop major, so a minor loop
+in a major song stays minor, and the tooltip says so.
+
+## Drag the loop to your DAW
+
+The strip under the pitch fader is a drag handle. Drag from it and the
+loop you have anchored lands in your DAW as a WAV, with its tempo and key
+in the file name -- a loop really is laid out at a tempo, so a DAW that
+warps by that number is doing the right thing. With no loop anchored it
+drags the whole record instead.
+
+What lands there is the loop itself, not a recording of your performance:
+no scratch, no speed, no pitch baked in. The files are kept in Music >
+Boom Bap Drag Out, where a DAW can keep linking to them, and the strip
+tells you the name it wrote.
+
 ## Deck Chop
 
 Chop a record the way you'd do it on hardware: put it on the deck, play
@@ -296,6 +326,25 @@ Each sent pad is saved as a WAV file in your Music folder, under
 `Pad 3 - Break (as it sounds).wav`). Your project remembers the deck's
 record by that file, so keep the folder; delete files from it once you
 no longer need them.
+
+## Hear the chops first (Deck Chop)
+
+**Auto...** on DECK CHOP has a third list now, **Hear the chops first**,
+with the same recipes as the other two. It finds the chops and auditions
+them on the deck -- **Hear them**, **<**, **>** -- without putting
+anything on a pad. **Chop it** commits them, **Discard** throws them away.
+The chops you are shown are the ones that will actually fit: counted
+against the empty pads, or against the whole bank if you chose the new
+bank.
+
+## A note on how many chops you get
+
+When a recipe finds more cuts than there is room for, Pads keeps the best
+ones rather than the first ones. "Best" means how hard a chop starts --
+its first 30 milliseconds -- and the clip is divided up so the chops come
+from across the whole record instead of all from one loud bar. They are
+always handed back in time order. Nothing changes when the chops already
+fit.
 
 ## 2 Decks
 

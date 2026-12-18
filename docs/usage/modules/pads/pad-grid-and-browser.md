@@ -395,6 +395,15 @@ See [Kit import & export](kit-import-export.md).
 a new sound like its own, picked from the sounds DISCOVER has analysed
 (a kick stays a kick). Lock the pads you want to keep first.
 
+**Kit... > Flip the chops** is the other half of that idea: the same
+sounds, a new order. Nothing comes in from the library, so it works on a
+record you chopped two minutes ago. Every chop still appears exactly
+once, so you can keep pressing it until an order sounds right, and the
+locked pads stay where they are -- the same lock the shuffle uses, so a
+locked kick holds for both. Empty pads are left alone rather than being
+flipped into the middle of your kit. It is one undo step, and it tells
+you the seed it used, so a flip you liked can be asked for again.
+
 
 ### Inspecting pitch while chopping
 

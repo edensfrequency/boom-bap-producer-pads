@@ -122,7 +122,7 @@
               <span>Play a beat</span>
             </button>
           </div>
-          <p class="hero-note">Pay what you want, $0 included. Release candidate: <span data-release-version>v1.913.0</span>. <a href="#development">See what is in development</a>.</p>
+          <p class="hero-note">Pay what you want, $0 included. Release candidate: <span data-release-version>v1.930.0</span>. <a href="#development">See what is in development</a>.</p>
         </div>
 
         <figure class="plugin-pads" aria-label="A playable 16-pad demo kit, drawn the way the plugin draws it">
@@ -336,16 +336,21 @@
     <section class="section" id="development">
       <div class="shell">
         <div class="section-head">
-          <h2>New in v1.913.0</h2>
-          <p>Six releases since v1.907.0, all of them about the first hour: five steps to a beat that tick themselves off your project, the sounds to do it with, and a way back to the tour.</p>
+          <h2>New in v1.930.0</h2>
+          <p>Seventeen releases since v1.913.0, all of them about the two things you actually do in here: cutting a sample up, and writing a part over it.</p>
         </div>
         <ul>
-          <li><strong>Your first beat.</strong> Five steps - sounds on the pads, write a kick, add a snare or a hat, press play, keep it - and each one ticks when the plugin can see you have done it, not when you press a Next button. It is counted from the project, so closing the plugin does not reset it, and doing the steps out of order still counts.</li>
-          <li><strong>It takes you to the step.</strong> The step you are on has a button that opens the tab it happens on, and the checklist then moves to a corner instead of disappearing, so you can read it while you do the thing it describes.</li>
-          <li><strong>The sounds to do it with.</strong> The first step offers the sixteen drums the plugin already shipped with - kicks, snares, hats, clap, rim, toms, perc, crash, shaker - straight onto the pads, without the demo's beat or tempo. Dragging in your own folder ticks the same step: what counts is what is on the pads.</li>
-          <li><strong>New song, show me how.</strong> A fifth choice on the start screen: the same empty project as New song, with the checklist already open.</li>
-          <li><strong>Templates explain themselves.</strong> Pick a song template and a line under the chooser says what that arrangement actually is, so the five can be compared before you commit to one.</li>
-          <li><strong>Show the tour again.</strong> In the project menu, from the first step - it used to be shown once and never again.</li>
+          <li><strong>Hear the chops before you commit.</strong> Right-click a clip in DISCOVER and pick <em>Hear the chops first</em>: the recipe plays its chops one at a time, and nothing is cut until you press <em>Chop it</em>. The deck has the same thing under <em>Auto...</em>.</li>
+          <li><strong>Tap your own chops.</strong> Press <em>Tap chop</em>, let the clip run, tap where you want each cut. Press it again and your taps become chops you can audition. Works on a video the same as a sample.</li>
+          <li><strong>Auto-chop keeps the best chops.</strong> Spread across the whole clip now, instead of whichever eight came first. Hover <em>Chop it</em> and it tells you what it kept.</li>
+          <li><strong>Chops straight onto the pads.</strong> <em>Chop to pads</em> in DISCOVER skips the deck entirely. <em>On the deck</em> still does it the old way when you want the record there too.</li>
+          <li><strong>Videos are just files now.</strong> A clip in DISCOVER gets a waveform, a tempo and a key like anything else, so search by sound, Similar, the chop recipes and Fit to song all work without converting it first.</li>
+          <li><strong>Deck tools.</strong> Half and 2x at the end of the pitch fader, <em>Match key</em> to pitch a loop into your song in one press, <em>Flip the chops</em> for the same sounds in a new order, and the loop itself drags out into your DAW with the tempo and key in its name.</li>
+          <li><strong>Generators that sound played.</strong> Accents on the strong beats, ghost notes between, a touch behind the beat - with a <em>Feel</em> slider for how much, and a seed box so a line you liked comes back.</li>
+          <li><strong>Chords have a rhythm.</strong> Pushed, stabs, two chords held, charleston - not always the four beats.</li>
+          <li><strong>Melodies that go somewhere.</strong> Notes land where a player would put them, notes outside the chord resolve into it, and <em>Bars</em> writes a real phrase: call, answer, call again, turnaround.</li>
+          <li><strong>The MIDI that leaves the building.</strong> A <em>MIDI</em> button on the chop bar drags the chops into your DAW on the pads they landed on, and dragged-out parts now carry the accents and the feel you hear in Pads instead of flat notes on the grid.</li>
+          <li><strong>Drum generator.</strong> <em>This bar is...</em> sets the knobs for an intro, a build or a turnaround and shows you what it set, and ticking a role holds that pattern while the rest are written again.</li>
           <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md">Full notes for every release</a>.</li>
         </ul>
       </div>
@@ -361,16 +366,16 @@
         <div class="changelog">
           <h3>What changed lately</h3>
           <ol class="release-list" id="releaseList">
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19130--2026-12-18"><b>v1.913.0</b><span>Show the tour again.</span><time datetime="2026-12-18">18 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19120--2026-12-18"><b>v1.912.0</b><span>Sounds on the pads in one press.</span><time datetime="2026-12-18">18 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19110--2026-12-18"><b>v1.911.0</b><span>New song, show me how.</span><time datetime="2026-12-18">18 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19100--2026-12-18"><b>v1.910.0</b><span>Templates explain themselves.</span><time datetime="2026-12-18">18 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19090--2026-12-18"><b>v1.909.0</b><span>The checklist takes you there.</span><time datetime="2026-12-18">18 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19080--2026-12-18"><b>v1.908.0</b><span>Your first beat.</span><time datetime="2026-12-18">18 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19070--2026-12-18"><b>v1.907.0</b><span>RENDER: a bounce says when the disk is too full, before it starts (ADR-1007).</span><time datetime="2026-12-18">18 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19060--2026-12-18"><b>v1.906.0</b><span>ARRANGE: markers from the sections (ADR-1006).</span><time datetime="2026-12-18">18 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19050--2026-12-18"><b>v1.905.0</b><span>MIXER: Mix Prep ends with the mix (ADR-1005).</span><time datetime="2026-12-18">18 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19040--2026-12-18"><b>v1.904.0</b><span>MIXER: an audio track can be bounced in place too (ADR-1004).</span><time datetime="2026-12-18">18 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19300--2026-12-18"><b>v1.930.0</b><span>MIDI for your chops. Dragged-out MIDI keeps its dynamics.</span><time datetime="2026-12-18">18 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19290--2026-12-18"><b>v1.929.0</b><span>Melodies over more than one bar.</span><time datetime="2026-12-18">18 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19280--2026-12-18"><b>v1.928.0</b><span>Melodies sound like phrases now.</span><time datetime="2026-12-18">18 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19270--2026-12-18"><b>v1.927.0</b><span>Chord rhythms.</span><time datetime="2026-12-18">18 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19260--2026-12-18"><b>v1.926.0</b><span>Generated melodies and chords now sound played.</span><time datetime="2026-12-18">18 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19250--2026-12-18"><b>v1.925.0</b><span>Chop to pads.</span><time datetime="2026-12-18">18 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19240--2026-12-18"><b>v1.924.0</b><span>Hear the chops first, on the deck too.</span><time datetime="2026-12-18">18 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19230--2026-12-18"><b>v1.923.0</b><span>Auto-chop now keeps the best chops, spread across the whole clip, instead of whichever came first.</span><time datetime="2026-12-18">18 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19220--2026-12-18"><b>v1.922.0</b><span>Tap chop.</span><time datetime="2026-12-18">18 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19210--2026-12-18"><b>v1.921.0</b><span>Hear the chops first.</span><time datetime="2026-12-18">18 Dec</time></a></li>
           </ol>
           <p><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md">Full changelog</a></p>
         </div>
@@ -405,7 +410,7 @@
           <button class="button button-ink button-wide button-large" type="submit" id="buyButton">Download free</button>
           <p class="buy-note" id="buyNote" role="status" aria-live="polite"></p>
           <noscript><p><a href="https://github.com/edensfrequency/boom-bap-producer-pads/releases/latest">Download from GitHub</a></p></noscript>
-          <p class="release-line"><span data-release-version>v1.913.0</span>, prepared <span data-release-date>18 December 2026</span>, <span data-release-size>Windows installer</span>. <a href="https://github.com/edensfrequency/boom-bap-producer-pads/releases">All releases and notes</a></p>
+          <p class="release-line"><span data-release-version>v1.930.0</span>, prepared <span data-release-date>18 December 2026</span>, <span data-release-size>Windows installer</span>. <a href="https://github.com/edensfrequency/boom-bap-producer-pads/releases">All releases and notes</a></p>
         </form>
       </div>
     </section>

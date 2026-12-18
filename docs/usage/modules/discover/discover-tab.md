@@ -179,6 +179,81 @@ them all at once.
   file keep finding it, and its stars, tags, notes and collections go with
   it.
 
+## Videos
+
+A video is a sample you can see. Drop an MP4, MOV, MKV or WebM into your
+watch folder and it behaves like any other file: it gets a waveform, a
+tempo and a key, it turns up in search by sound and in Similar, Fit to
+song works on it, and its soundtrack loads onto a pad or a deck. There is
+no converting step -- the CONVERT tab is there when you want a WAV on
+disk, not because Pads needs one.
+
+A video row shows **[VIDEO]** and a teal name so you can tell at a glance.
+Select one and the picture plays in the preview.
+
+If Windows cannot decode a particular clip's sound -- a codec this machine
+does not have -- the row says so rather than showing an empty waveform,
+and CONVERT can still write its audio out.
+
+## Hear the chops first
+
+Right-click a clip and you get the auto-chop recipes twice:
+
+- **Send to Deck & Auto Chop** does it straight away, as it always has.
+- **Hear the chops first** finds the chops and does nothing else.
+
+The second gives you a bar under the transport: **Hear them** plays every
+chop in turn and stops, **<** and **>** step through them one at a time,
+**Chop to pads** commits, **Discard** throws them away. Each chop stops at
+its own end, so you hear exactly where the cut lands instead of it running
+on into the next one. The bar tells you how many chops came back under
+50 ms -- a transient recipe on a noisy record can find a cut every 20 ms
+-- and hovering **Chop to pads** says which pads it will fill.
+
+Nothing is changed until you press **Chop to pads**.
+
+### Chop to pads, or on the deck
+
+- **Chop to pads** puts the chops on your empty pads and leaves the deck
+  alone. Nothing already loaded is touched: if there are no empty pads it
+  says so rather than making room, so clear some pads or switch to an
+  empty bank first.
+- **On the deck** does it the old way -- the record goes on the deck and
+  is chopped there, which is what you want when you also mean to scratch
+  it, or when you want the deck's gate and bank choices.
+
+With a recipe that leaves gaps (strong phrases), the pads tile between the
+chop starts, so a quiet stretch between two phrases belongs to the pad
+before it. You can hear exactly that in the preview before you apply it.
+
+### MIDI for the chops
+
+**MIDI** on the same bar writes the pattern that plays these chops: one note
+per chop, on the pad it will land on, keeping the positions the chops had in
+the record rather than squaring them up to a grid. Drag it straight into your
+DAW, or click it to save the file and Pads tells you where it went.
+
+The notes are 36 upward, one per pad, which is what Pads listens on -- so the
+file plays your chopped kit back as soon as the DAW points it at the plugin.
+The record's tempo goes in the file too, so it drops in at the right speed.
+The deck's chop bar has the same button.
+
+## Tap chop
+
+Press **Tap chop**, play the clip, and tap on each point you want a cut.
+That is the whole thing: you decide where a chop goes by listening, so tap
+where you hear it.
+
+Your taps are moved back a little, because a tap is a reaction and taken
+literally every chop would start just after its own hit. A bounce on the
+same spot is ignored. The count is on screen so you are not counting in
+your head, and the last tap runs to the end of the clip.
+
+Press **Tap chop** again and the taps arrive in the chop bar above, where
+you can hear them one at a time, fix the one that landed wrong, and then
+put them on pads -- no deck in between. Both **Tap chop** and the tap itself can be put on
+keys (Ctrl+K), which is how it is meant to be played.
+
 ## YouTube Crate
 
 - **Paste a YouTube URL** (or bare video ID) and hit **Watch** to embed
