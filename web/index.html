@@ -122,7 +122,7 @@
               <span>Play a beat</span>
             </button>
           </div>
-          <p class="hero-note">Pay what you want, $0 included. Release candidate: <span data-release-version>v1.930.0</span>. <a href="#development">See what is in development</a>.</p>
+          <p class="hero-note">Pay what you want, $0 included. Release candidate: <span data-release-version>v1.935.0</span>. <a href="#development">See what is in development</a>.</p>
         </div>
 
         <figure class="plugin-pads" aria-label="A playable 16-pad demo kit, drawn the way the plugin draws it">
@@ -179,6 +179,12 @@
           <h2>The trailer</h2>
           <p>A minute, recorded straight out of the plugin with nothing else running. I cut it from eleven one-minute videos, one feature each.</p>
         </div>
+        <figure class="video-frame">
+          <video controls preload="none" playsinline poster="public/assets/video/v1.935-promo-01-poster.jpg">
+            <source src="public/assets/video/v1.935-promo-01.mp4" type="video/mp4">
+          </video>
+          <figcaption>A live walk through the plugin, tab by tab. <a href="public/assets/video/v1.935-promo-01.mp4">Open MP4</a></figcaption>
+        </figure>
         <figure class="video-frame">
           <video controls preload="none" playsinline poster="public/assets/video/trailer-poster.jpg">
             <source src="public/assets/video/boom-bap-producer-pads-trailer.mp4" type="video/mp4">
@@ -336,10 +342,15 @@
     <section class="section" id="development">
       <div class="shell">
         <div class="section-head">
-          <h2>New in v1.930.0</h2>
-          <p>Seventeen releases since v1.913.0, all of them about the two things you actually do in here: cutting a sample up, and writing a part over it.</p>
+          <h2>New in v1.935.0</h2>
+          <p>Five releases about one thing: chopping a video in DISCOVER the way you chop a record on the deck, with the same lane, the same pads, and nothing landing anywhere until you say where.</p>
         </div>
         <ul>
+          <li><strong>A chop lane under the video.</strong> DISCOVER has the deck's own waveform strip now, open by default and following whatever you preview - a video included, with no converting first. Drag the markers, press Chop on the beat, audition before anything lands.</li>
+          <li><strong>Chops go where you say.</strong> The pad grid beside the lane shows which pads the clip would fill; <em>Send chops</em> asks where - the bank's empty pads, pads from the one you picked, or the deck. Nothing is overwritten until you choose.</li>
+          <li><strong>Drag a chop straight out.</strong> Drag a pad out of the window and that chop lands as a WAV wherever you drop it: a DAW track, a folder, Explorer. Right-click for a single chop onto a single pad.</li>
+          <li><strong>A record that looks like a record.</strong> The platter is cut vinyl now - grooves, a machined rim, a moving highlight across the surface as it spins.</li>
+          <li><strong>Random.</strong> One press by the decks rolls a whole chop recipe at random: mode, count, sensitivity, the lot. Right-click to hear it before it cuts.</li>
           <li><strong>Hear the chops before you commit.</strong> Right-click a clip in DISCOVER and pick <em>Hear the chops first</em>: the recipe plays its chops one at a time, and nothing is cut until you press <em>Chop it</em>. The deck has the same thing under <em>Auto...</em>.</li>
           <li><strong>Tap your own chops.</strong> Press <em>Tap chop</em>, let the clip run, tap where you want each cut. Press it again and your taps become chops you can audition. Works on a video the same as a sample.</li>
           <li><strong>Auto-chop keeps the best chops.</strong> Spread across the whole clip now, instead of whichever eight came first. Hover <em>Chop it</em> and it tells you what it kept.</li>
@@ -366,16 +377,16 @@
         <div class="changelog">
           <h3>What changed lately</h3>
           <ol class="release-list" id="releaseList">
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19350--2026-12-19"><b>v1.935.0</b><span>The chop lane in DISCOVER now actually draws. Drag a chop out. The right-hand panel reads as two jobs, AUDITION and SEND, with the volume slider finally showing its value.</span><time datetime="2026-12-19">19 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19340--2026-12-19"><b>v1.934.0</b><span>A chop lane under the video in DISCOVER. Chops go where you say.</span><time datetime="2026-12-19">19 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19330--2026-12-19"><b>v1.933.0</b><span>Random, on the deck&#x27;s chop bar.</span><time datetime="2026-12-19">19 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19320--2026-12-19"><b>v1.932.0</b><span>Videos play in DISCOVER again.</span><time datetime="2026-12-19">19 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19310--2026-12-19"><b>v1.931.0</b><span>The deck looks like a real record.</span><time datetime="2026-12-19">19 Dec</time></a></li>
             <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19300--2026-12-18"><b>v1.930.0</b><span>MIDI for your chops. Dragged-out MIDI keeps its dynamics.</span><time datetime="2026-12-18">18 Dec</time></a></li>
             <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19290--2026-12-18"><b>v1.929.0</b><span>Melodies over more than one bar.</span><time datetime="2026-12-18">18 Dec</time></a></li>
             <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19280--2026-12-18"><b>v1.928.0</b><span>Melodies sound like phrases now.</span><time datetime="2026-12-18">18 Dec</time></a></li>
             <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19270--2026-12-18"><b>v1.927.0</b><span>Chord rhythms.</span><time datetime="2026-12-18">18 Dec</time></a></li>
             <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19260--2026-12-18"><b>v1.926.0</b><span>Generated melodies and chords now sound played.</span><time datetime="2026-12-18">18 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19250--2026-12-18"><b>v1.925.0</b><span>Chop to pads.</span><time datetime="2026-12-18">18 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19240--2026-12-18"><b>v1.924.0</b><span>Hear the chops first, on the deck too.</span><time datetime="2026-12-18">18 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19230--2026-12-18"><b>v1.923.0</b><span>Auto-chop now keeps the best chops, spread across the whole clip, instead of whichever came first.</span><time datetime="2026-12-18">18 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19220--2026-12-18"><b>v1.922.0</b><span>Tap chop.</span><time datetime="2026-12-18">18 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19210--2026-12-18"><b>v1.921.0</b><span>Hear the chops first.</span><time datetime="2026-12-18">18 Dec</time></a></li>
           </ol>
           <p><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md">Full changelog</a></p>
         </div>
@@ -410,7 +421,7 @@
           <button class="button button-ink button-wide button-large" type="submit" id="buyButton">Download free</button>
           <p class="buy-note" id="buyNote" role="status" aria-live="polite"></p>
           <noscript><p><a href="https://github.com/edensfrequency/boom-bap-producer-pads/releases/latest">Download from GitHub</a></p></noscript>
-          <p class="release-line"><span data-release-version>v1.930.0</span>, prepared <span data-release-date>18 December 2026</span>, <span data-release-size>Windows installer</span>. <a href="https://github.com/edensfrequency/boom-bap-producer-pads/releases">All releases and notes</a></p>
+          <p class="release-line"><span data-release-version>v1.935.0</span>, prepared <span data-release-date>19 December 2026</span>, <span data-release-size>Windows installer</span>. <a href="https://github.com/edensfrequency/boom-bap-producer-pads/releases">All releases and notes</a></p>
         </form>
       </div>
     </section>

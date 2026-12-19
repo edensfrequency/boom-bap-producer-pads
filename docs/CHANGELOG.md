@@ -9,6 +9,54 @@ Format follows [Keep a Changelog](https://keepachangelog.com/), versioning
 follows [Semantic Versioning](https://semver.org/).
 
 
+## [1.935.0] — 2026-12-19
+
+### Fixed
+- **The chop lane in DISCOVER now actually draws.** It was mounted but never
+  ticked, so it sat on the deck's own "load a record" message and never
+  showed a waveform. It is also open by default and follows whatever you are
+  previewing - the button hides it instead of opening it.
+
+### Added
+- **Drag a chop out.** Drag a pad in the DISCOVER grid out of the window and
+  that chop lands as a WAV wherever you drop it - a DAW track, a folder,
+  Explorer. Right-click a pad for **Send this chop to pad N** when you want
+  one chop rather than the set.
+- **The right-hand panel reads as two jobs**, AUDITION and SEND, with the
+  volume slider finally showing its value.
+
+## [1.934.0] — 2026-12-19
+
+### Added
+- **A chop lane under the video in DISCOVER.** The same waveform strip the
+  deck has, with numbered chops you can drag, and the same mini pad grid
+  beside it showing where they would land. Press **Chop this** to open it -
+  a video works like any sample, no converting first.
+- **Chops go where you say.** **Send chops** asks for a destination: the
+  bank's empty pads, pads from the selected one, or the deck. Nothing is
+  overwritten until you choose and press.
+
+## [1.933.0] — 2026-12-19
+
+### Added
+- **Random, on the deck's chop bar.** One press chops the record a different
+  way every time - the recipe is rolled too, not just where the cuts land -
+  and it tells you what it rolled. Right-click to hear it before it lands.
+
+## [1.932.0] — 2026-12-19
+
+### Fixed
+- **Videos play in DISCOVER again.** A clip opened since v1.920.0 could come
+  up with no picture and no sound: indexing a video's soundtrack started
+  Windows' media stack in a cut-down mode, and the preview needs all of it.
+
+## [1.931.0] — 2026-12-19
+
+### Changed
+- **The deck looks like a real record.** Grooves you can see, the wider gaps
+  between tracks, a machined rim with two rows of strobe dots, and a
+  highlight that stays where the light is while the disc turns under it.
+
 ## [1.930.0] — 2026-12-18
 
 ### Added
