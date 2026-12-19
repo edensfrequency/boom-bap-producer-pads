@@ -154,3 +154,34 @@
     window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(() => {}));
   }
 })();
+
+/* Video reel: arrows scroll the track either way and wrap at the ends; one video plays at a time. */
+(function () {
+  var reel = document.getElementById('reel');
+  if (!reel) return;
+  var track = reel.querySelector('.reel-track');
+  var slides = track.querySelectorAll('.reel-slide');
+  function step(dir) {
+    var max = track.scrollWidth - track.clientWidth;
+    var stops = [];
+    slides.forEach(function (s) {
+      var x = Math.min(s.offsetLeft - track.offsetLeft, max);
+      if (!stops.length || x - stops[stops.length - 1] > 4) stops.push(x);
+    });
+    var cur = 0;
+    stops.forEach(function (x, i) { if (Math.abs(x - track.scrollLeft) < Math.abs(stops[cur] - track.scrollLeft)) cur = i; });
+    var next = (cur + dir + stops.length) % stops.length;
+    track.scrollTo({ left: stops[next] });
+  }
+  reel.addEventListener('click', function (e) {
+    var b = e.target.closest('[data-reel]');
+    if (b) step(parseInt(b.getAttribute('data-reel'), 10));
+  });
+  track.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowRight') { e.preventDefault(); step(1); }
+    if (e.key === 'ArrowLeft') { e.preventDefault(); step(-1); }
+  });
+  document.addEventListener('play', function (e) {
+    document.querySelectorAll('#watch video').forEach(function (v) { if (v !== e.target) v.pause(); });
+  }, true);
+})();

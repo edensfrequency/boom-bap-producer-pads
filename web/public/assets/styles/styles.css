@@ -340,6 +340,22 @@ h2 { font-size: clamp(2.8rem, 6.4vw, 5.2rem); }
   .mode-tab { flex: 0 0 auto; }
   .get-grid { grid-template-columns: 1fr; }
 }
+/* ---------- video reel (carousel under the first video) ---------- */
+.reel { margin-top: 28px; }
+.reel-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 12px; }
+.reel-head h3 { margin: 0; font-size: 1rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-2); }
+.reel-nav { display: flex; gap: 8px; }
+.reel-btn { width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line-2); background: transparent; color: var(--text); font-size: 1.1rem; line-height: 1; cursor: pointer; transition: border-color 0.2s var(--ease), background 0.2s var(--ease), color 0.2s var(--ease); }
+.reel-btn:hover { border-color: var(--amber); background: var(--amber); color: var(--on-amber); }
+.reel-btn:focus-visible, .reel-track:focus-visible { outline: 2px solid var(--amber); outline-offset: 3px; }
+.reel-track { list-style: none; margin: 0; padding: 0 0 8px; display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; overscroll-behavior-x: contain; -webkit-overflow-scrolling: touch; scrollbar-width: thin; scrollbar-color: var(--amber) transparent; }
+.reel-slide { flex: 0 0 min(560px, 82%); scroll-snap-align: start; }
+.reel-slide .video-frame { height: 100%; background: var(--bg-2); }
+.reel-slide figcaption { font-size: 0.9rem; color: var(--text-2); }
+.reel-slide figcaption b { display: block; color: var(--amber); letter-spacing: 0.04em; margin-bottom: 2px; }
+@media (prefers-reduced-motion: reduce) { .reel-track { scroll-behavior: auto; } }
+
+
 @media (max-width: 760px) {
   body { font-size: 16px; }
   .brand span { display: none; }
