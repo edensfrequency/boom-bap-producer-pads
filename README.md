@@ -36,7 +36,7 @@ All of it is in one window, and every knob takes MIDI Learn.
 | **KEYS** | A piano roll for the synth part and a melody for any pad. MIDI in and out. |
 | **BASS** | One bass line that slides: an 808, another bass synth, or your own sample. |
 | **SYNTH** | Three oscillators with wavetables, filters, envelopes, LFOs, a mod matrix, an arpeggiator and chords. |
-| **TURNTABLE** | Two decks and a crossfader. Scratch, then **Deck Chop** puts the cut on your pads. Split a record on a deck into vocals, drums, bass and the rest. No jog wheel? Scratch on a knob or the pitch wheel. |
+| **TURNTABLE** | Two decks with realistic platters and a crossfader. Scratch, or play DJ moves in time with your project: patterns with fader cuts, brake, spinback, slip and hot cues. **Deck Chop** puts the cuts on your pads: hear them first, tap-chop while it plays, flip their order, or send them to pads without the deck. Half and double speed in one press, match the deck to the song's key, load a video, and drag the deck's loop into your DAW. Split a record into vocals, drums, bass and the rest. No jog wheel? Scratch on a knob, the pitch wheel, or a DJ controller. |
 | **STEMS** | Split a loop into frequency bands, or into its drums and everything else, then put a part on a pad or drag it into your DAW. |
 | **LOOPS** | Four **tape loops** locked to the beat like a tape machine, with half or double speed, reverse, and **Wear** for worn-tape wobble and hiss. |
 | **ARRANGE** | Chain banks into a song, or **build a song from your patterns**. Add fills, drop-outs, and **Section FX** like Telephone, Lo-fi, Hall or Vinyl. |
