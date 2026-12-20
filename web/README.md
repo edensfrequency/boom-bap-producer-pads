@@ -17,6 +17,9 @@ Static, dependency-free PWA surface for GitHub Pages.
 | [sw.js](sw.js) | The "service worker": saves the page's files so it opens instantly and works offline. Bump its asset version when files change, or returning visitors keep seeing the old ones. |
 | [public/](public/README.md) | Everything the page loads: sounds, images, scripts and styles. |
 
+The channel-specific copy, social calendar, keyword strategy, and reusable
+campaign artwork are maintained in [the marketing playbook](../promo/marketing/MARKETING-PLAYBOOK.md).
+
 ## Pay what you want
 
 The **Name your price** card (`#get`) is driven by

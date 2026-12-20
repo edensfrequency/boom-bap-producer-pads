@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://edensfrequency.github.io/boom-bap-producer-pads/web/sitemap.xml
