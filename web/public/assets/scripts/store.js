@@ -108,6 +108,26 @@
         downloadUrl = setup.browser_download_url;
         fill('data-release-size', (setup.size / 1048576).toFixed(1) + ' MB installer');
       }
+      // Every file in the release: its name, size and SHA-256, as GitHub
+      // reports them for the exact uploaded bytes. Stays hidden if the request
+      // failed, so the plain "All releases" link is what shows.
+      const listEl = document.getElementById('releaseFilesList');
+      const wrap = document.getElementById('releaseFiles');
+      const files = (rel.assets || []).filter((a) => a.name && /\.(exe|zip)$/i.test(a.name));
+      if (listEl && wrap && files.length) {
+        listEl.textContent = '';
+        files.forEach((a) => {
+          const li = document.createElement('li');
+          const name = document.createElement('span');
+          name.className = 'file-name';
+          name.textContent = a.name + ' (' + (a.size / 1048576).toFixed(1) + ' MB)';
+          const sum = document.createElement('code');
+          sum.textContent = a.digest ? a.digest.replace(/^sha256:/, '') : 'checksum not published for this file';
+          li.append(name, sum);
+          listEl.append(li);
+        });
+        wrap.hidden = false;
+      }
     })
     .catch(() => {});
 })();

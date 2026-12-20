@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0f0e0c">
+  <meta name="description" content="Install Boom Bap Producer Pads on Windows and find your way around its thirteen tabs. This page is kept for offline use.">
+  <title>Install and quick start | Boom Bap Producer Pads</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" href="public/assets/images/branding/boombap-icon-transparent-512.png">
+  <link rel="stylesheet" href="public/assets/styles/styles.css?v=11">
+  <link rel="canonical" href="https://edensfrequency.github.io/boom-bap-producer-pads/web/guide.html">
+  <style>
+    /* The shared h2 is a poster size; a reference page needs a quieter, clearly stepped scale. */
+    .guide h1 { font-size: clamp(2.6rem, 7vw, 4rem); line-height: 0.95; margin-bottom: 0.6em; }
+    .guide h2 { font-size: clamp(1.6rem, 3.6vw, 2.2rem); line-height: 1.05; margin: 1.6em 0 0.5em; }
+    .guide h3 { font-size: 1.15rem; margin: 1.4em 0 0.4em; }
+    .guide p, .guide li { font-size: 1rem; line-height: 1.55; }
+    .guide ol, .guide ul { padding-left: 1.3em; }
+    .guide li { margin: 0.3em 0; }
+  </style>
+</head>
+<body>
+  <main class="section" id="main">
+    <div class="shell guide" style="max-width: 46rem">
+      <p><a href="./index.html">&larr; Boom Bap Producer Pads</a></p>
+      <h1>Install and quick start</h1>
+      <p>This page is saved on your device the first time you visit the site, so it still opens without a connection. The full guides, with screenshots, are on
+        <a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/USAGE.md">GitHub</a>.</p>
+
+      <h2>Install</h2>
+      <p>Windows only: VST3, CLAP and a standalone app. The standalone app needs no DAW. Reason, FL Studio and Ableton Live are confirmed working for the VST3; other VST3 hosts should work. The CLAP build is for hosts that support CLAP (Bitwig, for example) and is less tested.</p>
+      <h3>The installer (recommended)</h3>
+      <ol>
+        <li>Download <code>BoomBapProducerPadsSetup-X.Y.Z.exe</code> from the <a href="https://github.com/edensfrequency/boom-bap-producer-pads/releases/latest">Releases page</a>. Pay what you want; $0 gets the same installer.</li>
+        <li>Run it and accept the license terms. It installs the VST3 into the shared VST3 folder every host scans, and the standalone app. It also installs the WebView2 Runtime if you don't have it (the DISCOVER tab needs it).</li>
+        <li>Your presets, DISCOVER crate and settings are never touched, even when you install over an older version.</li>
+      </ol>
+      <p>The standalone app checks for an update each time it opens, and asks before it installs one. Uninstall from Windows Settings &gt; Apps; it asks whether to keep your settings and presets.</p>
+      <h3>By hand</h3>
+      <ol>
+        <li>Download <code>Boom Bap Producer Pads.vst3.zip</code> and unzip it.</li>
+        <li>Copy the whole <code>Boom Bap Producer Pads.vst3</code> folder into <code>C:\Program Files\Common Files\VST3\</code>.</li>
+        <li>Rescan plugins in your DAW. In FL Studio it appears under Generators, because it is an instrument.</li>
+        <li>If an older version was loaded in an open project, remove and re-add the plugin or restart the DAW.</li>
+      </ol>
+      <h3>Standalone only</h3>
+      <p>Download <code>Boom Bap Producer Pads-Standalone.zip</code>, unzip and run the <code>.exe</code>. On first launch open its audio settings and pick an output device; it does not choose one for you.</p>
+      <h3>If something is wrong</h3>
+      <ul>
+        <li><strong>The plugin doesn't appear after a rescan:</strong> check the folder is not nested inside itself (<code>...\Boom Bap Producer Pads.vst3\Boom Bap Producer Pads.vst3\...</code>). Delete it and copy fresh.</li>
+        <li><strong>An old version still shows:</strong> a running DAW can lock the file. Close the DAW before replacing it.</li>
+        <li><strong>The standalone app has no sound:</strong> open its audio settings and choose the output device.</li>
+      </ul>
+
+      <h2>The thirteen tabs</h2>
+      <ul>
+        <li><strong>PADS:</strong> load, chop, slice and record on up to 64 pads a bank, four banks.</li>
+        <li><strong>SEQ:</strong> the whole beat in one grid, with swing, accent, ratchet, flam and generators.</li>
+        <li><strong>KEYS:</strong> a piano roll for the synth part and a melody for any pad.</li>
+        <li><strong>BASS:</strong> one bass line that slides: an 808, another bass synth, or your own sample.</li>
+        <li><strong>SYNTH:</strong> three oscillators, filters, envelopes, LFOs, a mod matrix and an arpeggiator.</li>
+        <li><strong>TURNTABLE:</strong> two decks and a crossfader; scratch, then Deck Chop puts the cuts on your pads.</li>
+        <li><strong>STEMS:</strong> split a loop into bands, or drums and the rest.</li>
+        <li><strong>LOOPS:</strong> four tape loops locked to the beat.</li>
+        <li><strong>ARRANGE:</strong> chain banks into a song, or build one from your patterns.</li>
+        <li><strong>MIXER:</strong> a strip for every sound, four buses, sends, inserts and a master rack.</li>
+        <li><strong>PERFORM:</strong> four macros and an XY pad for your controller.</li>
+        <li><strong>DISCOVER:</strong> dig through your own crates; nothing is downloaded or ripped.</li>
+        <li><strong>MY KIT:</strong> your sample library, built in; your files stay where they are.</li>
+      </ul>
+      <p>Every knob takes MIDI Learn.</p>
+    </div>
+  </main>
+</body>
+</html>

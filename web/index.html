@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preconnect" href="https://images.unsplash.com">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap">
-  <link rel="stylesheet" href="public/assets/styles/styles.css?v=10">
+  <link rel="stylesheet" href="public/assets/styles/styles.css?v=11">
   <link rel="canonical" href="https://edensfrequency.github.io/boom-bap-producer-pads/web/">
 
   <meta property="og:type" content="website">
@@ -287,6 +287,7 @@
             <button class="mode-tab" role="tab" id="tab-mykit" aria-controls="panel-mykit" aria-selected="false" tabindex="-1">My Kit</button>
           </div>
 
+          <p class="visually-hidden" id="tourLive" role="status" aria-live="polite"></p>
           <div class="mode-panel is-on" role="tabpanel" tabindex="0" id="panel-pads" aria-labelledby="tab-pads" data-episode="2" data-episode-title="Chop a record while it plays">
             <div class="window"><img src="public/assets/images/screens/pads-grid.png" width="1496" height="960" alt="The Pads tab with a sample browser, 16-pad grid, waveform editor and sound controls." loading="lazy" decoding="async"></div>
             <p class="screen-caption">Load and chop samples on the pad grid, then shape the selected sound.</p>
@@ -501,6 +502,11 @@
           <p class="buy-note" id="buyNote" role="status" aria-live="polite"></p>
           <noscript><p><a href="https://github.com/edensfrequency/boom-bap-producer-pads/releases/latest">Download from GitHub</a></p></noscript>
           <p class="release-line"><span data-release-version>v1.935.0</span>, prepared <span data-release-date>19 December 2026</span>, <span data-release-size>Windows installer</span>. <a href="https://github.com/edensfrequency/boom-bap-producer-pads/releases">All releases and notes</a></p>
+          <details class="release-files" id="releaseFiles" hidden>
+            <summary>Files in this release and their SHA-256 checksums</summary>
+            <ul id="releaseFilesList"></ul>
+            <p class="release-files-help">To check a download on Windows, run <code>Get-FileHash -Algorithm SHA256 "path\to\file"</code> in PowerShell and compare the result with the value above.</p>
+          </details>
         </form>
       </div>
     </section>
@@ -584,6 +590,7 @@
         <a href="https://github.com/edensfrequency/boom-bap-producer-pads/releases">Releases</a>
         <a href="https://github.com/edensfrequency">GitHub</a>
         <a href="https://www.edensfrequency.online">edensfrequency.online</a>
+        <a href="guide.html">Install and quick start (works offline)</a>
         <a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/USAGE.md">User guide</a>
         <a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/LICENSE.md">License</a>
       </nav>
@@ -591,9 +598,9 @@
     </div>
   </footer>
 
-  <script src="public/assets/scripts/app.js?v=11"></script>
+  <script src="public/assets/scripts/app.js?v=12"></script>
   <script src="public/assets/scripts/pads.js?v=7"></script>
-  <script src="public/assets/scripts/store.js?v=9"></script>
+  <script src="public/assets/scripts/store.js?v=10"></script>
   <script src="public/assets/scripts/radio.js?v=2"></script>
 </body>
 </html>

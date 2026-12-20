@@ -45,6 +45,7 @@
   const tablist = document.querySelector('.mode-tabs');
   if (tablist) {
     const tabs = [...tablist.querySelectorAll('.mode-tab')];
+    const live = document.getElementById('tourLive');
     const show = (tab) => {
       tabs.forEach((t) => {
         const on = t === tab;
@@ -58,6 +59,10 @@
           if (!on) panel.querySelector('video')?.pause();
         }
       });
+      // Say what changed for a screen reader: the tab's name and its one-line caption.
+      const shown = document.getElementById(tab.getAttribute('aria-controls'));
+      const caption = shown?.querySelector('.screen-caption')?.textContent.trim();
+      if (live) live.textContent = tab.textContent.trim() + ' tab.' + (caption ? ' ' + caption : '');
     };
     tablist.addEventListener('click', (e) => {
       const t = e.target.closest('.mode-tab');

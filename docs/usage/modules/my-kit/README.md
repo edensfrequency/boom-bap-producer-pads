@@ -1,4 +1,4 @@
-[&larr; Back to Feature guides](../README.md) | [Usage folder](../../README.md) | [USAGE](../../../USAGE.md) | [CHANGELOG](../../../../CHANGELOG.md)
+[&larr; Back to Feature guides](../README.md) | [Usage folder](../../README.md) | [USAGE](../../../USAGE.md) | [CHANGELOG](../../../CHANGELOG.md)
 <hr>
 
 ![banner-image.png](../../../../assets/banner-image.png)
