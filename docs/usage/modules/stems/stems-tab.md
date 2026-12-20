@@ -10,6 +10,10 @@
 
 ![The STEMS tab](../../../../assets/screen-shots/stems-tab.png)
 
+When the selected pad has no sample yet, the right-hand column is one line telling you to pick one:
+
+![STEMS with no sample on the selected pad](../../../../assets/screen-shots/stems-no-source.png)
+
 Splits a pad's sample three ways:
 
 - **Bands** -- **Low / Mid / High**, by frequency, with filters. Quick.

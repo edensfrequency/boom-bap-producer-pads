@@ -180,6 +180,10 @@ grew. Both rows are visible on every tab.
   open window of the plugin switches at once, and it remembers your
   choice next time. The button shows the theme you'd switch *to*. The
   record on the turntable stays black either way.
+![The Language menu](../../../../assets/screen-shots/language-menu.png)
+
+![The PADS tab in Mandarin](../../../../assets/screen-shots/pads-tab-mandarin.png)
+
 - **Language** — the plugin's language. Pick one from the list (it's
   used the next time you open the plugin's window, and remembered), open
   the Languages folder, or make a template for translating it into yours. See

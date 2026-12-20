@@ -7,6 +7,8 @@
 
 # MY KIT
 
+![The MY KIT tab](../../../../assets/screen-shots/mykit-tab.png)
+
 MY KIT is your sample library, built into the plugin. Find sounds in the folders
 you already keep, listen to them, organize them, and prepare the ones you want
 on the pads.

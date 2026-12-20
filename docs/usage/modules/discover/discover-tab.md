@@ -256,6 +256,8 @@ keys (Ctrl+K), which is how it is meant to be played.
 
 ## YouTube Crate
 
+![The YouTube Crate sub-tab](../../../../assets/screen-shots/discover-youtube-crate.png)
+
 - **Paste a YouTube URL** (or bare video ID) and hit **Watch** to embed
   that video using YouTube's own player, right in the tab. This is
   view-only — nothing is downloaded, extracted, or saved, the same as
@@ -301,6 +303,8 @@ keys (Ctrl+K), which is how it is meant to be played.
   file to begin with, so there's nothing to load onto a pad.
 
 ## Convert
+
+![The Convert sub-tab](../../../../assets/screen-shots/discover-convert.png)
 
 Batch-converts your own audio files and videos into audio files. The
 classic job: a folder of music videos or live footage in, a folder of

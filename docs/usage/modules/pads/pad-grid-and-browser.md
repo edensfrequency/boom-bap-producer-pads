@@ -373,6 +373,8 @@ flowchart LR
     A["Click Bank B"] --> B["Switch is queued"] --> C["Takes effect at the\nstart of the next bar\n(at once when stopped)"] --> D["Bank B is now live --\nsamples, DSP, and patterns\nall swapped together"]
 ```
 
+![A bank set to 8x8](../../../../assets/screen-shots/pads-tab-8x8.png)
+
 **Grid size** dropdown (next to the Bank buttons) — each bank can be its
 own size: 4x4 (16 pads, the default), 5x5 (25), 6x6 (36), 7x7 (49), or
 8x8 (64). Picking a bigger size adds more pads to the grid immediately —
