@@ -27,7 +27,7 @@ synth, two turntables, stem splitting, tape loops, an arrangement that can
 build itself from your patterns, and a full mixer with loudness metering.
 All of it is in one window, and every knob takes MIDI Learn.
 
-## Twelve tabs
+## Thirteen tabs
 
 | Tab | What it's for |
 |---|---|
@@ -43,27 +43,48 @@ All of it is in one window, and every knob takes MIDI Learn.
 | **MIXER** | A strip for every sound, four buses, sends, inserts and a master rack with LUFS, true peak and a correlation meter. |
 | **PERFORM** | Four macros that each move up to eight controls, and an XY pad. Put them on your controller and play the mix. |
 | **DISCOVER** | Dig through your own crates, and a reference crate to listen to. Nothing is downloaded or ripped. |
+| **MY KIT** | Your sample library, built in. Browse by folder, type and tag, preview, organise files and build kits. Your files stay where they are. |
 
 <table>
   <tr>
     <td><img src="assets/screen-shots/sequencer-tab.png" alt="SEQ"></td>
-    <td><img src="assets/screen-shots/loops-tab.png" alt="LOOPS"></td>
-    <td><img src="assets/screen-shots/arrange-tab.png" alt="ARRANGE"></td>
+    <td><img src="assets/screen-shots/keys-synth-part.png" alt="KEYS"></td>
+    <td><img src="assets/screen-shots/bass-tab.png" alt="BASS"></td>
   </tr>
   <tr>
     <td align="center">SEQ</td>
+    <td align="center">KEYS</td>
+    <td align="center">BASS</td>
+  </tr>
+  <tr>
+    <td><img src="assets/screen-shots/synth-tab.png" alt="SYNTH"></td>
+    <td><img src="assets/screen-shots/turntable-tab.png" alt="TURNTABLE"></td>
+    <td><img src="assets/screen-shots/stems-tab.png" alt="STEMS"></td>
+  </tr>
+  <tr>
+    <td align="center">SYNTH</td>
+    <td align="center">TURNTABLE</td>
+    <td align="center">STEMS</td>
+  </tr>
+  <tr>
+    <td><img src="assets/screen-shots/loops-tab.png" alt="LOOPS"></td>
+    <td><img src="assets/screen-shots/arrange-tab.png" alt="ARRANGE"></td>
+    <td><img src="assets/screen-shots/mixer-tab.png" alt="MIXER"></td>
+  </tr>
+  <tr>
     <td align="center">LOOPS</td>
     <td align="center">ARRANGE</td>
-  </tr>
-  <tr>
-    <td><img src="assets/screen-shots/mixer-tab.png" alt="MIXER"></td>
-    <td><img src="assets/screen-shots/turntable-tab.png" alt="TURNTABLE"></td>
-    <td><img src="assets/screen-shots/synth-tab.png" alt="SYNTH"></td>
-  </tr>
-  <tr>
     <td align="center">MIXER</td>
-    <td align="center">TURNTABLE</td>
-    <td align="center">SYNTH</td>
+  </tr>
+  <tr>
+    <td><img src="assets/screen-shots/perform-tab.png" alt="PERFORM"></td>
+    <td><img src="assets/screen-shots/discover-tab.png" alt="DISCOVER"></td>
+    <td><img src="assets/screen-shots/mykit-tab.png" alt="MY KIT"></td>
+  </tr>
+  <tr>
+    <td align="center">PERFORM</td>
+    <td align="center">DISCOVER</td>
+    <td align="center">MY KIT</td>
   </tr>
 </table>
 
