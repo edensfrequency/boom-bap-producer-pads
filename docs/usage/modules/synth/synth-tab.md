@@ -59,8 +59,10 @@ choice, release samples (played when you let go of a key), velocity and key
 tracking, and choke groups (a closed hi-hat cutting an open one). SFZ files
 can use `#include` and `#define`, and `note_offset` / `octave_offset`.
 SFZ static non-resonant two-pole low-pass filters and native stereo width are
-supported; other filter/width modes, keyswitches, MPE, pitch bend/glide and
-loop crossfades are not.
+supported; other filter/width modes, MPE, glide and loop crossfades are not.
+SFZ keyswitches (`sw_lokey`/`sw_hikey`, `sw_last`, `sw_default`, `sw_previous`)
+play: a key in the switch range picks which samples answer and makes no sound
+itself. `sw_down`/`sw_up` and `rt_decay` are not played.
 
 A preset's own knobs and screens, effects (reverb, delay), modulators, curves
 and crossfades are left out: the samples still play, and the status under

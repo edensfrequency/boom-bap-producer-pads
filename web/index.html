@@ -42,7 +42,7 @@
   "name": "Boom Bap Producer Pads",
   "url": "https://edensfrequency.github.io/boom-bap-producer-pads/web/",
   "description": "Make boom bap beats in one free Windows plugin. Play pads, chop samples, sequence drums, write bass and chords, scratch decks, mix, and arrange a track.",
-  "softwareVersion": "1.935.0",
+  "softwareVersion": "1.936.0",
   "keywords": "free beat making plugin, Windows music production, boom bap, pad sampler, drum sequencer, sample chopping, VST3, CLAP",
   "operatingSystem": "Windows",
   "applicationCategory": "MultimediaApplication",
@@ -132,7 +132,7 @@
               <span>Play a beat</span>
             </button>
           </div>
-          <p class="hero-note">Pay what you want, $0 included. Release candidate: <span data-release-version>v1.935.0</span>. <a href="#development">See what is in development</a>.</p>
+          <p class="hero-note">Pay what you want, $0 included. Release candidate: <span data-release-version>v1.936.0</span>. <a href="#development">See what is in development</a>.</p>
         </div>
 
         <figure class="plugin-pads" aria-label="A playable 16-pad demo kit, drawn the way the plugin draws it">
@@ -422,26 +422,13 @@
     <section class="section" id="development">
       <div class="shell">
         <div class="section-head">
-          <h2>New in v1.935.0</h2>
-          <p>Five releases about one thing: chopping a video in DISCOVER the way you chop a record on the deck, with the same lane, the same pads, and nothing landing anywhere until you say where.</p>
+          <h2>New in v1.936.0</h2>
+          <p>Two things for people who work with instruments and older takes: keyswitched instruments that finally play their articulations, and saved versions that remember where they came from.</p>
         </div>
         <ul>
-          <li><strong>A chop lane under the video.</strong> DISCOVER has the deck's own waveform strip now, open by default and following whatever you preview - a video included, with no converting first. Drag the markers, press Chop on the beat, audition before anything lands.</li>
-          <li><strong>Chops go where you say.</strong> The pad grid beside the lane shows which pads the clip would fill; <em>Send chops</em> asks where - the bank's empty pads, pads from the one you picked, or the deck. Nothing is overwritten until you choose.</li>
-          <li><strong>Drag a chop straight out.</strong> Drag a pad out of the window and that chop lands as a WAV wherever you drop it: a DAW track, a folder, Explorer. Right-click for a single chop onto a single pad.</li>
-          <li><strong>A record that looks like a record.</strong> The platter is cut vinyl now - grooves, a machined rim, a moving highlight across the surface as it spins.</li>
-          <li><strong>Random.</strong> One press by the decks rolls a whole chop recipe at random: mode, count, sensitivity, the lot. Right-click to hear it before it cuts.</li>
-          <li><strong>Hear the chops before you commit.</strong> Right-click a clip in DISCOVER and pick <em>Hear the chops first</em>: the recipe plays its chops one at a time, and nothing is cut until you press <em>Chop it</em>. The deck has the same thing under <em>Auto...</em>.</li>
-          <li><strong>Tap your own chops.</strong> Press <em>Tap chop</em>, let the clip run, tap where you want each cut. Press it again and your taps become chops you can audition. Works on a video the same as a sample.</li>
-          <li><strong>Auto-chop keeps the best chops.</strong> Spread across the whole clip now, instead of whichever eight came first. Hover <em>Chop it</em> and it tells you what it kept.</li>
-          <li><strong>Chops straight onto the pads.</strong> <em>Chop to pads</em> in DISCOVER skips the deck entirely. <em>On the deck</em> still does it the old way when you want the record there too.</li>
-          <li><strong>Videos are just files now.</strong> A clip in DISCOVER gets a waveform, a tempo and a key like anything else, so search by sound, Similar, the chop recipes and Fit to song all work without converting it first.</li>
-          <li><strong>Deck tools.</strong> Half and 2x at the end of the pitch fader, <em>Match key</em> to pitch a loop into your song in one press, <em>Flip the chops</em> for the same sounds in a new order, and the loop itself drags out into your DAW with the tempo and key in its name.</li>
-          <li><strong>Generators that sound played.</strong> Accents on the strong beats, ghost notes between, a touch behind the beat - with a <em>Feel</em> slider for how much, and a seed box so a line you liked comes back.</li>
-          <li><strong>Chords have a rhythm.</strong> Pushed, stabs, two chords held, charleston - not always the four beats.</li>
-          <li><strong>Melodies that go somewhere.</strong> Notes land where a player would put them, notes outside the chord resolve into it, and <em>Bars</em> writes a real phrase: call, answer, call again, turnaround.</li>
-          <li><strong>The MIDI that leaves the building.</strong> A <em>MIDI</em> button on the chop bar drags the chops into your DAW on the pads they landed on, and dragged-out parts now carry the accents and the feel you hear in Pads instead of flat notes on the grid.</li>
-          <li><strong>Drum generator.</strong> <em>This bar is...</em> sets the knobs for an intro, a build or a turnaround and shows you what it set, and ticking a role holds that pattern while the rest are written again.</li>
+          <li><strong>SFZ keyswitches play.</strong> Instruments that pick an articulation with a low key - sustain, staccato, pizzicato - now do: the switch key chooses which samples answer and makes no sound itself, and <code>sw_default</code> sets the starting switch. Before, every articulation sounded at once.</li>
+          <li><strong>Saved versions branch.</strong> Load an older version, change something and save, and the new version is shown under the one it grew from. Right-click <em>History</em>: versions that grew from another are indented, a split is marked &quot;branches&quot;, and the one you are on says &quot;you are here&quot;. Trimming keeps the version a branch split from, and older History folders read as a plain list, as before.</li>
+          <li><strong>DISCOVER sub-tabs are clean.</strong> The audition and send controls, Tap chop, chop lane and its pad grid no longer stay drawn over the YouTube Crate and Convert sub-tabs.</li>
           <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md">Full notes for every release</a>.</li>
         </ul>
       </div>
@@ -457,6 +444,7 @@
         <div class="changelog">
           <h3>What changed lately</h3>
           <ol class="release-list" id="releaseList">
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19360--2026-12-20"><b>v1.936.0</b><span>SFZ keyswitches play. Saved versions branch. DISCOVER&#x27;s other sub-tabs are clean again.</span><time datetime="2026-12-20">20 Dec</time></a></li>
             <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19350--2026-12-19"><b>v1.935.0</b><span>The chop lane in DISCOVER now actually draws. Drag a chop out. The right-hand panel reads as two jobs, AUDITION and SEND, with the volume slider finally showing its value.</span><time datetime="2026-12-19">19 Dec</time></a></li>
             <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19340--2026-12-19"><b>v1.934.0</b><span>A chop lane under the video in DISCOVER. Chops go where you say.</span><time datetime="2026-12-19">19 Dec</time></a></li>
             <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19330--2026-12-19"><b>v1.933.0</b><span>Random, on the deck&#x27;s chop bar.</span><time datetime="2026-12-19">19 Dec</time></a></li>
@@ -466,7 +454,6 @@
             <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19290--2026-12-18"><b>v1.929.0</b><span>Melodies over more than one bar.</span><time datetime="2026-12-18">18 Dec</time></a></li>
             <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19280--2026-12-18"><b>v1.928.0</b><span>Melodies sound like phrases now.</span><time datetime="2026-12-18">18 Dec</time></a></li>
             <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19270--2026-12-18"><b>v1.927.0</b><span>Chord rhythms.</span><time datetime="2026-12-18">18 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19260--2026-12-18"><b>v1.926.0</b><span>Generated melodies and chords now sound played.</span><time datetime="2026-12-18">18 Dec</time></a></li>
           </ol>
           <p><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md">Full changelog</a></p>
         </div>
@@ -501,7 +488,7 @@
           <button class="button button-ink button-wide button-large" type="submit" id="buyButton">Download free</button>
           <p class="buy-note" id="buyNote" role="status" aria-live="polite"></p>
           <noscript><p><a href="https://github.com/edensfrequency/boom-bap-producer-pads/releases/latest">Download from GitHub</a></p></noscript>
-          <p class="release-line"><span data-release-version>v1.935.0</span>, prepared <span data-release-date>19 December 2026</span>, <span data-release-size>Windows installer</span>. <a href="https://github.com/edensfrequency/boom-bap-producer-pads/releases">All releases and notes</a></p>
+          <p class="release-line"><span data-release-version>v1.936.0</span>, prepared <span data-release-date>20 December 2026</span>, <span data-release-size>Windows installer</span>. <a href="https://github.com/edensfrequency/boom-bap-producer-pads/releases">All releases and notes</a></p>
           <details class="release-files" id="releaseFiles" hidden>
             <summary>Files in this release and their SHA-256 checksums</summary>
             <ul id="releaseFilesList"></ul>

@@ -65,7 +65,10 @@ grew. Both rows are visible on every tab.
   save -- and load one back (what you have now is kept as a version first).
   **Name a version...** in the same menu gives one a name like "before I
   changed the drums"; its date and time stay with it, and a blank name takes
-  the name off again. Right-click it to choose what Stop does: go
+  the name off again. Load an older version and save again and you have made
+  a **branch**: the menu indents each version under the one it grew from,
+  marks a version that split in two "branches" and the one you are on "you
+  are here". Trimming the list keeps the version a branch split from. Right-click it to choose what Stop does: go
   back to the start, or stay where it stopped. **Ctrl+Left / Right** move
   the playhead a beat (**Shift**: a bar). Right-click **Tap** to tap the tempo
   from a MIDI key or the sustain pedal.

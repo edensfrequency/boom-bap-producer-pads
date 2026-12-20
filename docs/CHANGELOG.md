@@ -9,6 +9,26 @@ Format follows [Keep a Changelog](https://keepachangelog.com/), versioning
 follows [Semantic Versioning](https://semver.org/).
 
 
+## [1.936.0] — 2026-12-20
+
+### Added
+- **SFZ keyswitches play.** Instruments that pick an articulation with a
+  low key (sustain, staccato, pizzicato) now do: the switch key chooses which
+  samples answer and makes no sound itself. `sw_default` sets the starting
+  switch. Before, every articulation sounded at once.
+- **Saved versions branch.** Load an older version, change something and
+  save, and the new version is shown under the one it grew from. Right-click
+  **History**: versions that grew from another are indented, a version that
+  split into two is marked "branches", and the one you are on says "you are
+  here". Trimming keeps the version a branch split from. Older History folders
+  read as a plain list, as before.
+
+### Fixed
+- **DISCOVER's other sub-tabs are clean again.** The audition and send
+  headings, seek bar, transport buttons, Tap chop, chop lane and its pad grid
+  stayed drawn over the YouTube Crate and Convert sub-tabs. They now hide
+  there and come back on Local Files.
+
 ## [1.935.0] — 2026-12-19
 
 ### Fixed
