@@ -5,12 +5,20 @@
 
 <hr>
 
-# SYNTH tab
+# INSTRUMENTS tab
 
-![The SYNTH tab](../../../../assets/screen-shots/synth-tab.png)
+(This tab was called SYNTH before v1.942.0. The synthesiser is one of the instruments in it.)
 
-A synthesiser, played like an instrument. The tab is an **instrument slot**:
-the **Instrument** menu selects Synth, Samples, Electric Piano, Organ,
+![The INSTRUMENTS tab opens on a grid of every instrument](../../../../assets/screen-shots/instruments-gallery.png)
+
+The first time you open the tab it shows a **grid of every instrument**, each
+with a line saying what it is. Click one to open it. **All instruments**, at the
+top right, brings the grid back. The grid shows each time the plugin is opened.
+
+![The Synth instrument](../../../../assets/screen-shots/synth-tab.png)
+
+Each instrument is played like an instrument. The tab is an **instrument slot**:
+the **Instrument** menu (still there) also selects Synth, Samples, Electric Piano, Organ,
 String Machine, FM Keys, Plucked Strings, Electric Bass, Upright Bass, Bell and
 Mallet or [Granular](granular.md).
 

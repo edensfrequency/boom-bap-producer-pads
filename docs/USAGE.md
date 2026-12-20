@@ -69,7 +69,7 @@ This guide is split by feature area — pick where you want to start:
   next-action control, a song built from your patterns, and Section FX
 - [BASS tab](usage/modules/bass/bass-tab.md) — a bass line with slides
   and accents, played by a bass synth or your own sample
-- [SYNTH tab](usage/modules/synth/synth-tab.md) — a synthesiser to play
+- [INSTRUMENTS tab](usage/modules/synth/synth-tab.md) — a synthesiser to play
 - [MIXER tab](usage/modules/mixer/mixer-tab.md) — strips for every sound
   source (the loops too), Duck, buses and a routing matrix, insert effects,
   master rack

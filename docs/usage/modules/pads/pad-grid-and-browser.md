@@ -289,7 +289,7 @@ unless **Mono** mode is on — see [The toolbar](../toolbar/toolbar-and-presets.
   If a pad's file has no note in its name, it says which.
   - Quickest way in: **Kit... > Import > Folder as one instrument** puts a
     whole folder of named notes onto empty pads and sets this up for you.
-  - The SYNTH tab's **To Pads... > One per octave** makes one too.
+  - The INSTRUMENTS tab's **To Pads... > One per octave** makes one too.
   - Notes in names count middle C as **C4** (60). A pack that calls it C3
     just sits an octave higher -- play it an octave down.
   - **Articulations** (right-click the first pad > Layers > Articulations):

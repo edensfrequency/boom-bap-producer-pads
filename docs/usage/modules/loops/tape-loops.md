@@ -8,6 +8,55 @@
 Open the **LOOPS** tab (top row, after PERFORM). There are four tracks
 side by side.
 
+## Workspace views
+
+![Expand Edit view](../../../../assets/screen-shots/loops-view-expand.png)
+
+The **Workspace** row at the top of the tab changes how the four decks are
+laid out. It is the same four decks every time: what is loaded, what is
+playing and every knob stay as they are, and the view you pick is remembered.
+
+- **Decks + Mixer** - the four decks side by side, with the studio mixer under
+  them.
+- **Expand Edit** - one deck large: its waveform with a time ruler, an info
+  card, play/record, sync and speed buttons and all five knobs. Pick the deck
+  with the **Deck 1-4** buttons, magnify the waveform with **Zoom +** (up to
+  16x) and **Zoom -**, and move along it with the mouse wheel. **Collapse**
+  goes back to Decks + Mixer. The other three decks are slim rows with an
+  **Expand** button. You can also double-click a loaded waveform to expand it.
+- **List** - one row per deck and a **Loop detail** panel for the one you
+  pick. **Open in Expand Edit** jumps to the large view.
+- **Grid** - shown greyed out; it is not available yet.
+
+![List view](../../../../assets/screen-shots/loops-view-list.png)
+
+## The loop library
+
+![List view with the loop library](../../../../assets/screen-shots/loops-view-list.png)
+
+In **List**, press **Folder...** and pick a folder of loops. Every audio file in
+it, sub-folders included (up to 20,000), appears with its **length**, **BPM** and
+**key**. Those are read in the background, so the list is usable straight away
+and the numbers fill in; a dash means the plugin could not tell. The key is a
+tonal estimate and means little for a drum hit.
+
+- Type in the search box to narrow the list: every word must be in the name, key
+  or BPM (try `minor 90`).
+- **Name**, **BPM** and **Length** sort the list.
+- Pick a row, then press **1** to **4** under **Send to deck** to load it on
+  that deck, or double-click the row to load it on the deck you have picked.
+- The folder is remembered for next time, and so is what was read: a big folder
+  is only read once, and again only for files you change. While it reads, a line
+  under the list shows how far it is.
+
+## The studio mixer
+
+Under the decks, each deck has a fader, a level meter, **M** (mute) and **S**
+(solo); the **LOOPS** strip at the right is the whole group, the same level as
+LOOPS in the MIXER tab. A muted deck keeps its place in the loop and just goes
+quiet. Solo a deck to hear only the soloed ones; a deck that is both muted and
+soloed stays silent. Mute and solo are saved with the song.
+
 ## Loading a loop
 
 Drop an audio file (WAV, AIFF, FLAC, OGG or MP3) onto a track's

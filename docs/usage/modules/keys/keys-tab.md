@@ -10,7 +10,7 @@
 
 KEYS has two editors -- pick one with the switch at the top left:
 
-- **Synth part**: a part for the SYNTH tab's instrument -- chords and
+- **Synth part**: a part for the INSTRUMENTS tab's instrument -- chords and
   melodies, 1 to 8, 16 or 32 bars, looping with the transport. See the next section.
 - **Pad melody**: the selected pad's own melody, one note per step (the
   rest of this page after the next section).
@@ -199,7 +199,7 @@ row is named. It's remembered for every project.
 - **MIDI > Import MIDI...** (or drop a .mid file) brings every note of a
   MIDI file in, up to 8 bars; **MIDI > Export MIDI...** and the drag handle
   next to the MIDI button take the part out to your DAW.
-- The sound is the SYNTH tab's: pick a preset there. **Export WAV**
+- The sound is the INSTRUMENTS tab's: pick a preset there. **Export WAV**
   includes the part.
 
 ## Pad melody

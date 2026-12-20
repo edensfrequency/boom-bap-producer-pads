@@ -224,6 +224,40 @@ Empty that slot and the lane goes with the effect; put a different effect in
 the slot and the lane stays, still switching that place in the chain; swap two
 slots and their lanes swap too.
 
+## Views
+
+![Clip Launch Arrange](../../../../assets/screen-shots/arrange-view-launch.png)
+
+The **View** dropdown (beside **+ Add**) changes how the tab is laid out. It
+is an ordinary dropdown, like **Grid**. Every
+view is the same timeline: the song, zoom, scroll, selection and playback do
+not change when you switch, and the one you pick is remembered for next time.
+
+- **Classic Song Editor** - the bar ruler, the sections, the part and audio
+  tracks with Mute / Solo / Record, coloured clips and the playhead. The
+  tracks stretch to use the height, so a short project leaves no empty block.
+- **Clip Launch Arrange** - the scenes (click one to cue it at the next bar)
+  and LAUNCH (banks, pattern slots, tape loops, Record launches) in a pane
+  beside the timeline. Right-click the scenes for when they land.
+- **Rack + Timeline** - a pane on the left lined up with the lanes: what each
+  part plays in the current section, and for each MIDI / audio track its
+  instrument, a level slider, a pan slider and a meter. Click a track to change
+  its instrument or colour.
+
+  ![Rack + Timeline](../../../../assets/screen-shots/arrange-view-rack.png)
+- **Track Lane Focus** - tall lanes and tall automation lanes for drawing and
+  editing, and a larger MIDI clip editor.
+- **Performance Timeline** - the sections as scenes across the top, each as
+  wide as its bars, to cue while playing. **+ Intro**, **+ Verse**, **+ Hook**,
+  **+ Break** and **+ Outro** add a section of that type at the end of the
+  song.
+
+  ![Performance Timeline](../../../../assets/screen-shots/arrange-view-performance.png)
+
+When the window is too narrow for a side pane, the timeline keeps the room and
+the pane is left out until the window is wider. **Scenes** in the toolbar still
+opens the full-page scene view in any view.
+
 ## Playing it
 
 - **Play** / **Stop** (the standalone; Space too). In a DAW, its own

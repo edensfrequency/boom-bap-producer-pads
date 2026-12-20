@@ -132,7 +132,7 @@
               <span>Play a beat</span>
             </button>
           </div>
-          <p class="hero-note">Pay what you want, $0 included. Release candidate: <span data-release-version>v1.936.0</span>. <a href="#development">See what is in development</a>.</p>
+          <p class="hero-note">Pay what you want, $0 included. Release candidate: <span data-release-version>v1.942.0</span>. <a href="#development">See what is in development</a>.</p>
         </div>
 
         <figure class="plugin-pads" aria-label="A playable 16-pad demo kit, drawn the way the plugin draws it">
@@ -277,7 +277,7 @@
             <button class="mode-tab" role="tab" id="tab-stems" aria-controls="panel-stems" aria-selected="false" tabindex="-1">Stems</button>
             <button class="mode-tab" role="tab" id="tab-turntable" aria-controls="panel-turntable" aria-selected="false" tabindex="-1">Turntable</button>
             <button class="mode-tab" role="tab" id="tab-keys" aria-controls="panel-keys" aria-selected="false" tabindex="-1">Keys</button>
-            <button class="mode-tab" role="tab" id="tab-synth" aria-controls="panel-synth" aria-selected="false" tabindex="-1">Synth</button>
+            <button class="mode-tab" role="tab" id="tab-synth" aria-controls="panel-synth" aria-selected="false" tabindex="-1">Instruments</button>
             <button class="mode-tab" role="tab" id="tab-bass" aria-controls="panel-bass" aria-selected="false" tabindex="-1">Bass</button>
             <button class="mode-tab" role="tab" id="tab-arrange" aria-controls="panel-arrange" aria-selected="false" tabindex="-1">Arrange</button>
             <button class="mode-tab" role="tab" id="tab-mixer" aria-controls="panel-mixer" aria-selected="false" tabindex="-1">Mixer</button>
@@ -314,7 +314,7 @@
             <p>A piano roll for the synth, up to 32 bars, and a melody for any pad, with chords, ghost notes and a CC lane. MIDI in and out.</p>
           </div>
           <div class="mode-panel" role="tabpanel" tabindex="0" id="panel-synth" aria-labelledby="tab-synth" hidden>
-            <div class="window"><img src="public/assets/images/screens/synth.png" width="1496" height="960" alt="The Synth tab with instrument selection, sound controls and modulation." loading="lazy" decoding="async"></div>
+            <div class="window"><img src="public/assets/images/screens/synth.png" width="1496" height="960" alt="The Instruments tab with instrument selection, sound controls and modulation." loading="lazy" decoding="async"></div>
             <p class="screen-caption">Choose an instrument and shape its sound with synthesis controls.</p>
             <p>Up to four synth tracks, each with its own sound and mixer strip. Choose Synth, Samples, Electric Piano, Organ, String Machine, FM Keys, Plucked Strings, Electric Bass, Upright Bass, Bell and Mallet or Granular. The synth still has three oscillators, wavetables, modulation, an arpeggiator and over 550 presets. The new voices share the SYNTH mixer strip, save their settings with your project and render through SYNTH-part WAV export.</p>
             <p>Shape Electric Piano with Tone, Decay and tremolo, Organ with nine drawbars and rotary, or String Machine with its envelope, tone and stereo ensemble. These three voices are built in; no sample files are needed. <a href="../docs/usage/modules/synth/organ-and-strings.md">Keyboard instrument guide</a>.</p>
@@ -422,13 +422,15 @@
     <section class="section" id="development">
       <div class="shell">
         <div class="section-head">
-          <h2>New in v1.936.0</h2>
-          <p>Two things for people who work with instruments and older takes: keyswitched instruments that finally play their articulations, and saved versions that remember where they came from.</p>
+          <h2>New in v1.942.0</h2>
+          <p>Six releases of workspace changes: ARRANGE and LOOPS get new ways to lay out the screen, LOOPS gets a library, and the SYNTH tab is now INSTRUMENTS and opens on a grid.</p>
         </div>
         <ul>
-          <li><strong>SFZ keyswitches play.</strong> Instruments that pick an articulation with a low key - sustain, staccato, pizzicato - now do: the switch key chooses which samples answer and makes no sound itself, and <code>sw_default</code> sets the starting switch. Before, every articulation sounded at once.</li>
-          <li><strong>Saved versions branch.</strong> Load an older version, change something and save, and the new version is shown under the one it grew from. Right-click <em>History</em>: versions that grew from another are indented, a split is marked &quot;branches&quot;, and the one you are on says &quot;you are here&quot;. Trimming keeps the version a branch split from, and older History folders read as a plain list, as before.</li>
-          <li><strong>DISCOVER sub-tabs are clean.</strong> The audition and send controls, Tap chop, chop lane and its pad grid no longer stay drawn over the YouTube Crate and Convert sub-tabs.</li>
+          <li><strong>INSTRUMENTS opens on a grid.</strong> The tab is renamed from SYNTH. Every instrument - Synth, Samples, Electric Piano, Organ, String Machine, FM Keys, Plucked Strings, Electric Bass, Bell and Mallet, Granular, Upright Bass - is a tile with its picture and a line about it. Click one to play it; <em>All instruments</em> brings the grid back.</li>
+          <li><strong>Five ways to lay out ARRANGE.</strong> A View dropdown picks Classic Song Editor, Clip Launch Arrange, Rack + Timeline, Track Lane Focus or Performance Timeline. Same timeline in each, so your song, zoom and selection do not change. The empty block under short projects is gone.</li>
+          <li><strong>LOOPS workspace and studio mixer.</strong> Choose Decks + Mixer, Expand Edit or List. Every deck and the whole group get a fader, meter, Mute and Solo (saved with the song). Expand Edit adds a time ruler and 16x zoom; double-click a loop's waveform to expand it.</li>
+          <li><strong>Loop library.</strong> Pick a folder and see every loop in it, with length, BPM and key. Search, sort, and send the picked loop to deck 1 to 4. It remembers what it has read, so big folders (up to 20,000 loops) are only read once.</li>
+          <li><strong>My Kit fix.</strong> On a very large library My Kit could sit empty for a minute or more while it caught up. It now opens a folder in about 90 ms in our check; the installer carries the fix.</li>
           <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md">Full notes for every release</a>.</li>
         </ul>
       </div>
@@ -444,16 +446,16 @@
         <div class="changelog">
           <h3>What changed lately</h3>
           <ol class="release-list" id="releaseList">
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19420--2026-12-20"><b>v1.942.0</b><span>The SYNTH tab is now INSTRUMENTS, and opens on a grid.</span><time datetime="2026-12-20">20 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19410--2026-12-20"><b>v1.941.0</b><span>My Kit / crates showed no samples on a big library.</span><time datetime="2026-12-20">20 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19400--2026-12-20"><b>v1.940.0</b><span>The loop library remembers what it read. Bigger folders.</span><time datetime="2026-12-20">20 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19390--2026-12-20"><b>v1.939.0</b><span>Loop library in LOOPS.</span><time datetime="2026-12-20">20 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19380--2026-12-20"><b>v1.938.0</b><span>LOOPS workspace. Studio mixer for the loops. Zoom on a loop. Double-click a loop&#x27;s waveform to expand it.</span><time datetime="2026-12-20">20 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19370--2026-12-20"><b>v1.937.0</b><span>Five ways to lay out ARRANGE. No more empty block under the tracks. On a narrow window a side pane is left out rather than squeezing the timeline.</span><time datetime="2026-12-20">20 Dec</time></a></li>
             <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19360--2026-12-20"><b>v1.936.0</b><span>SFZ keyswitches play. Saved versions branch. DISCOVER&#x27;s other sub-tabs are clean again.</span><time datetime="2026-12-20">20 Dec</time></a></li>
             <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19350--2026-12-19"><b>v1.935.0</b><span>The chop lane in DISCOVER now actually draws. Drag a chop out. The right-hand panel reads as two jobs, AUDITION and SEND, with the volume slider finally showing its value.</span><time datetime="2026-12-19">19 Dec</time></a></li>
             <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19340--2026-12-19"><b>v1.934.0</b><span>A chop lane under the video in DISCOVER. Chops go where you say.</span><time datetime="2026-12-19">19 Dec</time></a></li>
             <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19330--2026-12-19"><b>v1.933.0</b><span>Random, on the deck&#x27;s chop bar.</span><time datetime="2026-12-19">19 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19320--2026-12-19"><b>v1.932.0</b><span>Videos play in DISCOVER again.</span><time datetime="2026-12-19">19 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19310--2026-12-19"><b>v1.931.0</b><span>The deck looks like a real record.</span><time datetime="2026-12-19">19 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19300--2026-12-18"><b>v1.930.0</b><span>MIDI for your chops. Dragged-out MIDI keeps its dynamics.</span><time datetime="2026-12-18">18 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19290--2026-12-18"><b>v1.929.0</b><span>Melodies over more than one bar.</span><time datetime="2026-12-18">18 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19280--2026-12-18"><b>v1.928.0</b><span>Melodies sound like phrases now.</span><time datetime="2026-12-18">18 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19270--2026-12-18"><b>v1.927.0</b><span>Chord rhythms.</span><time datetime="2026-12-18">18 Dec</time></a></li>
           </ol>
           <p><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md">Full changelog</a></p>
         </div>
@@ -488,7 +490,7 @@
           <button class="button button-ink button-wide button-large" type="submit" id="buyButton">Download free</button>
           <p class="buy-note" id="buyNote" role="status" aria-live="polite"></p>
           <noscript><p><a href="https://github.com/edensfrequency/boom-bap-producer-pads/releases/latest">Download from GitHub</a></p></noscript>
-          <p class="release-line"><span data-release-version>v1.936.0</span>, prepared <span data-release-date>20 December 2026</span>, <span data-release-size>Windows installer</span>. <a href="https://github.com/edensfrequency/boom-bap-producer-pads/releases">All releases and notes</a></p>
+          <p class="release-line"><span data-release-version>v1.942.0</span>, prepared <span data-release-date>20 December 2026</span>, <span data-release-size>Windows installer</span>. <a href="https://github.com/edensfrequency/boom-bap-producer-pads/releases">All releases and notes</a></p>
           <details class="release-files" id="releaseFiles" hidden>
             <summary>Files in this release and their SHA-256 checksums</summary>
             <ul id="releaseFilesList"></ul>

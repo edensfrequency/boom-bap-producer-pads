@@ -5,13 +5,13 @@
 
 <hr>
 
-# SYNTH tab: a synthesiser to play
+# INSTRUMENTS tab: a synthesiser to play
 
 **In one line:** a synth you play from the keyboard, your controller or your DAW -- keys, pads, leads and basses next to your samples.
 
 ## What this part of the plugin is for
 
-The pads play samples. The SYNTH tab makes its own sound: three
+The pads play samples. The INSTRUMENTS tab makes its own sound: three
 oscillators through a filter, shaped by envelopes and moved by LFOs. Pick a
 preset (Warm Keys, Soft Pad, Saw Lead, 808, Reese, Acid...) and play, or
 build a sound from Init. The tab is an instrument slot: the synth is the

@@ -5,6 +5,86 @@ Format follows [Keep a Changelog](https://keepachangelog.com/), versioning
 follows [Semantic Versioning](https://semver.org/).
 
 
+## [1.942.0] — 2026-12-20
+
+### Changed
+- **The SYNTH tab is now INSTRUMENTS, and opens on a grid.** The tab always held
+  more than a synth (Samples, Electric Piano, Organ, String Machine, FM Keys,
+  Plucked Strings, Electric Bass, Bell and Mallet, Granular, Upright Bass), but
+  you had to know to open the Instrument menu to find them. Now it shows every
+  instrument as a tile with its picture and a line about it; click one to play it, and use
+  **All instruments** at the top right to come back to the grid.
+
+## [1.941.0] — 2026-12-20
+
+### Fixed
+- **My Kit / crates showed no samples on a big library.** While My Kit was
+  catching up with a large library (hundreds of thousands of files) its folder
+  clean-up read the whole catalogue for every folder it removed, which held up
+  everything else, so the tab sat empty for a minute or more. It now looks the
+  folder up directly: opening a folder took 90 ms instead of 61 s in our check.
+  Updating the My Kit component (the installer) is what puts the fix on a
+  machine.
+
+## [1.940.0] — 2026-12-20
+
+### Changed
+- **The loop library remembers what it read.** The length, BPM and key of each
+  loop are kept between runs, so a big folder is only read the first time (and
+  again for any file you change). A progress line shows while it is reading.
+- **Bigger folders.** The library now lists up to 20,000 loops (it was 500), and
+  stays responsive while it reads.
+
+## [1.939.0] — 2026-12-20
+
+### Added
+- **Loop library in LOOPS.** The **List** view now starts with a library: pick
+  a folder with **Folder...** and every loop in it (sub-folders too) is listed
+  with its length, BPM and key, which fill in as they are read. Search by name,
+  key or BPM, sort by name, BPM or length, and send the picked loop to deck 1 to
+  4 with the **Send to deck** buttons, or double-click it for the deck you have
+  picked. The folder is remembered. Nothing is downloaded; BPM and key show a
+  dash when they cannot be told.
+
+## [1.938.0] — 2026-12-20
+
+### Added
+- **LOOPS workspace.** A **Workspace** row at the top of LOOPS picks how the
+  four decks are shown: **Decks + Mixer** (the four decks over a new studio
+  mixer), **Expand Edit** (one deck with a large waveform, a time ruler and
+  zoom, the others as slim rows), **List** (a row per deck and a detail
+  panel). **Grid** is listed but not available yet. Your loops, play state and
+  settings do not change when you switch, and the choice is remembered.
+- **Studio mixer for the loops.** A fader, level meter, **M**ute and **S**olo
+  for every deck, and one for the whole LOOPS group. Mute and solo are saved
+  with the song.
+- **Zoom on a loop.** In Expand Edit, **Zoom +** and **Zoom -** magnify the
+  waveform up to 16 times; scroll the mouse wheel over it to move along.
+
+### Changed
+- **Double-click a loop's waveform to expand it.** A single click picks the
+  deck; an empty deck still opens the file chooser. The heading and hint text
+  above the decks were removed to give the decks the room.
+
+## [1.937.0] — 2026-12-20
+
+### Added
+- **Five ways to lay out ARRANGE.** A **View** dropdown beside + Add picks
+  **Classic Song Editor**, **Clip Launch Arrange** (the scenes and the LAUNCH
+  banks, patterns and loops beside the timeline), **Rack + Timeline** (every
+  track's instrument, level, pan and meter beside its lane), **Track Lane
+  Focus** (tall lanes, tall automation lanes, a larger clip editor) and
+  **Performance Timeline** (the sections as scenes across the top, with
+  + Intro, + Verse, + Hook, + Break and + Outro to plan the structure). It is
+  the same timeline in every view, so your song, zoom, scroll and selection do
+  not change when you switch, and the choice is remembered.
+
+### Changed
+- **No more empty block under the tracks.** The lanes now grow to use the
+  height there is, instead of leaving a blank area below a short project.
+- On a narrow window a side pane is left out rather than squeezing the
+  timeline.
+
 ## [1.936.0] — 2026-12-20
 
 ### Added

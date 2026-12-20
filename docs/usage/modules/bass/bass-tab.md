@@ -32,7 +32,7 @@ has its own strip in the MIXER and doesn't use a pad.
   - **Sub**: a pure low sine an octave under, for weight.
 
   **Edit sound...** opens every control of the synth (the same ones as
-  the SYNTH tab: oscillators, filter, envelopes, LFOs, mod matrix,
+  the INSTRUMENTS tab: oscillators, filter, envelopes, LFOs, mod matrix,
   effects) and every preset, and you can save your own. **< Back to the
   bass line** returns.
 

@@ -20,7 +20,7 @@ what your notes play:
 |---|---|
 | **Everything** | Each part listens on its own channel, as before: channel 1 the pads (from note 36), 4 the bass, 5 the synth. Use it when your DAW sends each part on its own channel. |
 | **Pads** | Every note, on any channel, plays a pad. The keys go round the bank: pad 1, 2, 3... then pad 1 again, so every key does something. |
-| **Synth** | Every note plays the SYNTH tab's instrument, with pitch bend, the mod wheel and sustain. |
+| **Synth** | Every note plays the INSTRUMENTS tab's instrument, with pitch bend, the mod wheel and sustain. |
 | **Bass** | Every note plays the BASS tab's sound. |
 | **Decks** | The 16 keys from C3 are hot cues: the first 8 deck 1's cues 1-8, the next 8 deck 2's. A cue not set yet is set where the deck is. |
 | **Discover** | Any key plays the sound last auditioned in DISCOVER (or the sound browser). |
