@@ -9,6 +9,196 @@ Format follows [Keep a Changelog](https://keepachangelog.com/), versioning
 follows [Semantic Versioning](https://semver.org/).
 
 
+## [1.965.0] — 2026-12-25
+
+### Fixed
+- **The chassis is wearing its real material at last.** The brushed coat,
+  the worn frame, the lenses, the fader cap and the knob body have shipped
+  in the plugin since v1.953.0 and none of them has ever been drawn: the
+  code asked for them by a name that does not exist, so every surface
+  quietly fell back to the generated texture. They load now, on every page.
+- The worn frame around the window is drawn at the thickness the layout
+  expects. At full size it would have covered the BOOM BAP title, the
+  PRESET label, the keyboard's octave numbers and the right-hand column of
+  every page.
+
+## [1.964.0] — 2026-12-24
+
+### Added
+- **A song browser down the left of ARRANGE**, where the reference puts its
+  library, folding away with Song - beside Song extras.
+  - **Sections**, each with its length and how many times it repeats.
+    Clicking one scrolls the timeline to it and opens it in the inspector.
+  - **Markers**, each with its bar. Clicking one scrolls there.
+  - **Tracks**, each with what it plays. Clicking one selects it, so the
+    rail lights and the dock follows.
+  - A box at the top filters all three at once.
+  - It lists what the song has, not a tree of files: nothing can be dragged
+    from a list onto this timeline, so a sample browser would be a promise
+    the page could not keep.
+
+## [1.963.0] — 2026-12-24
+
+### Added
+- **ARRANGE's own hardware.** The brushed steel from its art pack lies under
+  the song tools, the overview and the dock at a tenth of its strength, with
+  a screw in each corner of those panels, and a lamp on the dock that lights
+  while the song is playing. Nothing behind the timeline, the clips or any
+  text is touched: the grid and the waveforms stay as crisp as they were.
+  Everything that moves or shows a level is still drawn in code, so a clip,
+  a meter or a note never becomes a picture of itself.
+
+### Fixed
+- The track rail no longer reports itself as unreachable when the song has
+  more tracks than fit on screen. It scrolls with the timeline, which is not
+  a defect; the bounds check now knows the difference.
+
+## [1.962.0] — 2026-12-24
+
+### Added
+- **A dock across the foot of ARRANGE, with three tabs.** It folds to its
+  own bar when the timeline needs the height.
+  - **Devices** shows the selected track's effects: five slots, the chosen
+    slot's knobs with the names and ranges the effect itself declares, and
+    its wet / dry. The bass has its own five. Anything that goes through a
+    bus shows that bus's five, and a Goes to beside the tabs moves it. A
+    track with no rack of its own says where its sound is shaped instead -
+    the drums are the pads, each with its own effects and routing, and an
+    audio track plays through the mixer's LOOPS strip. No empty rack is
+    drawn for a track that does not have one.
+  - **Pattern** shows the selected section's bank, drum pattern, bass line
+    and synth part - the same four the section's right-click menu sets.
+  - **Clip** opens the clip editor on the clip you have picked.
+- **Clicking a track in the rail picks it.** The row lights, and the dock
+  follows. The right-click menu it always had is unchanged.
+- **A zoom slider** between the - and + in the song tools, moving the same
+  bar width those buttons move.
+
+## [1.961.0] — 2026-12-24
+
+### Changed
+- **ARRANGE's track rail is a track list, the way the arrange page of a DAW
+  has one.** Each row carries the track's colour, its number, an icon for
+  what it is, its name with what it plays underneath, its mute and solo (and
+  arm, on an audio track), a level and a meter, and the level in dB. The
+  rail is wide enough to read - 232 pixels, where it was 128 - and the rows
+  are taller, which gives the clips beside them the same height.
+- **The master closes the list**, docked at its foot so it stays in view
+  while the tracks scroll. Its level is the mixer's master level: move one
+  and the other moves.
+- **The song's sections are a slim strip** rather than a row of tall cards -
+  60 pixels where they were 96 - and the height goes to the tracks.
+
+### Note on the levels
+A fader appears where the engine has a level to move: the bass, each audio
+track, and the master. The drums lane plays the pads, which have no one
+level between them, and the synth has no volume of its own, so those two
+rows show their meter and the level they are playing at, and keep their
+mute and solo. Nothing here is a control that does not do anything.
+
+## [1.960.0] — 2026-12-24
+
+### Added
+- **The inspector has three tabs: Section, Clip and Track.**
+  - **Clip** is new. Click a clip on an audio track and the panel shows its
+    file, which track it is on, which bar it starts at, its gain in dB, its
+    fade in and out in seconds, how far into the file it starts, how long it
+    plays, how many times it repeats, and whether it follows the song's
+    tempo. The right-click menu offers Louder and Quieter in 3 dB steps and
+    five fixed fade times; this is the same settings as numbers you can
+    land on exactly.
+  - **Track** shows the picked track's name, what it plays, its colour, its
+    level, its pan, and its mute and solo. The three instrument lanes have
+    no name or level of their own, so those rows appear for an audio track
+    and the lane keeps its mute and solo.
+- **Loop and + Marker on the toolbar.** Loop puts the loop around the
+  selected sections and clears it when you press it again, which until now
+  only the L key did. + Marker drops a marker where the song is playing, or
+  at the start when it is stopped - previously a right-click on the ruler.
+- **Grid: off (free).** Clips and automation points can be put anywhere
+  instead of only on the grid. The snapping code always understood a grid
+  of zero; the list never offered it.
+
+### Changed
+- **The position readout counts in bars and beats** - "Bar 9|3" - instead
+  of a bar with a decimal after it.
+
+## [1.959.0] — 2026-12-24
+
+### Changed
+- **The timeline has a grid again.** Bar lines run through every lane and
+  every audio track, heavier every fourth bar, and an empty audio track
+  carries its own colour instead of reading as a grey hole the width of
+  the song. Automation is filled under its curve, so the shape of a move
+  can be read at a glance. The section the song is in carries a play
+  chevron.
+
+### Added
+- **The section inspector is a panel, not a stub.** It opens on a picture
+  of the pattern the section plays, then its name, type and colour,
+  PLAYBACK (bars, repeats, what happens next, and - only when Next is
+  Jump - the target and how many times), SOUND (transpose, its own tempo,
+  and the ramp into it) and FEEL (pickup beats, drop beats, Section FX and
+  the section's note). It scrolls, because that is more than fits. With
+  nothing selected it opens on the first section rather than a sentence
+  about how to select one.
+
+## [1.958.0] — 2026-12-24
+
+### Changed
+- **ARRANGE reads as a workspace rather than a spreadsheet.** Sections are
+  tabs with their colour down the left edge and across the top, lit amber
+  while one is playing. The lanes take the *track's* colour instead of the
+  section's - the whole page used to come out one shade of whatever the
+  sections were, so no row could be picked out by eye - and each cell is a
+  card with its name at the top left and the pattern it plays drawn inside
+  it on the drums lane. The track rail is a numbered list with a colour
+  chip and a hairline per row. The song's overview strip is graphite with
+  a colour cap per section, not one solid bar of colour.
+- **The song tools sit on bolted panels**, as every other page's have since
+  v1.951.0, divided into the three groups they already formed: transport,
+  what the ruler shows, and the song-wide tools. No control moved.
+- **The loop shows where it starts and ends** - brackets, not only a wash -
+  and the playhead has a head on the ruler.
+
+### Added
+- **A section inspector beside the timeline.** Name, type, bars, repeats,
+  what happens next and colour, for whichever section is selected. Every
+  one is a field the right-click menu already set, written back the same
+  way, so undo and playback are unchanged. It gives the room back when the
+  window is too narrow for the timeline's minimum, as the launch and rack
+  panes do.
+- **The clip editor folds to its own bar** and hands back the half of the
+  height it was taking; opening a clip opens it again.
+- **The reference-audio and video rows fold away together** behind a Song
+  extras toggle that sits where they are. Both start open.
+
+### Fixed
+- **Three ARRANGE controls were laid out at zero size.** Clear, Place...
+  and the video's name had bounds only once a video was loaded, so until
+  then they were visible, enabled and unreachable - the command palette was
+  the only way to them. They now appear with the video, as reference
+  audio's Clear already did. `--dump-bounds` reports ARRANGE clean.
+
+## [1.957.0] — 2026-12-24
+
+### Fixed
+- **The website told search engines the wrong version.** The structured
+  data's `softwareVersion` still said 1.936.0 - twenty releases behind -
+  because nothing ever checked it while the visible version text was kept
+  up by hand. `Tools/CheckWebsite.ps1` now checks it too, so it fails a
+  release instead of drifting again.
+- **The organ and Samples pictures showed the synth instead.** Both shots
+  were taken before the picture view had replaced the knobs, so
+  `synth-organ.png` came out byte-identical to `synth-tab.png` and shipped
+  that way. A screenshot step can now wait for the view it is meant to
+  photograph, not just a fixed delay.
+- **The Steps editor's picture had been missing since 2026-11-05.** The
+  tour skipped it with one line - "nothing open" - which said the picture
+  was missing but nothing about why. It is taken again, and a skipped
+  pop-up shot now also records what the desktop held instead, so the next
+  one is diagnosable rather than silent.
+
 ## [1.956.0] — 2026-12-24
 
 ### Fixed
