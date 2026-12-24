@@ -26,9 +26,43 @@ playing and every knob stay as they are, and the view you pick is remembered.
   **Expand** button. You can also double-click a loaded waveform to expand it.
 - **List** - one row per deck and a **Loop detail** panel for the one you
   pick. **Open in Expand Edit** jumps to the large view.
-- **Grid** - shown greyed out; it is not available yet.
+- **Grid** - scenes as rows and the four decks as columns, for performing. See
+  [The Grid and scenes](#the-grid-and-scenes) below.
 
 ![List view](../../../../assets/screen-shots/loops-view-list.png)
+
+## The Grid and scenes
+
+![Grid view](../../../../assets/screen-shots/loops-view-grid.png)
+
+A **scene** is one row of the Grid: the loop each of the four decks should hold,
+or nothing. Launch a scene and the decks change to match it.
+
+- **Add Scene** makes an empty row. **Capture decks** makes a row from the loops
+  the four decks hold right now (it says so when no deck holds one).
+- **Add Loop...** chooses an audio file for the picked cell. You can also drop
+  a file on a cell, or drag one out of the sample browser.
+- **Launch** (the button on the row, or **Enter** with the row picked) loads and
+  plays the scene's loops. A deck whose cell is empty is stopped. A deck that
+  already holds the cell's loop just plays it, so a loop that is going keeps its
+  place. If a file has moved or cannot be read, that deck is left as it was and
+  the line at the top says so. **Double-click** a cell to launch only that deck.
+  **Stop all** stops every deck.
+- The deck headers show what each deck holds and **PLAYING**. A cell lights in
+  its deck's colour while its loop plays, and a row says **LIVE** while all its
+  loops are playing. This is the real deck state: start or stop a deck in any
+  other view and the Grid follows.
+- The **Scene detail** panel on the right renames the scene, and has **Use deck's
+  loop** (put what the picked deck holds into the cell), **Load to deck**,
+  **Clear cell** and **Remove scene**.
+- **Keys:** arrow keys move the pick, **Enter** launches the row, **Delete**
+  empties the cell. The grid scrolls when there are more scenes than fit (up
+  to 64).
+
+Scenes are saved with the song, as paths to the loop files: if you move a
+loop, its cell shows **MISSING** in the detail panel until you pick it again.
+There are four decks, so the Grid has four columns; the Grid launches loops
+immediately, as Play does, and does not wait for the next bar.
 
 ## The loop library
 

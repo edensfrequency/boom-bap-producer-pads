@@ -5,6 +5,61 @@ Format follows [Keep a Changelog](https://keepachangelog.com/), versioning
 follows [Semantic Versioning](https://semver.org/).
 
 
+## [1.947.0] — 2026-12-24
+
+### Changed
+- **The pads are real rubber now.** Each pad is a photograph of a moulded rubber
+  cap - soft corners, a highlight across the top left, deeper shade to the
+  bottom right and a close shadow where it meets the panel - fitted to the pad
+  so its shape and shadow stay true instead of being stretched to fill the
+  space. The cap takes its colour from the theme you are on, so the pads belong
+  to the window in Dark, Light, Midnight, Vinyl, Contrast and Rubber alike.
+- **The small pad badges sit better.** The two corner icons are placed against
+  the pad's face rather than the grid cell, so they no longer look pushed up
+  against the edge.
+
+## [1.946.0] — 2026-12-24
+
+### Changed
+- **New kits start colourful.** Each pad now comes with one of the eight pad
+  colours already set, cycling across the grid, instead of all sixteen starting
+  with no colour. It still shows as the thin strip along the bottom of the pad,
+  and you can change it or clear it per pad as before. Songs you have already
+  saved keep the colours you gave them.
+
+## [1.945.0] — 2026-12-24
+
+### Changed
+- **The space behind the pads matches them.** The tray the pad grid sits in now
+  carries the same fine rubber grain as the pads, so they look set into the
+  panel instead of floating on it. Every theme gets it, not just Rubber.
+
+## [1.944.0] — 2026-12-24
+
+### Added
+- **New Rubber theme.** A sixth look for the plugin, taken from the colour of
+  the pads themselves - warm charcoal with an amber accent - so the window reads
+  as one piece of hardware instead of pads on a grey panel. It sits with Dark,
+  Light, Midnight, Vinyl and Contrast wherever you pick a theme.
+
+## [1.943.0] — 2026-12-20
+
+### Added
+- **LOOPS Grid view.** The fourth view in the Workspace row is now available:
+  scenes as rows, the four decks as columns. **Add Scene**, **Capture decks**
+  (a scene from the loops on the decks now) and **Add Loop...** build it; a
+  row's **Launch** button, or **Enter**, loads and plays that scene's loops on
+  the decks, an empty cell stops its deck, and a loop already on its deck keeps
+  its place. A scene detail panel renames, loads, clears and removes. The Grid
+  shows what the decks really do, so changes made in any other view appear in
+  it, and it scrolls up to 64 scenes. Scenes are saved with the song.
+- Drop a loop file, or drag one from the sample browser, onto a Grid cell.
+
+### Known limits
+- There are still four decks, so no Add Track; the Grid launches at once rather
+  than on the next bar; a scene remembers file paths, so a moved loop shows as
+  missing.
+
 ## [1.942.0] — 2026-12-20
 
 ### Changed
