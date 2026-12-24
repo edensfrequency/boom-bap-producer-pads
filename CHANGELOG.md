@@ -5,6 +5,167 @@ Format follows [Keep a Changelog](https://keepachangelog.com/), versioning
 follows [Semantic Versioning](https://semver.org/).
 
 
+## [1.956.0] — 2026-12-24
+
+### Fixed
+- **The transport row sat off the toolbar's panel.** The bolted panel
+  behind the toolbar was sized from the tab row and the gap alone, so it
+  started at the headings and ran out before the second row - Play,
+  Record, Loop, Arrange Mode and the rest were left on bare background
+  below the metal they belong on. The panel is now built from every term
+  of the layout's own arithmetic, so both rows sit on one surface.
+
+## [1.955.0] — 2026-12-24
+
+### Changed
+- **The MIXER opens with the dock and the effects browser closed.** Both
+  used to start open, so the page you landed on was two panels of chrome
+  and a squeezed strip area every time, whether or not you were going near
+  an effect. Both buttons work exactly as before; they just start off.
+
+### Fixed
+- The guided tour opens the dock before taking the screenshot that is of
+  the dock. Without that the shot would have shipped to the website and
+  the manual showing an empty strip area.
+
+## [1.954.0] — 2026-12-24
+
+### Changed
+- **LOOPS gets the chassis treatment.** It was the one page the chrome
+  pass never reached: it paints its own deck cards rather than leaning on
+  the shared panel background, so the flat rounded rectangles survived
+  everywhere else changing. Each deck is now a bolted-in panel, the studio
+  mixer under them is one piece of hardware, and its meters sit in wells.
+  The selected deck keeps its gold outline exactly as before.
+
+## [1.953.0] — 2026-12-24
+
+### Changed
+- **Real material under the chrome.** Nine textures (assets/textures) now
+  carry the surfaces the generated ones were standing in for: the worn
+  steel frame around the window, the bezel on a bolted panel, the bolt
+  heads themselves, the glass lens on every toggle lamp, the ridged skirt
+  on every knob, and the moulded cap on a slider. The frames are drawn as
+  nine-slices, so their corners keep their profile at any panel size
+  instead of being stretched into ellipses.
+- The two metal tiles are converted to signed overlays when they load -
+  transparent white above mid-grey, transparent black below - rather than
+  tiled as grey images. A grey tile would wash every theme towards grey;
+  an overlay lets the theme's own colour through and only shapes the light
+  on it (ADR-0716).
+- The lens and the knob carry no state: the lens ships neutral white and
+  is tinted per lamp (amber armed, red recording), and the pointer and
+  value arc are still drawn over the knob, because they move.
+
+### Notes
+- Every surface keeps its generated fallback, so a missing or unreadable
+  file degrades to the previous look instead of leaving anything unpainted.
+  ADR-0852 still holds: the images are held through SharedResourcePointer,
+  never in a static juce::Image.
+- Two of the eleven delivered files were left out, with the reasoning in
+  CMakeLists.txt: rust.png does not tile (its opposite edges differ four
+  times as much as its interior, so it draws a grid across the window) and
+  its oxide is already baked into the window frame's corners; scuff.png
+  came back effectively blank. Leaving both out also keeps 400 KB out of
+  the binary.
+
+## [1.952.0] — 2026-12-24
+
+### Fixed
+- **TURNTABLE: the two decks were not the same size.** The split took half
+  the area for deck 1 and then the gutter out of what was left, so deck 2
+  was a gutter (plus any odd pixel) narrower - and because a deck is
+  width-bound, that drew a smaller platter and a tighter rail on the right
+  hand side. The gutter now comes out first and both decks measure the
+  same to the pixel.
+- **LOOPS: the decks and the mixer were on different grids.** The decks
+  divided the full width by four while the mixer divided width-minus-master
+  by four, so deck 3 sat over the gap between channels 3 and 4. Both halves
+  now share the mixer's channel block - deck N over fader N over meter N -
+  and the tone button moves down over the master column, where the deck row
+  stops.
+- **DISCOVER: the video was stretched to its box.** The preview now reads
+  the clip's real size from Windows' media engine, letterboxes the picture
+  to it, and re-lays out as soon as that size is known. The seekbar,
+  transport and chop rows follow the picture's own column, so a vertical
+  phone clip no longer leaves its controls stranded out to either side;
+  below 420px of picture width they go back to the full width, which the
+  transport row needs.
+
+### Changed
+- **MIXER: idle, signal and clipping each read differently.** Unlit meter
+  segments were a tenth-strength tint of the colour they would be when lit,
+  which left an idle meter showing a ghost of its own red top; they are one
+  neutral grey now, so colour in the bar means signal. Anything over -3 dB
+  lights at full strength with a bloom behind it, and the clip light is a
+  lens with a rim and a halo rather than a flat bar going black to red.
+- **BASS: the rows are grouped.** The sound, knob, timing and edit rows sit
+  inside one bolted panel and the note grid with its controller lanes sits
+  in a recessed work surface. No control moved and no lane was removed -
+  this draws the grouping the rows already had.
+
+## [1.951.0] — 2026-12-24
+
+### Changed
+- **The whole plugin is built like hardware now, not drawn flat.** Phase 79
+  had left every button as a single flat fill. Buttons are raised caps:
+  lighter at the crown than the base, a lit edge along the top and a dark
+  one along the bottom, and pressing one inverts that shading the way a
+  real key travels. A button that carries its own colour - a transport
+  button, Panic, a lit step - is backlit rather than filled flat, with the
+  colour spilling at its rim. Toggle indicators are lamps sunk into their
+  chips, lit with a halo instead of a painted square. Selectors are
+  recessed, because a readout belongs in a cut rather than on a cap.
+- **Panels are bolted into a chassis.** A new frame treatment draws coated
+  metal, a dark seam just inside the rim, and a small bolt at each corner;
+  the toolbar is the first panel to use it. The bolts are deliberately
+  small - a bolt big enough to count the slots in is what makes a plugin
+  look like a toy.
+- **The window has a worn metal edge.** A generated oxide texture, smoothed
+  into cloud-shaped blotches rather than per-pixel noise, drawn as a band
+  around the outside of the window only. The middle of the window stays
+  clean work surface: rust under a waveform is dirt, not character.
+
+### Notes
+- Both textures are generated from fixed seeds at runtime, so nothing was
+  added to the binary and every theme gets the same treatment in its own
+  colours.
+
+## [1.950.0] — 2026-12-24
+
+### Changed
+- **The pads look like matte rubber, set into the panel.** The faces are
+  warmer and a shade darker, with the dusty, slightly metallic sparkle taken
+  out of the texture, and the pale rim along the bottom of each pad is gone -
+  the edge stays dark and the shadow under it is tight, so a pad sits in the
+  tray instead of on top of it.
+- **The M and S badges are quieter.** Smaller and softer against the pad face,
+  so the sample name reads first. They still light up in their own colours
+  when a pad is muted or soloed.
+- The amber outline on the selected pad and the colour strip along the bottom
+  are unchanged.
+
+## [1.949.0] — 2026-12-24
+
+### Changed
+- **The KEYS piano roll is easier to read.** The panel around the roll is now
+  coated metal with its own bevel, and the timeline sits in a recess - but
+  the note grid itself stays plain and high contrast, which is what you
+  actually work on. Every C now draws a brighter line straight across,
+  including over the keyboard, so you can find an octave at a glance, and
+  bar lines are picked out in amber every four beats. Nothing moved: the
+  keyboard, the controller lane and all the controls are where they were.
+
+## [1.948.0] — 2026-12-24
+
+### Changed
+- **The STEMS page looks like hardware.** Each stem now sits on a strip of
+  coated metal with its own bevel: the colour down its left edge lights up
+  when that stem holds audio, the level meter is a column of LED segments
+  that turn red at the top, S and M are moulded backlit keys, and the
+  waveform sits in a recess cut into the panel rather than on a dark
+  rectangle. Nothing moved - every control is where it was.
+
 ## [1.947.0] — 2026-12-24
 
 ### Changed
