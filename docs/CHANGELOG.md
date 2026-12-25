@@ -9,6 +9,78 @@ Format follows [Keep a Changelog](https://keepachangelog.com/), versioning
 follows [Semantic Versioning](https://semver.org/).
 
 
+## [1.974.0] — 2026-12-25
+
+### Fixed
+- **A new internal check** catches controls that could be left on screen in the
+  wrong place after switching pages.
+
+## [1.973.0] — 2026-12-25
+
+### Changed
+- **Clips on the ARRANGE page are named for what they play** - "Fmaj7", "A1
+  walk" - instead of the slot number they came from.
+
+## [1.972.0] — 2026-12-25
+
+### Added
+- **See your versions as a tree.** Right-click History and pick Show the
+  version tree to see where each branch left the line, and load, name, keep or
+  delete any version from there.
+- **Keep a version for good.** A kept version is never cleared out, however old.
+- **Delete a single version**, without losing anything that grew from it.
+- **Know what you are loading.** Going back to an older version now tells you
+  which build saved it and what it has nothing saved for.
+
+## [1.971.0] — 2026-12-25
+
+### Added
+- **More of an SFZ instrument plays as its author wrote it.** Release sounds
+  now fade with how long you held the key, and articulations that depend on a
+  key being held down (or not) play correctly.
+
+## [1.970.0] — 2026-12-25
+
+### Added
+- **Scenes can wait for the bar.** Turn On the bar on and a scene starts in
+  time with the song instead of the instant you press Launch.
+- **Move a loop from one scene to another.** Copy, Cut and Paste a cell
+  (Ctrl+C, Ctrl+X, Ctrl+V), or Duplicate scene (Ctrl+D) for a copy of all four.
+
+## [1.969.0] — 2026-12-25
+
+### Added
+- **Clean up the loop library's memory.** Cache... tells you how many files the
+  library remembers, drops the ones whose file is gone, or forgets all of them.
+  They are simply read again next time you browse.
+
+## [1.968.0] — 2026-12-25
+
+### Added
+- **Trim, fade and shape a loop in the Expand view.** Drag the handles on the
+  waveform to set where the loop starts and ends, fade either end in, set the
+  clip's own level, or switch Loop off so it plays once and stops. The audio
+  file is never changed and the edit is saved with your song.
+
+## [1.967.0] — 2026-12-25
+
+### Added
+- Bass and synth clips in ARRANGE show their notes, like the drum clips do.
+  You can see a line's shape without opening it.
+- The overview strip shows which parts play in each section.
+
+### Changed
+- Sections wear their colour across the whole tab, and the track you pick
+  is lit right across the song.
+- The song browser's section colours match the sections themselves.
+
+## [1.966.0] — 2026-12-25
+
+### Changed
+- Afrikaans, Deutsch, French and Portugues each learned 135 phrases the
+  plugin had never had translated. Anything still untranslated shows in
+  English, as before.
+
 ## [1.965.0] — 2026-12-25
 
 ### Fixed
