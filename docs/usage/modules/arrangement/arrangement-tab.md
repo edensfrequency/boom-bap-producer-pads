@@ -103,6 +103,25 @@ it back off to return to switching banks by hand.
     | **Vinyl** | A narrower, softer record with hiss and the odd crackle |
   - **Play from here**, **Loop this section** (or the selection),
     **Split** before one of its bars, **Merge with the next section**.
+  - **Skip this section** -- the song plays straight past it, and the
+    section keeps everything you set on it, so you can hear the song
+    without its bridge and put the bridge back with one click. A skipped
+    section is hatched on the timeline, and it is left out of what you
+    export. In a DAW (or with **Use as DAW** on) the bar numbers belong to
+    the timeline and cannot move, so the section stays where it is and
+    plays silent instead -- your audio clips over those bars keep playing.
+    **Play this section again** puts it back in the song.
+  - **Length** -- **Half the bars** or **Double the bars**, on everything
+    you have selected. Halving stops at one bar, doubling at 64.
+  - **Select every Hook** (it names this section's type) -- selects every
+    section of that type, so the next setting you pick on this menu applies
+    to all of them. Sections with no type pick only themselves.
+  - **Duplicate after it** -- the copy lands right after the section you
+    copied (**Ctrl+D** does the same), so building verse two out of verse
+    one is one click, not a click and a drag.
+  - **Insert a section before** / **Insert a section after** -- a new
+    section next to this one, starting with its type, length and bank and
+    nothing else.
 - **Edit Next Action...** also has **Random section** and **Stop (the end
   of the song)**, and a Jump can be taken a set number of times, then the
   song goes on.
@@ -224,6 +243,83 @@ Empty that slot and the lane goes with the effect; put a different effect in
 the slot and the lane stays, still switching that place in the chain; swap two
 slots and their lanes swap too.
 
+### Time signature
+
+The box beside the grid sets the song's time signature -- 4/4, 3/4, 5/4,
+6/8 or 7/8. It is the **same** setting as the SEQ tab's **Meter**, so there
+is only ever one time signature: sections, bank switches, the count-in and
+the exports all land on its bars. Zoom in and the ruler shows the beats
+inside each bar.
+
+### Setting a tempo
+
+Wherever Pads asks you for a tempo -- a section's **Tempo...**, a mark on the
+tempo lane -- you get the same chooser:
+
+- The **number** is the tempo in BPM. Click it and type.
+- **-1** and **+1** nudge it a beat at a time.
+- **/2** and **x2** halve and double it -- half time in one click.
+- **Tap** takes the tempo from you tapping in time with the music: four taps
+  is enough, and leaving a gap of more than three seconds starts the count
+  again.
+- **Use the project's** (sections only) hands the section back to the
+  project's tempo.
+
+### The tempo lane
+
+The **TEMPO** row sits under the section blocks and holds the song's tempo
+changes. Unlike a section's own tempo, a mark can land on any bar.
+
+- **Click an empty bar** to put a tempo change there, and type the BPM.
+- **Click a mark** to change it.
+- **Right-click a mark** for **Ramp from the mark before** -- a gradual slide
+  across the bars between the two instead of a jump -- and **Remove this
+  mark**.
+- **Right-click anywhere** in the lane for **Half** or **Double the tempo of
+  every mark**, and **Clear the tempo lane**.
+
+Marks are diamonds on the tempo line: gold where the tempo steps, red where
+it ramps. The line is drawn to the lane's own range, so a song that moves
+between 88 and 92 BPM still shows the shape of the change.
+
+A section that has its own tempo keeps using it -- the lane fills in
+everywhere else, and the project's tempo plays where the lane says nothing.
+In a DAW, the DAW's tempo still leads.
+
+### Getting around
+
+**Zoom to fit** fills the visible width with the bars you have selected --
+Shift-drag a stretch on the ruler -- and scrolls to the first of them. With
+nothing selected it fits the whole song, as it always has.
+
+**Follow** has three settings, and the button says which one you are on:
+
+- **No follow** leaves the view where you put it.
+- **Follow** slides the view along so the playhead stays in sight.
+- **Follow by page** turns a whole screen at a time, so the bars hold still
+  while you read them.
+
+Pads remembers your choice between sessions.
+
+### Automation lane menu
+
+Right-click an automation lane's row beside the timeline for the whole
+lane:
+
+- **Clear this lane** empties its points and keeps the lane, its target and
+  its **R** arm.
+- **Lane height** draws this lane short, normal or tall. A small move is a
+  flat line in a normal lane and easy to read, and to draw, in a tall one.
+  It is saved with your song.
+- **Clear bars X-Y** empties only the bars you have selected (Shift-drag on
+  the ruler selects a stretch).
+- **Copy bars X-Y** takes the shape in the selection -- the points and their
+  curves, measured from the start of the stretch.
+- **Paste ... at bar N** puts that shape down at the selection's start, or at
+  the playhead when nothing is selected. It clears the bars it lands on
+  first, so pasting twice in the same place is the same as pasting once, and
+  it tells you when the shape came from a different target.
+
 ## Views
 
 ![Clip Launch Arrange](../../../../assets/screen-shots/arrange-view-launch.png)
@@ -238,7 +334,9 @@ not change when you switch, and the one you pick is remembered for next time.
   tracks stretch to use the height, so a short project leaves no empty block.
 - **Clip Launch Arrange** - the scenes (click one to cue it at the next bar)
   and LAUNCH (banks, pattern slots, tape loops, Record launches) in a pane
-  beside the timeline. Right-click the scenes for when they land.
+  beside the timeline. Right-click the scenes for when they land. The scene
+  list is one column while the sections fit the pane and splits into two when
+  they do not, so a long song never hides a section off the bottom.
 - **Rack + Timeline** - a pane on the left lined up with the lanes: what each
   part plays in the current section, and for each MIDI / audio track its
   instrument, a level slider, a pan slider and a meter. Click a track to change
@@ -247,6 +345,8 @@ not change when you switch, and the one you pick is remembered for next time.
   ![Rack + Timeline](../../../../assets/screen-shots/arrange-view-rack.png)
 - **Track Lane Focus** - tall lanes and tall automation lanes for drawing and
   editing, and a larger MIDI clip editor.
+
+  ![Track Lane Focus](../../../../assets/screen-shots/arrange-view-focus.png)
 - **Performance Timeline** - the sections as scenes across the top, each as
   wide as its bars, to cue while playing. **+ Intro**, **+ Verse**, **+ Hook**,
   **+ Break** and **+ Outro** add a section of that type at the end of the
@@ -321,6 +421,24 @@ delete, or ripple delete (later clips on its lane move up to close the gap).
 all the clips. Clips are in the song export and saved with the project, and
 play at their own speed (they don't follow tempo changes).
 
+**Hide this track** takes a track off the timeline while it keeps playing,
+exporting and mixing exactly as it did -- useful once a song has more tracks
+than fit on screen. The same menu has **Hidden tracks**, which lists them by
+number and name so you can bring one back, and **Show every track**. The
+last visible track cannot be hidden.
+
+**Lock track** protects a track you have finished with. Its clips keep
+playing and you can still mute, solo and mix it, but they cannot be
+dragged, trimmed, faded, nudged, pasted into or deleted -- so a stray drag
+on the drum lane cannot move anything. A padlock shows on the track's row,
+right-clicking one of its clips tells you the track is locked and offers
+**Unlock the track**, and the lock is saved with the song.
+
+**Move track up** and **Move track down** (on a track's right-click menu)
+swap it with the track above or below: its clips, name, colour, instrument,
+mute, fader, pan and mixer strip all come with it. **Ctrl+Z** puts it back.
+It is refused while a take is recording.
+
 Right-click a track's name for its instrument, its colour, or **Delete
 track**: the track and its clips go, and the tracks below move up.
 **Ctrl+Z** brings it back. Adding a track can be undone the same way.
@@ -331,6 +449,46 @@ with a thin line at each pass and an **x4** in its corner. Its fades still run
 once -- in at the very start, out at the very end -- and dragging its edges
 still trims one pass, so the whole thing follows. Split is only offered on a
 clip that plays once.
+
+**Fades > Shape** sets how both of a clip's fades curve: straight, **ease**
+(slow at both ends), **hold, then move**, or **move, then hold** -- the same
+four shapes the automation lanes use. A straight crossfade between two held
+pads dips in the middle; an ease-shaped one does not. The fade line drawn on
+the clip follows the shape, so you can see what you will hear.
+
+**Line up with the grid** moves every picked clip to its nearest grid line
+and tells you how many it moved -- for clips that arrived off the grid from
+a recording, a paste, or a drop with the grid off. Nothing moves before the
+start of the song, and with **Grid: off (free)** there is no line to go to,
+so the item is greyed out.
+
+**Reverse** plays an audio clip backwards -- the reversed cymbal into the
+hook. Your file is not touched: it is reversed as the clip is made ready,
+like the gain and the fades, so the fades still run in at the start of what
+you hear and the clip shows `<<` before its name. Repeats play the same
+backwards pass each time. It is for audio clips, not MIDI ones.
+
+**Left** and **Right** nudge the picked clips along the timeline: by the
+grid, by a whole bar with **Shift**, and by a sixteenth of a bar with the
+grid off. They stop at the start of the song, keeping the gaps between the
+clips you picked. With no clip picked, the arrows move the section
+selection as they always have.
+
+**Colour** gives a clip one of the eight pad colours instead of its track's
+-- colour the verse loops one way and the choruses another and the shape of
+the song reads straight off the lanes. **Its track's colour** puts it back.
+With several clips picked, it colours the lot.
+
+**Rename...** gives a clip your own name - "verse break", "take 3" - so
+four placements of the same loop read as four different parts. Leave the
+name empty to go back to the file's name. The menu's header and the rename
+box still show the file the clip plays.
+
+**Mute** (in a clip's menu) takes the clip out of what plays and what you
+export, and leaves everything else about it alone -- its gain, fades, trim
+and repeats are all still there when you unmute it. A muted clip is drawn
+hollow, with no waveform, so it reads differently from a muted track (which
+dims everything on it). With several clips picked, Mute takes the lot.
 
 **Place & trim exactly...** types the numbers instead of dragging them: the
 bar the clip starts on (bar 1 is the song's start), how far into the file it

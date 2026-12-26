@@ -24,6 +24,17 @@ playing and every knob stay as they are, and the view you pick is remembered.
   16x) and **Zoom -**, and move along it with the mouse wheel. **Collapse**
   goes back to Decks + Mixer. The other three decks are slim rows with an
   **Expand** button. You can also double-click a loaded waveform to expand it.
+  Expand Edit also has the deck's **clip edit** row - **Loop**, **Start**,
+  **End**, **Fade In**, **Fade Out** and **Gain**. Start and End are the
+  waveform's own handles as well: drag them, and what falls outside the region
+  is dimmed rather than removed, so dragging back brings it in again. **Loop**
+  off plays the region once. All of it is saved with the song.
+- **The cue marker.** Right-click the waveform in Expand Edit for **Set the cue
+  here**, **Start = cue**, **End = cue** and **Clear the cue**. The cue is a
+  teal line with a small flag - a place in the loop worth remembering, such as
+  the bar a break starts on. It does not change what plays: it marks the spot,
+  and the two snap commands move the region's Start or End onto it. One cue per
+  deck, saved with the song.
 - **List** - one row per deck and a **Loop detail** panel for the one you
   pick. **Open in Expand Edit** jumps to the large view.
 - **Grid** - scenes as rows and the four decks as columns, for performing. See
@@ -55,14 +66,32 @@ or nothing. Launch a scene and the decks change to match it.
 - The **Scene detail** panel on the right renames the scene, and has **Use deck's
   loop** (put what the picked deck holds into the cell), **Load to deck**,
   **Clear cell** and **Remove scene**.
+- **Colour...** gives the picked scene one of eight colours - the same eight you
+  tag a pad with. The row is tinted with it and keeps a solid edge of it, so a
+  long list of scenes reads at a glance. **No colour** takes it off again. The
+  colour is saved with the song.
+- **Move up** / **Move down** (or **Ctrl + Up / Down**) move the picked scene
+  through the running order; it takes its loops, name, colour and timing with it
+  and stays picked, so you can press again.
 - **Keys:** arrow keys move the pick, **Enter** launches the row, **Delete**
   empties the cell. The grid scrolls when there are more scenes than fit (up
   to 64).
 
-Scenes are saved with the song, as paths to the loop files: if you move a
-loop, its cell shows **MISSING** in the detail panel until you pick it again.
-There are four decks, so the Grid has four columns; the Grid launches loops
-immediately, as Play does, and does not wait for the next bar.
+Scenes are saved with the song, as paths to the loop files: if you move or
+delete a loop, its cell turns red and says **FILE MISSING**, and the detail
+panel says so too - so you can see the holes in a set before you launch
+anything. Pick that cell and press **Relink...** to point it at the file where
+it lives now; every other scene that used the same loop is fixed with it, and
+the line at the top says how many cells changed.
+There are four decks, so the Grid has four columns.
+
+**When a scene starts.** **On the bar** in the button row makes everything the
+Grid launches wait for the next bar of the song instead of starting the instant
+you press it. One scene can overrule that: pick it, press **Timing...**, and
+choose **Follow the Grid**, **Always at once** or **Always on the next bar** -
+so the drop can land on the bar while a one-shot still fires immediately. A
+scene that is not following the Grid shows **BAR** or **NOW** beside its number
+on the row. **Stop all** always follows the Grid's switch.
 
 ## The loop library
 

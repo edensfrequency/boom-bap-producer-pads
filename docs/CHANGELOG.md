@@ -9,6 +9,243 @@ Format follows [Keep a Changelog](https://keepachangelog.com/), versioning
 follows [Semantic Versioning](https://semver.org/).
 
 
+## [1.1013.0] — 2026-12-26
+
+### Added
+- **The time signature is in ARRANGE now.** A box beside the grid sets 4/4,
+  3/4, 5/4, 6/8 or 7/8 without going to the SEQ tab for it -- it is the same
+  setting, so there is only ever one time signature. The ruler draws the beats
+  of your meter inside each bar when you are zoomed in enough to see them.
+
+## [1.1012.0] — 2026-12-26
+
+### Changed
+- **Setting a tempo is easier.** The slider is gone. A section's **Tempo...**
+  and the tempo lane's marks now show the tempo as a number you can type, with
+  **-1** and **+1** beside it and **/2**, **x2** and **Tap** underneath -- so
+  half time is one click, and you can tap the tempo in by feel. A section can
+  still be handed back to the project's tempo with **Use the project's**, and
+  the inspector's tempo field says **Project** instead of 0.
+
+## [1.1011.0] — 2026-12-26
+
+### Added
+- **A tempo lane.** The **TEMPO** row under the section blocks takes a tempo
+  change at any bar, not only where a section starts - so a song can slow down
+  for eight bars in the middle of a chorus without cutting the chorus in two.
+  Click an empty bar to put a change there, click a mark to change it, or
+  right-click for **Ramp from the mark before** (a gradual slide instead of a
+  jump), **Remove this mark**, half or double every mark, and **Clear the
+  tempo lane**. A section that has its own tempo still uses it; the lane fills
+  in everywhere else. It is saved with your song and undoes with everything
+  else in ARRANGE.
+
+## [1.1010.0] — 2026-12-26
+
+### Changed
+- **Follow has three settings now.** The button cycles **No follow**, **Follow**
+  and **Follow by page**. Page turns a whole screen at a time, so the bars stay
+  still while you read them instead of sliding along under the playhead. Pads
+  remembers which you chose.
+
+## [1.1009.0] — 2026-12-26
+
+### Changed
+- **Zoom to fit fits what you selected.** Shift-drag a stretch of bars on the
+  ruler and the zoom-fit button fills the screen with those bars and scrolls to
+  them. With nothing selected it fits the whole song, as it always did.
+
+## [1.1008.0] — 2026-12-26
+
+### Added
+- **Taller automation lanes.** **Lane height** on an automation lane's menu
+  sets it short, normal or tall, one lane at a time, and it is saved with your
+  song. A small move - a send from 0.10 to 0.18 - is a flat line in a normal
+  lane and plain to see, and to draw, in a tall one.
+
+## [1.1007.0] — 2026-12-26
+
+### Added
+- **Automation lanes have their own menu.** Right-click an automation lane's
+  row beside the timeline: **Clear this lane**, or - with bars selected -
+  **Clear bars X-Y**, **Copy bars X-Y** and **Paste at bar N**. So the filter
+  sweep you drew for the second chorus can be dropped onto the third instead of
+  drawn again. The lane keeps its target and its record arm.
+
+## [1.1006.0] — 2026-12-26
+
+### Added
+- **Hide a track.** **Hide this track** on a track's right-click menu takes it
+  off the timeline while it keeps playing, exporting and mixing exactly as it
+  did - so a 16-track song can show you only the two tracks you are working on.
+  The same menu lists your hidden tracks to bring one back, and has **Show
+  every track**.
+
+## [1.1005.0] — 2026-12-26
+
+### Added
+- **Lock a track.** **Lock track** on a track's right-click menu protects a
+  finished track: its clips still play, and you can still mute, solo and mix
+  it, but they cannot be dragged, trimmed, nudged, pasted into or deleted. A
+  padlock shows on the track's row, and the lock is saved with your song.
+
+## [1.1004.0] — 2026-12-26
+
+### Added
+- **Reorder your audio tracks.** **Move track up** and **Move track down** on a
+  track's right-click menu swap it with its neighbour, clips and all - its
+  name, colour, instrument, mute, fader, pan and mixer strip come along. A drum
+  track recorded last no longer has to live under the vocals.
+
+## [1.1003.0] — 2026-12-26
+
+### Added
+- **Fade shapes.** A clip's **Fades** menu now has **Shape**: straight, ease
+  (slow at both ends), hold-then-move, or move-then-hold. It applies to both
+  of that clip's fades, and the fade line drawn on the clip follows the shape -
+  so a crossfade between two held pads can stop dipping in the middle.
+
+## [1.1002.0] — 2026-12-26
+
+### Added
+- **Line up with the grid.** On a clip's right-click menu: every clip you have
+  picked jumps to its nearest grid line, and Pads tells you how many it moved.
+  Handy after recording, pasting, or dropping clips with the grid off.
+
+## [1.1001.0] — 2026-12-26
+
+### Added
+- **Reverse an audio clip.** **Reverse** on a clip's right-click menu plays it
+  backwards - the reversed cymbal into the hook, without leaving the song. Your
+  file is not touched, the fades still run the right way round, and clicking it
+  again puts the clip back.
+
+## [1.1000.0] — 2026-12-26
+
+### Added
+- **Nudge clips with the arrow keys.** With a clip (or several) picked,
+  **Left** and **Right** move them by the grid, **Shift** by a whole bar, and
+  with the grid off by a sixteenth - so you can sit a clip just behind the beat
+  without fighting a drag. They stop at the start of the song and keep the gaps
+  between them.
+
+## [1.999.0] — 2026-12-26
+
+### Added
+- **Colour a clip.** A **Colour** submenu on a clip's right-click menu, with
+  the same eight colours the pads use, plus **Its track's colour** to put it
+  back. Colour your verse loops one way and your choruses another and the
+  shape of the song reads off the lanes.
+
+## [1.998.0] — 2026-12-26
+
+### Added
+- **Name a clip.** **Rename...** on a clip's right-click menu gives it your
+  own name - "verse break", "take 3" - instead of its file's. Four placements
+  of one loop can now read as four different parts. Leave the name empty to go
+  back to the file's name.
+
+## [1.997.0] — 2026-12-26
+
+### Added
+- **Mute a clip.** Right-click a clip (or a few picked clips) and mute it: it
+  stops playing and stays out of your exports, but keeps its gain, fades, trim
+  and repeats, so unmuting puts it back exactly as it was. A muted clip is
+  drawn hollow on its lane.
+
+## [1.996.0] — 2026-12-26
+
+### Added
+- **Length > Half the bars** and **Double the bars** on a section's
+  right-click menu. An 8-bar verse becomes a 16-bar one in two clicks, and it
+  works on everything you have selected - so a song's verses halve together.
+
+## [1.995.0] — 2026-12-26
+
+### Added
+- **Select every Hook** (or Verse, or Bridge) on a section's right-click
+  menu. It selects every section of that type, and the next setting you pick
+  applies to all of them - so giving every hook the same FX preset is two
+  clicks instead of Ctrl-clicking your way down the song.
+
+## [1.994.0] — 2026-12-26
+
+### Changed
+- **Duplicate now puts the copy right after the section you copied**, not at
+  the end of the song - on the right-click menu and on **Ctrl+D**. Copying a
+  verse to build verse two takes one click again.
+
+### Added
+- **Insert a section before** and **Insert a section after** on a section's
+  right-click menu. The new section starts with that section's type, length
+  and bank, and nothing else - a fresh verse next to a verse.
+
+## [1.993.0] — 2026-12-26
+
+### Added
+- **Skip a section.** Right-click a section on ARRANGE and choose **Skip this
+  section**: the song plays straight past it, and the section keeps everything
+  you set on it, so you can hear the song without its bridge and put the bridge
+  back with one click. A skipped section is hatched on the timeline, and it is
+  left out of what you export. In a DAW (or with **Use as DAW** on), the bar
+  numbers belong to the timeline and cannot move, so the section stays where it
+  is and plays silent instead - your audio clips over those bars keep playing.
+
+## [1.990.0] — 2026-12-26
+
+### Fixed
+- The ARRANGE guide now shows the **Track Lane Focus** view. The other four
+  views each had their picture; this one's was missing.
+
+## [1.981.0] — 2026-12-26
+
+### Fixed
+- **Clip Launch shows every section.** With more sections than fitted the side
+  pane, the rest were drawn off the bottom where they could not be clicked. The
+  list now splits into two columns instead.
+
+## [1.980.0] — 2026-12-26
+
+### Added
+- **Mark a place in a loop.** Right-click the big waveform in Expand Edit and
+  choose Set the cue here - a teal marker stays there, and Start = cue /
+  End = cue snap the region to it. Saved with the song.
+
+## [1.979.0] — 2026-12-26
+
+### Added
+- **Reorder scenes in the Grid.** Move up and Move down in the scene detail
+  panel, or Ctrl + Up / Down on the grid itself, move a scene through the
+  running order with everything it holds.
+
+## [1.978.0] — 2026-12-26
+
+### Added
+- **Each scene can say when it starts.** Timing in the scene detail panel: follow
+  the Grid's On the bar switch, always start at once, or always wait for the next
+  bar. A scene that does not follow the Grid shows BAR or NOW on its row.
+
+## [1.977.0] — 2026-12-26
+
+### Added
+- **Relink a moved loop in the Grid.** Pick the red cell, press Relink..., and
+  point at the file where it lives now - every scene that used that loop is
+  fixed at the same time.
+
+## [1.976.0] — 2026-12-26
+
+### Changed
+- **The Grid shows a missing loop before you launch it.** If a scene's loop was
+  moved or deleted, its cell is now red and says FILE MISSING - you no longer
+  find out from the status line after the launch.
+
+## [1.975.0] — 2026-12-26
+
+### Added
+- **Colour a scene in the LOOPS Grid.** Pick a scene, press Colour, and its row
+  takes one of the same eight colours you tag a pad with - so a long scene list
+  reads at a glance. Saved with the song.
+
 ## [1.974.0] — 2026-12-25
 
 ### Fixed
@@ -3059,45 +3296,38 @@ mute and solo. Nothing here is a control that does not do anything.
 
 - **Unsolo all / Unmute all.** Click the gold "soloed" banner in MIXER to unsolo everything, or right-click any strip for **Unsolo all** and **Unmute all**.
 
-## [1.529.0] - 2026-11-10
-
+## [1.529.0] — 2026-11-10
 ### Added
 
 - **Four more built-in instruments:** FM Keys, Plucked Strings, Electric Bass, and Bell and Mallet. Each has three starting sounds and four controls. Source choices and edits save with your project; the SYNTH mixer and part WAV export use the selected voice in plugin and Standalone. No sample downloads are needed. See the [four-voice guide](usage/modules/synth/fm-pluck-bass-mallet.md).
 
-## [1.528.0] - 2026-11-09
-
+## [1.528.0] — 2026-11-09
 ### Added
 
 - **Organ** and **String Machine** join SYNTH > Instrument. Shape the organ with nine drawbars and rotary controls, or use the string machine's envelope, tone and stereo ensemble. Settings save with your project; SYNTH-part WAV export uses the selected source. See the [keyboard-model guide](usage/modules/synth/organ-and-strings.md).
 
-## [1.527.0] - 2026-11-09
-
+## [1.527.0] — 2026-11-09
 ### Added
 
 - **Electric Piano** in SYNTH > Instrument: play the accepted modelled voice with Tone, Decay, Tremolo and Rate controls. Selection/settings save with your project, and the SYNTH part's WAV export uses it. No sample files are required. See the [electric-piano guide](usage/modules/synth/electric-piano.md).
 
-## [1.526.0] - 2026-11-09
-
+## [1.526.0] — 2026-11-09
 ### Added
 
 - **Porch Bass**, the accepted pizzicato upright-bass voice, is available in the local instrument library alongside Room Upright. Choose SYNTH > Instrument > Samples > Library... > Porch Bass, then play C1-A3 (MIDI 24-57). Two velocity layers and alternating takes add variation. See the [bass guide](usage/modules/synth/upright-bass.md). Optional content is installed separately from the current release installer.
 
-## [1.525.0] - 2026-11-09
-
+## [1.525.0] — 2026-11-09
 ### Added
 
 - **Library...** in SYNTH > Instrument > Samples opens installed instruments. The optional local **Room Upright** package contains the approved acoustic piano with its licence and credits. Loading stays in the background. See the [piano guide](usage/modules/synth/acoustic-piano-pilot.md). Content is installed separately from the current plugin installer.
 
-## [1.524.0] - 2026-11-08
-
+## [1.524.0] — 2026-11-08
 ### Added
 
 - **More SFZ piano presets work:** sharp-note filenames, native stereo width and static non-resonant low-pass filtering are supported. Unsupported filter modes still report an error.
 - The first local CC0 acoustic-piano pilot has been checked across the keyboard and its audition accepted. It stays outside the installer; no piano audio is bundled yet. Setup and source credits are in the [piano-pilot guide](usage/modules/synth/acoustic-piano-pilot.md).
 
-## [1.523.0] - 2026-11-08
-
+## [1.523.0] — 2026-11-08
 ### Added
 
 - **Play sampled instruments:** choose SYNTH > Instrument > Samples, then Load instrument..., or drop a supported .sfz/.dspreset on the tab. Play it from the keyboard, MIDI channel 5 or the SYNTH part. The SYNTH mixer strip and part WAV export use the selected source. Switch back to Synth for its editing and sound-export tools.

@@ -155,8 +155,19 @@
   });
 
   // Version history is generated from the public changelog, including untagged versions.
+  // v1.991.0: the failure used to be swallowed by an empty catch, so a worker
+  // that never registered looked exactly like one that did. Registration still
+  // must not break the page -- it is an offline nicety -- but it says so now,
+  // and window.__swStatus lets a check read the result without the console.
   if ('serviceWorker' in navigator) {
-    window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(() => {}));
+    window.addEventListener('load', function () {
+      navigator.serviceWorker.register('./sw.js').then(function (reg) {
+        window.__swStatus = { ok: true, scope: reg.scope };
+      }, function (err) {
+        window.__swStatus = { ok: false, error: String(err) };
+        console.warn('Offline cache unavailable: the service worker did not register.', err);
+      });
+    });
   }
 })();
 

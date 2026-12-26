@@ -1,11 +1,11 @@
-const CACHE_NAME = 'bbpp-site-v61';
+const CACHE_NAME = 'bbpp-site-v63';
 const APP_SHELL = [
   './',
   './index.html',
   './manifest.json',
   './guide.html',
   './public/assets/styles/styles.css?v=11',
-  './public/assets/scripts/app.js?v=12',
+  './public/assets/scripts/app.js?v=13',
   './public/assets/scripts/pads.js?v=7',
   './public/assets/scripts/store.js?v=10',
   './public/assets/scripts/radio.js?v=2'

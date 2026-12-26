@@ -42,7 +42,7 @@
   "name": "Boom Bap Producer Pads",
   "url": "https://edensfrequency.github.io/boom-bap-producer-pads/web/",
   "description": "Make boom bap beats in one free Windows plugin. Play pads, chop samples, sequence drums, write bass and chords, scratch decks, mix, and arrange a track.",
-  "softwareVersion": "1.974.0",
+  "softwareVersion": "1.1013.0",
   "keywords": "free beat making plugin, Windows music production, boom bap, pad sampler, drum sequencer, sample chopping, VST3, CLAP",
   "operatingSystem": "Windows",
   "applicationCategory": "MultimediaApplication",
@@ -132,7 +132,7 @@
               <span>Play a beat</span>
             </button>
           </div>
-          <p class="hero-note">Pay what you want, $0 included. Release candidate: <span data-release-version>v1.974.0</span>. <a href="#development">See what is in development</a>.</p>
+          <p class="hero-note">Pay what you want, $0 included. Release candidate: <span data-release-version>v1.1013.0</span>. <a href="#development">See what is in development</a>.</p>
         </div>
 
         <figure class="plugin-pads" aria-label="A playable 16-pad demo kit, drawn the way the plugin draws it">
@@ -422,21 +422,23 @@
     <section class="section" id="development">
       <div class="shell">
         <div class="section-head">
-          <h2>New in v1.974.0</h2>
-          <p>Nine releases of work on the parts of the plugin you keep returning to: the LOOPS decks can now be trimmed, faded and launched on the bar, ARRANGE names a clip for the music in it, an SFZ instrument plays more of what its author wrote, and the project's own history is drawn as the tree it always was. Four more languages caught up on 135 phrases each.</p>
+          <h2>New in v1.1013.0</h2>
+          <p>Twenty-nine releases, nearly all of them on ARRANGE - the page where a song gets laid out. Sections can be skipped, inserted, halved and doubled; clips can be named, coloured, muted, reversed, nudged and lined up; tracks can be reordered, locked and hidden; and the tempo is now a lane of the song rather than a field on a section, with a chooser you can type into and tap. The LOOPS Grid got the same treatment: coloured scenes, a cell that says a file is missing before you launch it, and a way to point it at where the file went.</p>
         </div>
         <ul>
-          <li><strong>The Expand view edits the loop it shows.</strong> Drag the gold handles on the waveform, or use Start and End, to set the part of the file that plays; what is outside stays visible but dimmed, because the audio is still there and a handle brings it back. Fade In and Fade Out are drawn as the ramps they are, and Gain is the clip's own level, separate from the deck fader, so a trim into a louder passage can be evened out without touching a fader a performance is using. Loop, off, plays the region once and stops the deck. Nothing is written to the audio: these are settings, saved with the song.</li>
-          <li><strong>Scenes can start on the bar.</strong> On the bar makes a scene, a cell or Stop all wait for the next bar of the song instead of jumping the moment it is pressed, landing on the bar's exact sample. The files still load straight away; only the start waits.</li>
-          <li><strong>Cells move between scenes.</strong> Copy cell, Cut cell and Paste cell move a loop from one scene to another, on Ctrl+C, Ctrl+X and Ctrl+V as well as the buttons, and Duplicate scene (Ctrl+D) adds a scene holding the same four loops.</li>
-          <li><strong>The loop library's cache can be cleaned out.</strong> It remembers every folder ever browsed, keyed by path, so files that move or are deleted leave entries behind for good. Cache... says how many files it remembers, offers to drop only the ones whose file is gone, and can forget the lot.</li>
-          <li><strong>Your versions, drawn as the tree they are.</strong> Right-click History and pick Show the version tree: a node per version, indented by depth with an elbow back to its parent, so where a branch left the line is visible at a glance. Load, name, keep or delete the picked one from the window. A kept version is never trimmed however old it gets, and deleting one from the middle of a line joins what grew from it to its own parent rather than cutting the branch loose.</li>
-          <li><strong>A version says what it has nothing saved for, before you load it.</strong> The confirmation names the build that wrote it and which parts of the project its state has no room for - read out of the file, not guessed - because those parts load as they are now, not as they were.</li>
-          <li><strong>An ARRANGE clip is named for what it plays.</strong> "Fmaj7", "A1 walk", "D2 octaves" instead of "slot 3". The name comes from the clip's own notes: a chord when notes sound together, the root and the shape of the line when they do not. It names only what it is sure of, and the section inspector still shows the slot it came from.</li>
-          <li><strong>A bass or synth clip on the timeline draws its notes</strong>, the way the drums clip has drawn its pattern since v1.958.0 - a bass line reads as a walking shape, a chord part as stacked bars, without opening the clip editor. The overview above the timeline carries a thin band showing which parts play in each section, so a silent part is visible from the top of the page.</li>
-          <li><strong>More of an SFZ instrument plays as its author wrote it.</strong> rt_decay makes a release-triggered region quieter the longer its key was held, which is how a real instrument behaves - a piano's release noise after a long note is softer than after a short one. sw_down plays a region only while that key is held and sw_up only while it is not. All three come off the import report's unsupported list.</li>
-          <li><strong>Afrikaans, Deutsch, French and Portugues each learned 135 phrases</strong> the plugin had never had translated. Anything still untranslated shows in English, as before.</li>
-          <li><strong>A new internal check</strong> catches a control left on screen in the wrong place after switching pages - visible, clickable, and still wearing the bounds it had on the page before. Neither existing gate could see that.</li>
+          <li><strong>Sections can be skipped.</strong> Right-click a section on ARRANGE and choose Skip this section: the song plays straight past it and the section keeps everything you set on it, so you can hear the song without its bridge and put the bridge back with one click. A skipped section is hatched on the timeline and left out of what you export. In a DAW the bar numbers belong to the timeline and cannot move, so the section stays where it is and plays silent instead.</li>
+          <li><strong>Building a song out of the sections you have.</strong> Duplicate now puts the copy right after the section it came from instead of at the end of the song, on the menu and on Ctrl+D. Insert a section before and Insert a section after start a fresh section with that section's type, length and bank and nothing else. Select every Hook - or Verse, or Bridge - picks every section of that type, so giving every hook the same FX preset is two clicks. Half the bars and Double the bars turn an 8-bar verse into a 16-bar one, across everything you have selected.</li>
+          <li><strong>A clip can be muted, named and coloured.</strong> Mute stops a clip playing and keeps it out of your exports while it holds its gain, fades, trim and repeats, and it is drawn hollow on its lane. Rename gives it your own name - "verse break", "take 3" - instead of its file's, so four placements of one loop read as four parts. Colour has the same eight colours the pads use, plus Its track's colour to put it back: verse loops one way, choruses another, and the shape of the song reads off the lanes.</li>
+          <li><strong>Moving clips without fighting a drag.</strong> With clips picked, Left and Right nudge them by the grid, Shift by a whole bar, and with the grid off by a sixteenth - enough to sit a clip just behind the beat. Line up with the grid jumps every picked clip to its nearest grid line and says how many it moved, which is what you want after recording or pasting. Reverse plays a clip backwards, for the reversed cymbal into the hook, without touching your file.</li>
+          <li><strong>Fades have a shape.</strong> Straight, ease (slow at both ends), hold-then-move or move-then-hold, applied to both of a clip's fades and drawn on the clip - so a crossfade between two held pads can stop dipping in the middle.</li>
+          <li><strong>Tracks can be reordered, locked and hidden.</strong> Move track up and Move track down swap a track with its neighbour, clips and all, with its name, colour, instrument, mute, fader, pan and mixer strip along with it. Lock track protects a finished track: its clips still play and still mix, but they cannot be dragged, trimmed, nudged, pasted into or deleted. Hide this track takes it off the timeline while it keeps playing, exporting and mixing exactly as it did, so a 16-track song can show you only the two tracks you are working on.</li>
+          <li><strong>Automation lanes have their own menu.</strong> Right-click a lane's row for Clear this lane, or - with bars selected - Clear bars X-Y, Copy bars X-Y and Paste at bar N, so the filter sweep drawn for the second chorus can be dropped onto the third. Lane height sets a lane short, normal or tall, one lane at a time: a send moving from 0.10 to 0.18 is a flat line in a normal lane and plain to see, and to draw, in a tall one.</li>
+          <li><strong>The tempo is a lane of the song.</strong> The TEMPO row under the section blocks takes a tempo change at any bar, not only where a section starts - so a song can slow down for eight bars in the middle of a chorus without cutting the chorus in two. Click an empty bar to put a change there, click a mark to change it, or right-click for Ramp from the mark before, half or double every mark, and Clear the tempo lane. A section with its own tempo still uses it; the lane fills in everywhere else.</li>
+          <li><strong>Setting a tempo is easier.</strong> The slider is gone. A section's Tempo... and the tempo lane's marks show the tempo as a number you can type, with -1 and +1 beside it and /2, x2 and Tap underneath - half time is one click, and you can tap the tempo in by feel. A section can still be handed back to the project's tempo.</li>
+          <li><strong>The time signature is in ARRANGE now.</strong> A box beside the grid sets 4/4, 3/4, 5/4, 6/8 or 7/8 without going to the SEQ tab for it - it is the same setting, so there is only ever one time signature. The ruler draws the beats of your meter inside each bar once you are zoomed in enough to see them.</li>
+          <li><strong>Getting around a long song.</strong> Shift-drag a stretch of bars on the ruler and zoom-fit fills the screen with those bars; with nothing selected it still fits the whole song. Follow has three settings - No follow, Follow and Follow by page - and page turns a whole screen at a time, so the bars stay still while you read them instead of sliding along under the playhead. Pads remembers which you chose.</li>
+          <li><strong>The LOOPS Grid knows its files.</strong> A scene whose loop was moved or deleted is drawn red and says FILE MISSING before you launch it, not after; Relink... points at where the file lives now and fixes every scene that used it at the same time. Scenes take one of the eight pad colours so a long list reads at a glance, Timing lets a scene always start at once or always wait for the next bar whatever the Grid's switch says, and Move up and Move down - or Ctrl + Up and Ctrl + Down on the grid - move a scene through the running order with everything it holds.</li>
+          <li><strong>Smaller things.</strong> Clip Launch splits into two columns, so a song with more sections than fitted the pane no longer draws the rest off the bottom where they could not be clicked. The big waveform in Expand Edit takes a cue marker on right-click, and Start = cue / End = cue snap the region to it. The ARRANGE guide finally has its Track Lane Focus picture.</li>
           <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md">Full notes for every release</a>.</li>
         </ul>
       </div>
@@ -452,16 +454,16 @@
         <div class="changelog">
           <h3>What changed lately</h3>
           <ol class="release-list" id="releaseList">
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19740--2026-12-25"><b>v1.974.0</b><span>A new internal check catches controls that could be left on screen in the wrong place after switching pages.</span><time datetime="2026-12-25">25 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19730--2026-12-25"><b>v1.973.0</b><span>Clips on the ARRANGE page are named for what they play - &quot;Fmaj7&quot;, &quot;A1 walk&quot; - instead of the slot number they came from.</span><time datetime="2026-12-25">25 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19720--2026-12-25"><b>v1.972.0</b><span>See your versions as a tree. Keep a version for good. Delete a single version, without losing anything that grew from it. Know what you are loading.</span><time datetime="2026-12-25">25 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19710--2026-12-25"><b>v1.971.0</b><span>More of an SFZ instrument plays as its author wrote it.</span><time datetime="2026-12-25">25 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19700--2026-12-25"><b>v1.970.0</b><span>Scenes can wait for the bar. Move a loop from one scene to another.</span><time datetime="2026-12-25">25 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19690--2026-12-25"><b>v1.969.0</b><span>Clean up the loop library&#x27;s memory.</span><time datetime="2026-12-25">25 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19680--2026-12-25"><b>v1.968.0</b><span>Trim, fade and shape a loop in the Expand view.</span><time datetime="2026-12-25">25 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19670--2026-12-25"><b>v1.967.0</b><span>Bass and synth clips in ARRANGE show their notes, like the drum clips do. The overview strip shows which parts play in each section. Sections wear their colour across the whole tab, and the track you pick is lit right across the song. The song browser&#x27;s section colours match the sections themselves.</span><time datetime="2026-12-25">25 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19660--2026-12-25"><b>v1.966.0</b><span>Afrikaans, Deutsch, French and Portugues each learned 135 phrases the plugin had never had translated.</span><time datetime="2026-12-25">25 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#19650--2026-12-25"><b>v1.965.0</b><span>The chassis is wearing its real material at last. The worn frame around the window is drawn at the thickness the layout expects.</span><time datetime="2026-12-25">25 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#110130--2026-12-26"><b>v1.1013.0</b><span>The time signature is in ARRANGE now.</span><time datetime="2026-12-26">26 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#110120--2026-12-26"><b>v1.1012.0</b><span>Setting a tempo is easier.</span><time datetime="2026-12-26">26 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#110110--2026-12-26"><b>v1.1011.0</b><span>A tempo lane.</span><time datetime="2026-12-26">26 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#110100--2026-12-26"><b>v1.1010.0</b><span>Follow has three settings now.</span><time datetime="2026-12-26">26 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#110090--2026-12-26"><b>v1.1009.0</b><span>Zoom to fit fits what you selected.</span><time datetime="2026-12-26">26 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#110080--2026-12-26"><b>v1.1008.0</b><span>Taller automation lanes.</span><time datetime="2026-12-26">26 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#110070--2026-12-26"><b>v1.1007.0</b><span>Automation lanes have their own menu.</span><time datetime="2026-12-26">26 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#110060--2026-12-26"><b>v1.1006.0</b><span>Hide a track.</span><time datetime="2026-12-26">26 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#110050--2026-12-26"><b>v1.1005.0</b><span>Lock a track.</span><time datetime="2026-12-26">26 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#110040--2026-12-26"><b>v1.1004.0</b><span>Reorder your audio tracks.</span><time datetime="2026-12-26">26 Dec</time></a></li>
           </ol>
           <p><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md">Full changelog</a></p>
         </div>
@@ -496,7 +498,7 @@
           <button class="button button-ink button-wide button-large" type="submit" id="buyButton">Download free</button>
           <p class="buy-note" id="buyNote" role="status" aria-live="polite"></p>
           <noscript><p><a href="https://github.com/edensfrequency/boom-bap-producer-pads/releases/latest">Download from GitHub</a></p></noscript>
-          <p class="release-line"><span data-release-version>v1.974.0</span>, prepared <span data-release-date>25 December 2026</span>, <span data-release-size>Windows installer</span>. <a href="https://github.com/edensfrequency/boom-bap-producer-pads/releases">All releases and notes</a></p>
+          <p class="release-line"><span data-release-version>v1.1013.0</span>, prepared <span data-release-date>26 December 2026</span>, <span data-release-size>Windows installer</span>. <a href="https://github.com/edensfrequency/boom-bap-producer-pads/releases">All releases and notes</a></p>
           <details class="release-files" id="releaseFiles" hidden>
             <summary>Files in this release and their SHA-256 checksums</summary>
             <ul id="releaseFilesList"></ul>
@@ -593,7 +595,7 @@
     </div>
   </footer>
 
-  <script src="public/assets/scripts/app.js?v=12"></script>
+  <script src="public/assets/scripts/app.js?v=13"></script>
   <script src="public/assets/scripts/pads.js?v=7"></script>
   <script src="public/assets/scripts/store.js?v=10"></script>
   <script src="public/assets/scripts/radio.js?v=2"></script>
