@@ -56,9 +56,17 @@ videos the same way any website embeds one.
     **Delete** key does the same from the list.
   - **Right-click** a clip for all of the above, plus Play, Load to Pad,
     Send to Empty Pad, Send to Deck, Send to Deck & Auto Chop, Show in
-    Explorer and Remove from
+    Explorer, **Where is this used?** and Remove from
     Crate. Right-click a folder to open it or show it in Explorer. Folders
     themselves are never renamed or deleted from here.
+- **Where is this used?** lists every place in this project that points at the
+  clip: pads in any bank, either turntable deck, the bass, the loop decks, any
+  scene cell in the LOOPS Grid, and any clip on the ARRANGE timeline. Click a
+  row to go there - the right page, with the pad selected and its bank switched
+  if it is in another one. It changes nothing; it is the answer you want before
+  deleting a sample, and "Nothing in this project uses it" is as useful as a
+  list. The bass, the video and the reference track are shown greyed, because
+  they are the answer but there is nowhere to click to.
 - Click a file to select and preview it. Audio plays through the
   built-in preview voice; video files marked `[VIDEO]` play with
   picture and sound in the central preview pane. **Shuffle** picks one

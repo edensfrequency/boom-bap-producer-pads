@@ -93,6 +93,30 @@ so the drop can land on the bar while a one-shot still fires immediately. A
 scene that is not following the Grid shows **BAR** or **NOW** beside its number
 on the row. **Stop all** always follows the Grid's switch.
 
+**What plays next.** Pick a scene and press **Follow...**: choose the scene that
+takes over and after how many bars of the song (1, 2, 4, 8, 16 or 32). The
+button then reads "After 8 bars: Hook", so the chain can be read off the panel.
+Point each scene at the next and a set plays itself while you work the decks;
+launching anything by hand cancels the hand-over, because you have just said
+what you want instead. It is counted in bars of the song, so it stays with the
+music through a stop, a scrub or a loop, and nothing happens while the song is
+not playing. Off for every scene until you ask for it, and saved with the song.
+**Bars, or times round.** The same menu's **Counting** section chooses what the
+number means: **Bars of the song**, as above, or **Times round the loop**. They
+are not the same number - four bars is two times round a two-bar loop and one
+and a third times round a three-bar one - and a loop is usually what you are
+thinking in. A scene counts the times round of its longest loaded deck, the one
+the whole scene fits inside; the shorter decks go round more often within it. A
+times-round hand-over does not need your DAW to be playing, because the decks go
+round anyway, and a scene with no loop in it simply waits. The button says which
+it is: "After 2 times round: Hook".
+
+**How far through.** A cell that is playing draws a line along its foot showing
+where in the loop that deck is, so you can see the hand-over coming.
+Remove or move a scene and the follows pointing at it come along; a follow whose
+scene is deleted goes back to nothing rather than pointing at whatever took its
+place.
+
 ## The loop library
 
 ![List view with the loop library](../../../../assets/screen-shots/loops-view-list.png)
@@ -108,6 +132,11 @@ tonal estimate and means little for a drum hit.
 - **Name**, **BPM** and **Length** sort the list.
 - Pick a row, then press **1** to **4** under **Send to deck** to load it on
   that deck, or double-click the row to load it on the deck you have picked.
+- **Star the ones worth keeping**: click the mark at the left of a row. Press
+  **Stars** to show only those, and press it again for the whole list. The stars
+  live on this computer, not in the song, so they are the same in every project,
+  and they survive re-reading the folder or clearing the cache. Rename a loop
+  from DISCOVER and its star follows the new name.
 - The folder is remembered for next time, and so is what was read: a big folder
   is only read once, and again only for files you change. While it reads, a line
   under the list shows how far it is.

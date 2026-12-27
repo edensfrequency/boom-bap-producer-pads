@@ -134,6 +134,14 @@ folder. In Pads, choose **Project > Open portable project**. If media is
 missing or an external instrument program has sample dependencies, the
 delivery note explains why the project copy couldn't be included.
 
+**Project > Open a recent project** lists the last eight portable projects you
+opened, by name, so coming back to yesterday's takes one click instead of a
+walk through the folder tree. The list lives on this computer, not in any
+project - a project you copy to another machine does not carry it. One that has
+since been moved or deleted is still listed, greyed, saying **(not where it
+was)**, so you can tell that you moved it rather than wondering whether Pads
+forgot it. **Forget this list** at the foot of the submenu empties it.
+
 ## If the Standalone closes unexpectedly
 
 If the Standalone ever crashes, it saves a short **crash report** on your

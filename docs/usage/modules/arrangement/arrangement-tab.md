@@ -215,9 +215,24 @@ project's banks hold.
 
 ## Lanes and automation
 
-Under the sections are three lanes: **DRUMS**, **BASS** and **SYNTH**.
-Each cell shows what that section does with the part; click it to change
-it. **M** mutes a part for the whole song, **S** solos it.
+Under the sections are your tracks. The pattern sequencer's three parts --
+**DRUMS**, **BASS** and **SYNTH** -- have rows of their own, but they are
+**off until you ask for them**: most songs here are built from tracks, and
+those three rows were being spent on parts that weren't playing. Turn them on
+from any track's right-click menu (**Show the DRUMS, BASS and SYNTH rows**) or
+from **Ctrl+K**. They also come back on their own if you mute or solo one of
+them, so a part never goes quiet with no row to say so. With them hidden your
+tracks count from 1, and they leave the **SONG** list and the Inspector's track
+menu with the rows.
+
+With the rows showing, each cell says what that section does with the part;
+click it to change it. **M** mutes a part for the whole song, **S** solos it.
+
+**A track can be a part.** Right-click a track and pick its instrument --
+**Pads**, **Bass** or **Synth 1** to **4** -- and every MIDI clip on that track
+plays through it, with its own patch and its own mixer strip. That is where the
+three rows' work goes: a drum track, two synth tracks and a bass track, each
+with clips you can move, copy and quantise, instead of three fixed rows.
 
 **+ Automation** (in the strip under the timeline) adds a lane for a mixer level (the master, bass, synth,
 a deck, a bus, a return, or a pad). Click to add a point, drag to move it,
@@ -264,6 +279,12 @@ tempo lane -- you get the same chooser:
   again.
 - **Use the project's** (sections only) hands the section back to the
   project's tempo.
+
+Every tempo here runs **40 to 200 BPM** -- the range of the music this plugin
+is for. **/2** and **x2** stop at those ends rather than landing somewhere no
+song lives. The section inspector's own tempo slider reads **Project** at its
+very bottom notch and a real tempo everywhere else; it used to show numbers
+under 40 that the plugin then played at 40.
 
 ### The tempo lane
 
@@ -432,7 +453,9 @@ playing and you can still mute, solo and mix it, but they cannot be
 dragged, trimmed, faded, nudged, pasted into or deleted -- so a stray drag
 on the drum lane cannot move anything. A padlock shows on the track's row,
 right-clicking one of its clips tells you the track is locked and offers
-**Unlock the track**, and the lock is saved with the song.
+**Unlock the track**, and the lock is saved with the song. Dropping a file on
+a locked track is refused too, with a message -- a dropped file leaves nothing
+on screen to explain where it went.
 
 **Move track up** and **Move track down** (on a track's right-click menu)
 swap it with the track above or below: its clips, name, colour, instrument,
@@ -442,6 +465,19 @@ It is refused while a take is recording.
 Right-click a track's name for its instrument, its colour, or **Delete
 track**: the track and its clips go, and the tracks below move up.
 **Ctrl+Z** brings it back. Adding a track can be undone the same way.
+
+**Copy this track and its 4 clips** makes a second track with the same name
+(plus " copy"), colour, instrument, mute, lock, fader, pan and mixer strip, and
+every clip placed again at the same bar with its own trim, gain, fades, tempo
+and repeats. Use it to layer a part, or to try a different treatment of it
+without losing the first. The copy lands at the bottom of the list -- move it
+where you want with **Move track up**. It is refused with all sixteen tracks in
+use, or while a take is recording.
+
+**Delete the 3 empty tracks** clears every track with nothing on it at once, so
+the leftovers from recording and importing do not pile up. The menu counts them,
+it is greyed out when there are none, one track always stays, and **Ctrl+Z**
+brings all of them back in one go.
 
 **Repeat** (in a clip's menu) plays the same clip 2, 4, 8 or 16 times in
 place, instead of dropping the file over and over. A repeating clip is drawn
@@ -579,11 +615,47 @@ The video is 1080p at 30 frames a second, made with Windows' own encoders.
 
 On the ruler, drag the shaded loop to move it, drag its start or end to
 resize it, or **Ctrl-drag** to draw a new one; it snaps to whole sections,
-and a plain click still plays from that bar.
+and a plain click still plays from that bar. Set one with the **Loop** button,
+by right-clicking a section (**Loop this section**), or with **L** over a
+selection.
+
+The song goes round the loop until you turn it off: the sections, the patterns
+they play and the audio clips over those bars all loop together, and the seam
+keeps time -- the loop never drifts a fraction of a bar later each pass.
+Recording into a track is left alone: a take is never cut off by the loop. A
+song made only of clips, with no sections, has nothing to loop yet, and a
+section in a time signature other than 4/4 can sit out of step with the loop,
+because the timeline counts four-beat bars.
 
 **Song...** > **Open a MIDI file as a song** turns a multi-track MIDI file
 into patterns (bars that repeat share one) in the bank that's playing,
 sections that follow the file, the bass line and the synth part.
+
+**Stretch to** (in a clip's menu) time-stretches a clip to exactly 1, 2, 4 or 8
+bars of your song, pitch kept -- the quick way to make a loop of unknown length
+fit the bar grid without working out its tempo first. Repeats count: a clip set
+to play twice is stretched so that both passes together fill the bars you chose.
+Lengths the stretch cannot reach (it goes down to a quarter speed and up to four
+times) are greyed out rather than giving you a clip that is nearly right.
+
+**Fades > Crossfade with the clip it overlaps** sets both fades at once where
+two clips on a track run over each other: the earlier one fades out and the
+later one fades in across exactly the overlap, which the menu shows in seconds.
+It is greyed out when the clip overlaps nothing, and it is not offered for a
+clip that sits wholly inside another -- fading the outer one out at the inner
+one's start would silence the rest of it.
+
+**Quantise notes to** (on a MIDI clip's menu) pulls its notes onto a grid --
+1/4, 1/8, 1/8 triplets, 1/16 or 1/16 triplets -- without opening the note
+editor. The notes keep their lengths and velocities, only this placement of the
+file changes, and the plugin says how many moved (or that they were all on the
+grid already).
+
+**Transpose notes** (on the same menu) moves the whole clip's notes by an
+octave, a fifth, a tone or a semitone, up or down. Timing and velocity are left
+alone. A note that would run off the end of the keyboard stays where it is
+rather than piling onto the last key, and the plugin says how many did -- so a
+chord never quietly changes shape.
 
 A clip's right-click menu has **Follow the song's tempo**: the clip is
 stretched to the song's tempo, pitch kept, and follows when it changes (its
@@ -622,6 +694,20 @@ originals stay where they are, and a pad whose file has moved since you
 loaded it is listed in the note rather than silently left out. With no song
 arranged yet you still get the samples; with nothing loaded at all the
 plugin says so instead of making an empty folder.
+
+
+**Every save dialog opens where the last export went.** Pick a folder for a
+bounce once and the next render, stem folder, MIDI file or kit starts there --
+across all the tabs, and across restarts. It is remembered for this computer
+only, never inside the project, so a song opened on another machine does not
+drag a path that is not there. If that folder has since been deleted or its
+drive unplugged, the dialog falls back to where it always used to open.
+
+**When an export finishes, the box offers to show it.** Press **Show it** and
+the file or folder opens in Explorer, selected. Press **Close** and nothing
+happens. Exports that used to say nothing at all when they worked -- the
+pattern WAV, the full-song WAV, the pattern MIDI, the kit and the SFZ kit --
+now confirm where they wrote.
 
 Choose **Export... > Printable arrangement sheet (PNG)** to save the song tempo and section order as a printable image. The sheet includes each section's bars, repeats, transpose, FX, notes and lyrics. Open the PNG in an image viewer to print it.
 

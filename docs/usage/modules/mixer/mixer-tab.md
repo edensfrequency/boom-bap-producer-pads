@@ -430,6 +430,11 @@ synth and a deck through a shared delay.
 - Right-click a strip: **Link** (faders in a group move together, mutes
   follow), **Solo-safe** (still heard when you solo something else),
   **Rename...** and **Colour**.
+- **Copy this strip's settings**, then right-click another strip and
+  **Paste settings**: everything, the EQ, the compressor and de-esser, the
+  colour (input, air, mid/side), or the sends. Pasting one part leaves the
+  rest of that strip alone -- paste an EQ onto a strip and its own compressor
+  stays. One undo step, and you cannot paste a strip onto itself.
 - **Zoom** (the slider at the top) makes the strips narrower -- more of
   the mix on screen -- or wider; **Hide unused** hides pads with
   no sample; the bank picker shows another bank's pads (their level, pan

@@ -5,6 +5,305 @@ Format follows [Keep a Changelog](https://keepachangelog.com/), versioning
 follows [Semantic Versioning](https://semver.org/).
 
 
+## [1.1049.0] — 2026-12-27
+
+### Added
+- **About** - in the **Settings** menu, top right. Which version you are
+  running, whether it is the VST3, the CLAP or the Standalone, which DAW loaded
+  it, and the sample rate and buffer it is using. **Copy this** puts all of it
+  on the clipboard, so a question about Pads can start with the facts.
+
+## [1.1048.0] — 2026-12-27
+
+### Changed
+- Internal: the release preflight now also checks the backlog and prints what
+  looks out of date, without ever blocking a release.
+
+
+## [1.1047.0] — 2026-12-27
+
+### Added
+- **A scene can hand over after so many times round the loop**, not only after
+  so many bars of the song. Right-click Follow on the LOOPS Grid and choose
+  what it counts. Four bars is two times round a two-bar loop and one and a
+  third times round a three-bar one -- now you can say which you meant. A
+  times-round follow works with your DAW stopped, too.
+- **Each playing cell shows how far through its loop it is**, as a line along
+  the bottom of the cell.
+
+
+## [1.1046.0] — 2026-12-27
+
+### Added
+- **Where is this used?** Right-click a clip in DISCOVER and see every pad,
+  loop deck, scene cell and ARRANGE clip pointing at it -- click a row to go
+  there. Nothing is changed; it is a look, not an edit. The answer you want
+  before deleting a sample.
+
+
+## [1.1045.0] — 2026-12-27
+
+### Added
+- **Star a loop in the LOOP LIBRARY** -- click the mark at the left of a row --
+  and press **Stars** to show only those. Kept per machine, so it survives
+  re-scanning the folder, and a renamed loop keeps its star.
+
+
+## [1.1044.0] — 2026-12-27
+
+### Added
+- **Open a recent project** in the Project menu: the last eight portable
+  projects by name. One that has been moved or deleted is still listed, greyed,
+  saying so, so you know it was you who moved it.
+
+
+## [1.1043.0] — 2026-12-27
+
+### Added
+- **Name a pattern, and give it a colour.** Right-click a pattern slot on SEQ:
+  **Name this pattern...** and **Colour**. The slot then shows its name instead
+  of its number, and a section in ARRANGE reads "Verse beat" rather than "P3" --
+  in the Pattern menu as well. Saved with your song. The pattern that is
+  playing keeps its own highlight, so you can still see what is on at a glance.
+
+
+## [1.1042.0] — 2026-12-27
+
+### Added
+- **A keyboard-shortcut list in the plugin.** Press **Ctrl+K** and type
+  "shortcuts". Every key, by area, in one scrollable window -- they were only
+  ever written in the manual before.
+
+
+## [1.1041.0] — 2026-12-27
+
+### Added
+- **Ctrl+K shows the key beside a command**, where it has one, so the palette
+  teaches you the shortcut while you use it.
+
+
+## [1.1040.0] — 2026-12-27
+
+### Added
+- **Forget what I ran recently** -- right-click the Ctrl+K list. An afternoon
+  of exporting no longer leaves Export at the top for a week.
+
+
+## [1.1039.0] — 2026-12-27
+
+### Changed
+- Internal: the rules behind Ctrl+K's "what you ran last comes first" are now
+  covered by the engine test suite.
+
+
+## [1.1038.0] — 2026-12-27
+
+### Changed
+- **Ctrl+K is sorted into groups.** With nothing typed, what you ran last is
+  at the top under RECENT and the rest sits under headings. Start typing and
+  it goes back to one flat list of matches.
+
+
+## [1.1037.0] — 2026-12-27
+
+### Fixed
+- **Ctrl+K no longer lists a "+" and a "-" for every stepper on screen.**
+
+
+## [1.1036.0] — 2026-12-27
+
+### Added
+- **Copy a mixer strip onto another.** Right-click a strip, **Copy this
+  strip's settings**, then right-click another and paste everything, the EQ,
+  the compressor and de-esser, the colour, or the sends. One undo step.
+
+
+## [1.1035.0] — 2026-12-27
+
+### Fixed
+- **A locked track accepted a dropped file.** Everything else was refused on a
+  locked track; a drop was not. It now says the track is locked instead of
+  quietly taking the file.
+
+
+## [1.1034.0] — 2026-12-27
+
+### Added
+- **Transpose a MIDI clip** from its right-click menu -- an octave, a fifth, a
+  tone or a semitone, up or down, over the whole clip. Notes that would run
+  off the end of the keyboard stay where they are, and it tells you how many.
+
+
+## [1.1033.0] — 2026-12-27
+
+### Fixed
+- **DRUMS, BASS and SYNTH were still in the SONG list and the Inspector's
+  track menu** after their rows were hidden. They now come and go with the
+  rows.
+
+## [1.1032.0] — 2026-12-27
+
+### Changed
+- **ARRANGE opens with your tracks, not with DRUMS / BASS / SYNTH.** Those three
+  rows belong to the pattern sequencer, and if you build songs from tracks you
+  were giving up three rows to parts that weren't playing. They come back from
+  a track's right-click menu (**Show the DRUMS, BASS and SYNTH rows**) or from
+  Ctrl+K, and they come back by themselves if you mute or solo one of them, so
+  nothing goes quiet with no row to show it. Your tracks now count from 1.
+- **Any track can be the drums, the bass or a synth.** Right-click a track and
+  pick its instrument -- Pads, Bass, or Synth 1 to 4 -- and every MIDI clip on
+  that track plays through it. This has been there since v1.684.0; it is where
+  the three rows' work goes now.
+
+## [1.1031.0] — 2026-12-27
+
+### Fixed
+- **The loop in ARRANGE now loops.** Loop a section (or a few) and the song goes
+  round them - the sections, their patterns and the audio clips over those bars
+  together. It had been doing nothing at all while the plugin played the song
+  from its own timeline, which is how it normally runs. Recording into a track
+  is left alone: a take is never cut off by the loop.
+
+## [1.1030.0] — 2026-12-27
+
+### Changed
+- **Tempo runs 40 to 200 BPM.** That is the music this plugin is for, so a drag
+  across the BPM field is worth something and **x2** stops somewhere a song
+  lives. Type an exact number for anything in between. Your saved songs keep the
+  tempo they had.
+- **A section's tempo slider says what it plays.** Its bottom notch reads
+  **Project**; above that every notch is a tempo you can actually hear. It used
+  to show numbers like "7 BPM" and play the section at 40.
+
+## [1.1029.0] — 2026-12-27
+
+### Added
+- **The Rack shows the bass and synth levels too.** In ARRANGE's Rack + Timeline
+  view, those two rows now carry the same level slider the track rows have, and
+  it is the MIXER's own fader -- move it in either place. The drums have no
+  single level (every pad has its own), so that row shows none.
+
+## [1.1028.0] — 2026-12-27
+
+### Added
+- **A scene can hand over to the next one.** In LOOPS > Grid, pick a scene and
+  press **Follow...**: choose what plays after it and after how many bars of the
+  song (1 to 32). Chain scenes and a set plays itself; launching anything by hand
+  cancels the hand-over. Off by default, and saved with the song.
+
+## [1.1027.0] — 2026-12-27
+
+### Added
+- **Ctrl+K opens on what you use.** With the search box empty, the last few
+  commands you ran come first. Kept on this computer, not in your songs.
+
+## [1.1026.0] — 2026-12-27
+
+### Added
+- **Ctrl+K can change the ARRANGE view, the grid and the time signature.** Those
+  are drop-downs, and the command palette could not see them at all. Type
+  "grid", "view" or "time signature" and press Enter.
+
+## [1.1025.0] — 2026-12-27
+
+### Added
+- **Delete the empty tracks in one go.** Right-click a track header: "Delete the
+  3 empty tracks" clears every track with nothing on it, one Ctrl+Z to undo. One
+  track always stays.
+
+## [1.1024.0] — 2026-12-27
+
+### Added
+- **Copy a track and its clips.** Right-click a track header and choose "Copy
+  this track and its 4 clips". The copy lands at the bottom with the same name
+  plus " copy", the same colour, instrument, mute, fader, pan and mixer strip,
+  and every clip at the same bar. Move it up with "Move track up".
+
+## [1.1023.0] — 2026-12-27
+
+### Added
+- **Quantise an arrangement MIDI clip without opening the roll.** Right-click it
+  and choose "Quantise notes to" 1/4, 1/8, 1/8 triplets, 1/16 or 1/16 triplets.
+  The notes keep their lengths and velocities, only this placement changes, and
+  it tells you how many moved.
+
+## [1.1022.0] — 2026-12-27
+
+### Added
+- **Crossfade two clips that overlap, in one go.** Right-click the clip,
+  **Fades > Crossfade with the clip it overlaps**: the earlier one fades out and
+  the later one fades in across exactly the overlap, which the menu shows in
+  seconds.
+
+## [1.1021.0] — 2026-12-27
+
+### Added
+- **Stretch a clip to 1, 2, 4 or 8 bars.** Right-click a clip, **Stretch to**,
+  and it is time-stretched (pitch kept) to exactly that many bars of your song.
+  Lengths the stretch cannot reach are greyed out instead of giving you a clip
+  that is nearly right.
+
+## [1.1020.0] — 2026-12-27
+
+### Added
+- **When an export finishes, it offers to show it.** Press **Show it** and the
+  file or folder opens in your file browser, selected. Exports that used to
+  finish silently - the pattern WAV, the full song WAV, the pattern MIDI, the
+  kit - now say where they wrote.
+
+### Fixed
+- **Export SFZ said nothing at all**, whether it worked or not. It reports now.
+
+## [1.1019.0] — 2026-12-27
+
+### Added
+- **Every save dialog opens where your last export went.** Pick a folder for a
+  bounce once and the next render, stem folder, MIDI file or kit starts there,
+  across all the tabs and across restarts. It is remembered for this computer
+  only, never inside the project, so a song opened on another machine does not
+  drag a path that is not there; a folder that has since gone falls back to
+  where the dialog always used to open.
+
+## [1.1018.0] — 2026-12-27
+
+### Changed
+- Internal: a new tool reads the backlog and points out the rows the code has
+  already overtaken, so the plan stops describing work that is done.
+
+
+## [1.1017.0] — 2026-12-27
+
+### Changed
+- Internal: the check that keeps text in the plugin to plain characters is now
+  run automatically. A stray accented character used to show as mojibake in FL
+  Studio; it can no longer reach a build unnoticed.
+
+
+## [1.1016.0] — 2026-12-27
+
+### Changed
+- Internal: the index of design decisions is checked for duplicate and dangling
+  entries before every release. One duplicate was found and removed.
+
+
+## [1.1015.0] — 2026-12-26
+
+### Changed
+- **All 44 screenshots retaken** on v1.1013.0, so the guides and the website
+  show the plugin as it is now rather than as it was in v1.974.0.
+
+### Fixed
+- Internal: the screenshot tour no longer photographs a personal folder path -
+  it makes and uses a shared one for the run.
+
+
+## [1.1014.0] — 2026-12-26
+
+### Fixed
+- Internal: publishing a release no longer reports its own uploads as missing.
+  GitHub renames files with spaces in them, and the read-back did not know it.
+
+
 ## [1.1013.0] — 2026-12-26
 
 ### Added

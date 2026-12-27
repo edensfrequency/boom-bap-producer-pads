@@ -113,7 +113,9 @@ grew. Both rows are visible on every tab.
 - **Tap** — tap along to set the standalone tempo (standalone only; hidden
   inside a real DAW, where the host's own tempo already applies). The **BPM**
   field next to it does the same job by direct entry — type a number or
-  drag it.
+  drag it. It runs **40 to 200 BPM**, the range of the music this plugin is
+  for, so a drag across the field is worth something; type an exact number for
+  anything in between.
 - **Click** — a metronome, standalone only, same visibility rule as Tap/BPM
   above (a real DAW already has its own click). Right-click it for its
   rate (half notes, every beat, 8ths, 16ths) and how strong the accent on
@@ -132,6 +134,12 @@ grew. Both rows are visible on every tab.
 - **Controller** - opens the DJ controller window: teach the plugin your
   DJ controller's jog wheels, buttons, faders and pads so they play the
   decks and pads, and save it by name. See [Using a DJ controller](../midi/dj-controller.md).
+- **About Boom Bap Producer Pads** - at the foot of the **Settings** menu (the
+  far-right one, top): which version you are running, whether it is the VST3,
+  the CLAP or the Standalone, which DAW loaded it, and the sample rate and
+  buffer it is using, with links to the website and the licence. **Copy this**
+  puts all of it on the clipboard, so a question about Pads can start with the
+  facts rather than a version read off a screen and typed wrong.
 - **Panic** — immediately silences every playing pad, the bass and the
   SYNTH. For a stuck note during live use, not something you'd need
   routinely. (The decks keep playing: they aren't notes.)
@@ -197,7 +205,20 @@ grew. Both rows are visible on every tab.
   samples into a folder...** copies every sample the project uses into one
   folder and points the project at them (save afterwards).
 - **Ctrl+K** — the command palette: type part of an action's name, Enter
-  to press that button.
+  to press that button. With the box empty, the handful of commands you ran
+  last come first (kept on this computer, not in your songs); start typing and
+  the match takes over. It also reaches the drop-downs, which are not buttons
+  and used to be invisible to it: type "view" for the five ARRANGE layouts,
+  "grid" for the snap spacing, or "time signature" for the song's meter.
+  With the box empty the list is sorted into groups -- what you ran last under
+  **RECENT**, the rest under a heading each, and anything the plugin has not
+  named under **OTHER** at the end. Typing goes back to one flat list of
+  matches, so the best one is never buried under a heading. The **+** and
+  **-** of a stepper are no longer listed: they are parts of a control, not
+  actions. Where a command has a keyboard shortcut, the keys are shown at the
+  right of its row. **Right-click the list** for **Forget what I ran
+  recently**, which empties the RECENT group. Type "shortcuts" for a window
+  listing every key in the plugin, by area.
 - **Smaller / Mid / Bigger / Full Screen** — one-click window sizing, in the
   **View** menu. The plugin opens at **Bigger**, which fits your display with a
   small margin. Full Screen covers the whole display, edge to edge. The window

@@ -135,6 +135,13 @@ Every button that moved into a menu is still in Ctrl+K under the same name.
     used by every audio export.
 - **Export Full Song** puts a marker at each song section in the WAV,
   named by it -- your DAW shows them.
+- **Every save dialog opens where the last export went**, across all the tabs
+  and across restarts; remembered for this computer, never inside the project.
+  A folder that has since gone falls back to where the dialog always opened.
+- **When an export finishes, the box offers to show it.** **Show it** opens the
+  file or folder in Explorer; **Close** does nothing. The pattern WAV, the
+  full-song WAV, the pattern MIDI, the kit and the SFZ kit used to say nothing
+  at all when they worked, and now confirm where they wrote.
 - **Clear Pattern** wipes the selected pad's steps.
 - **Right-click a row's name** to **mute** or **solo** that pad (the same as
   its M / S on the pad grid); the name shows [M] or [S].
@@ -334,6 +341,12 @@ Each bank holds **16 patterns** that share its kit -- the **Pattern** row:
   next bar (**On beat**: the next beat) and shows a **\*** until then; when
   stopped it switches at once. Lit buttons hold steps; gold is the one
   playing. Each pattern keeps its own Bars and Speed.
+- **Right-click a pattern** to give it a name and a colour. The button then
+  shows the name instead of the number (the number is still in its tooltip,
+  and it is what ARRANGE's menus call it), and a section in ARRANGE that plays
+  it reads **Verse beat** rather than **P3**. Both are saved with the song and
+  go with the bank if you copy or swap it. The pattern that is *playing* keeps
+  its own gold highlight, so a colour never hides what is on.
 - **Duplicate** copies this pattern to the next empty slot and switches to
   it -- the quick way to start a variation.
 - **Fill**: hold it and pattern 16 plays from the next bar; let go and the
