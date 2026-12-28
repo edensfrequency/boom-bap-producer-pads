@@ -5,6 +5,49 @@ Format follows [Keep a Changelog](https://keepachangelog.com/), versioning
 follows [Semantic Versioning](https://semver.org/).
 
 
+## [1.1053.0] — 2026-12-28
+
+### Fixed
+- After you press Stop in the YouTube Crate's sampling lane, the line at the
+  foot of the DISCOVER panel no longer keeps saying the video is being
+  recorded. It now tells you how much was captured - or says nothing was
+  captured, if the video was not playing when you pressed Hear This.
+
+## [1.1052.0] — 2026-12-27
+
+### Fixed
+- The audition lane under a YouTube video now appears as soon as a video
+  starts playing, instead of waiting for the next time the panel moved.
+- The sixteen pads in the lane are big enough to read: they show the pad
+  number, and the bank is in the heading above them.
+- The line beside Hear This now tells you what to do next - stop, mark a
+  range, or send it - instead of always saying "Press Hear This".
+- Changing the view size no longer leaves the video sitting on top of the
+  lane's buttons. At the smallest view size the video still draws over what
+  is below it - an older limitation of the embedded player, not of the
+  lane.
+
+## [1.1051.0] — 2026-12-27
+
+### Changed
+- **The YouTube Crate gives the video more room.** The Up Next queue has moved
+  to the left, next to the crate's buttons, and it is now as tall as the panel
+  allows - so you can see more of what you queued up. The strip that used to
+  sit on the right is gone and the video has that width. Nothing was taken
+  away; the buttons just sit two to a row.
+
+## [1.1050.0] — 2026-12-27
+
+### Added
+- **Chop what you are watching.** DISCOVER > YouTube Crate now has an audition
+  lane under the video. Press **Hear This** and the plugin records what the
+  player is sounding, draws it as a waveform, and you mark a range by dragging
+  across it - snapped to your tempo if you want. **Detect Transients** or a
+  slice grid cuts it up, **Preview Selection** plays it back, and then it goes
+  onto a pad, or across pads as chops. The audio is saved as WAV files in
+  Music > Boom Bap Recordings > Stream Chops - nothing is downloaded from
+  YouTube, but what you hear is recorded to your machine while it plays.
+
 ## [1.1049.0] — 2026-12-27
 
 ### Added

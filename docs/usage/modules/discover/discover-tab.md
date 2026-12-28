@@ -267,9 +267,47 @@ keys (Ctrl+K), which is how it is meant to be played.
 ![The YouTube Crate sub-tab](../../../../assets/screen-shots/discover-youtube-crate.png)
 
 - **Paste a YouTube URL** (or bare video ID) and hit **Watch** to embed
-  that video using YouTube's own player, right in the tab. This is
-  view-only — nothing is downloaded, extracted, or saved, the same as
-  embedding a video on any webpage.
+  that video using YouTube's own player, right in the tab. The video
+  itself is view-only — nothing is downloaded or extracted, the same as
+  embedding a video on any webpage. What you *hear* can be captured, by
+  the audition lane below.
+
+The crate's own column sits on the left: whatever is playing, the **Up
+Next** queue (as tall as the panel allows), the four queue buttons, the
+crate tools two to a row, and your bookmarks under them. The video and its
+audition lane have the rest.
+
+### The audition lane — hear it, chop it, play it
+
+Under the video sits the audition lane. It is how a dig turns into a
+sample.
+
+- **Hear This** starts recording what the player is sounding. The plugin
+  listens to the browser view's own audio, so the waveform that appears is
+  the actual sound of the video, not a drawing. Press it again to stop.
+  Capture stops by itself after twenty minutes.
+- **Drag across the waveform** to mark a range. **Snap** rounds the
+  markers to your project's tempo (1/4, 1/8, 1/16, or Off), and the
+  **+ / -** buttons zoom in on the end of what has been captured.
+  **Set In** and **Set Out** mark from the view's edges, and **Clear**
+  throws the range away.
+- **Preview Selection** plays the marked range back through the same
+  preview voice the rest of DISCOVER uses. **Loop** keeps it going round.
+- **Detect Transients** finds the hits inside the range and lays slices on
+  them; **8**, **16** and **32** cut it into an even grid instead. The
+  slice marks are drawn over the waveform.
+- **The pad grid** on the right picks where a sample lands — the sixteen
+  cells are numbered, and the heading above them says which bank is in
+  front and which pad is picked, like `SAMPLING LANE   A1`. **To Pad** puts
+  the marked range on the pad you picked. **Chops to Pads** puts each
+  slice on consecutive pads from there, as one undo step; if the chops
+  would run past pad 16 the lane says how many did not fit rather than
+  wrapping onto pads you were using.
+
+**What gets saved.** Nothing is downloaded from YouTube. But a chop has to
+be a file before it can sit on a pad, so the audio you capture is written
+as WAV into **Music > Boom Bap Recordings > Stream Chops**. What you do
+with a recording of somebody else's record is between you and them.
 - **Search YouTube...** searches YouTube directly by keyword instead of
   requiring you to already have a URL — type a query, get a results
   list, double-click one to jump straight into the **Add to Crate**

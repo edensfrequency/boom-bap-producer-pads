@@ -42,7 +42,7 @@
   "name": "Boom Bap Producer Pads",
   "url": "https://edensfrequency.github.io/boom-bap-producer-pads/web/",
   "description": "Make boom bap beats in one free Windows plugin. Play pads, chop samples, sequence drums, write bass and chords, scratch decks, mix, and arrange a track.",
-  "softwareVersion": "1.1049.0",
+  "softwareVersion": "1.1053.0",
   "keywords": "free beat making plugin, Windows music production, boom bap, pad sampler, drum sequencer, sample chopping, VST3, CLAP",
   "operatingSystem": "Windows",
   "applicationCategory": "MultimediaApplication",
@@ -132,7 +132,7 @@
               <span>Play a beat</span>
             </button>
           </div>
-          <p class="hero-note">Pay what you want, $0 included. Release candidate: <span data-release-version>v1.1049.0</span>. <a href="#development">See what is in development</a>.</p>
+          <p class="hero-note">Pay what you want, $0 included. Release candidate: <span data-release-version>v1.1053.0</span>. <a href="#development">See what is in development</a>.</p>
         </div>
 
         <figure class="plugin-pads" aria-label="A playable 16-pad demo kit, drawn the way the plugin draws it">
@@ -422,22 +422,14 @@
     <section class="section" id="development">
       <div class="shell">
         <div class="section-head">
-          <h2>New in v1.1049.0</h2>
-          <p>Thirty-six releases. ARRANGE stopped insisting on three fixed rows and now opens with the tracks you made, any of which can be the drums, the bass or a synth; clips can be transposed, quantised, stretched and crossfaded, and the loop button finally loops. Ctrl+K grew into a real command palette - sorted into groups, what you ran last at the top, the keyboard shortcut printed beside each command - and there is a shortcut list in the plugin to go with it. The LOOPS Grid can hand over after so many times round, and a pattern slot can carry a name and a colour.</p>
+          <h2>New in v1.1053.0</h2>
+          <p>Four releases, all of them about one thing: the YouTube Crate can now be sampled. Press Hear This under a video and Pads records what the player is sounding, draws it as a waveform, and lets you mark a range, cut it into slices and send it to a pad - without downloading anything. The crate was rebuilt around the video while that went in, and two rounds of fixes came out of actually using the lane.</p>
         </div>
         <ul>
-          <li><strong>ARRANGE opens with your tracks.</strong> DRUMS, BASS and SYNTH are no longer three rows that are always there whether a song uses them or not: they appear when you ask for them, and a song of audio and MIDI tracks reads as the tracks you actually made. Any track can be the drums, the bass or a synth - right-click a track header and say what it is - so what plays where is yours to decide rather than fixed by the row it happens to sit on.</li>
-          <li><strong>The loop in ARRANGE loops.</strong> Loop a section, or a few, and the song goes round them: the sections, their patterns and the audio clips over those bars together. It had been drawing a loop and doing nothing at all while the plugin played the song from its own timeline, which is how it normally runs. A take being recorded is left alone - the loop never cuts one off.</li>
-          <li><strong>Clips can be transposed, quantised, stretched and crossfaded.</strong> Transpose a MIDI clip from its right-click menu by an octave, a fifth or a semitone, and quantise one without opening the roll. Stretch an audio clip to 1, 2, 4 or 8 bars to make a loop fit the song, and crossfade two clips that overlap in one go rather than drawing both fades by hand.</li>
-          <li><strong>Tracks can be copied and tidied.</strong> Copy a track and its clips makes a working duplicate - the clips, the colour, the instrument, the fader. Delete the empty tracks clears out everything that ended up with nothing on it. And a locked track now refuses a dropped file like it already refused everything else; that was the one way past the lock.</li>
-          <li><strong>Tempo runs 40 to 200 BPM.</strong> That is the music this plugin is for, so a drag across the BPM field is worth something and x2 lands where a song lives. A section's own tempo slider says what it actually plays now, with Project as its bottom notch, instead of showing numbers like "7 BPM" and playing 40.</li>
-          <li><strong>Ctrl+K is a real command palette.</strong> With nothing typed it shows what you ran last, then everything else sorted into the groups each command already belonged to. The keyboard shortcut is printed beside any command that has one, so the palette teaches you the keys as you use it. The recent list can be forgotten from its right-click menu, and the "+" and "-" of every stepper on screen are no longer listed as commands - that was most of the list. It can also change the ARRANGE view, the grid and the time signature.</li>
-          <li><strong>A keyboard-shortcut list, in the plugin.</strong> Every key the plugin listens for, in one window, grouped by what it does - rather than in a document you have to go and find.</li>
-          <li><strong>A pattern slot takes a name and a colour.</strong> Right-click a pattern slot on SEQ: call it "hook" or "half-time verse" and give it one of the eight pad colours. A bank of sixteen patterns stops being sixteen numbers.</li>
-          <li><strong>The LOOPS Grid can run itself.</strong> A scene can hand over to the next one after so many times round the loop, not only when you launch the next one by hand, so a Grid can play a short arrangement on its own. Each playing cell draws a line showing how far through its loop it is, so you can see the hand-over coming.</li>
-          <li><strong>Loops you like, kept.</strong> Star a loop in the LOOP LIBRARY by clicking the mark at the left of its row, and the ones you keep coming back to stay at hand.</li>
-          <li><strong>Where is this used?</strong> Right-click a clip in DISCOVER and see every pad, pattern and clip in the song that plays it - before you replace it or delete it.</li>
-          <li><strong>Smaller things.</strong> The Project menu lists the portable projects you opened lately. A mixer strip's settings can be copied onto another strip. The Rack view shows the bass and synth levels alongside the tracks. An export offers to show you the file when it finishes, Export SFZ reports what it did instead of nothing at all, and every save dialog opens where your last export went.</li>
+          <li><strong>Chop what you are watching.</strong> DISCOVER &gt; YouTube Crate has an audition lane under the video. Press <strong>Hear This</strong> and the plugin records what the player is sounding and draws it as a waveform; drag across it to mark a range, snapped to your tempo if you want. <strong>Detect Transients</strong> or a slice grid cuts it up, <strong>Preview Selection</strong> plays it back, and then it goes onto a pad, or across pads as chops. The audio is saved as WAV files in Music &gt; Boom Bap Recordings &gt; Stream Chops. Nothing is downloaded from YouTube - what you hear is recorded on your machine while it plays.</li>
+          <li><strong>The video gets the room.</strong> The crate's controls and the Up Next queue moved into one column beside the player, and the queue is as tall as the panel allows, so you can see more of what you lined up. The strip that used to sit on the right is gone and the video has that width; the buttons just sit two to a row.</li>
+          <li><strong>The lane as it actually works.</strong> It appears as soon as a video starts playing instead of waiting for the panel to move. The sixteen pads are big enough to read, with the pad number on each and the bank in the heading above them. The line beside Hear This tells you what to do next - stop, mark a range, or send it - rather than always saying "Press Hear This". And changing the view size no longer leaves the video sitting on top of the lane's buttons. At the smallest view size the video still draws over what is below it: an older limitation of the embedded player, not of the lane.</li>
+          <li><strong>Stop means stopped.</strong> After you press Stop, the line at the foot of DISCOVER no longer keeps saying the video is being recorded. It tells you how much was captured - or says nothing was captured, if the video was not playing when you pressed Hear This.</li>
           <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md">Full notes for every release</a>.</li>
         </ul>
       </div>
@@ -453,16 +445,16 @@
         <div class="changelog">
           <h3>What changed lately</h3>
           <ol class="release-list" id="releaseList">
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#110530--2026-12-28"><b>v1.1053.0</b><span>After you press Stop in the YouTube Crate&#x27;s sampling lane, the line at the foot of the DISCOVER panel no longer keeps saying the video is being recorded.</span><time datetime="2026-12-28">28 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#110520--2026-12-27"><b>v1.1052.0</b><span>The audition lane under a YouTube video now appears as soon as a video starts playing, instead of waiting for the next time the panel moved. The sixteen pads in the lane are big enough to read: they show the pad number, and the bank is in the heading above them. The line beside Hear This now tells you what to do next - stop, mark a range, or send it - instead of always saying &quot;Press Hear This&quot;. Changing the view size no longer leaves the video sitting on top of the lane&#x27;s buttons.</span><time datetime="2026-12-27">27 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#110510--2026-12-27"><b>v1.1051.0</b><span>The YouTube Crate gives the video more room.</span><time datetime="2026-12-27">27 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#110500--2026-12-27"><b>v1.1050.0</b><span>Chop what you are watching.</span><time datetime="2026-12-27">27 Dec</time></a></li>
             <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#110490--2026-12-27"><b>v1.1049.0</b><span>About - in the Settings menu, top right.</span><time datetime="2026-12-27">27 Dec</time></a></li>
             <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#110480--2026-12-27"><b>v1.1048.0</b><span>Internal: the release preflight now also checks the backlog and prints what looks out of date, without ever blocking a release.</span><time datetime="2026-12-27">27 Dec</time></a></li>
             <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#110470--2026-12-27"><b>v1.1047.0</b><span>A scene can hand over after so many times round the loop, not only after so many bars of the song. Each playing cell shows how far through its loop it is, as a line along the bottom of the cell.</span><time datetime="2026-12-27">27 Dec</time></a></li>
             <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#110460--2026-12-27"><b>v1.1046.0</b><span>Where is this used?</span><time datetime="2026-12-27">27 Dec</time></a></li>
             <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#110450--2026-12-27"><b>v1.1045.0</b><span>Star a loop in the LOOP LIBRARY -- click the mark at the left of a row -- and press Stars to show only those.</span><time datetime="2026-12-27">27 Dec</time></a></li>
             <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#110440--2026-12-27"><b>v1.1044.0</b><span>Open a recent project in the Project menu: the last eight portable projects by name.</span><time datetime="2026-12-27">27 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#110430--2026-12-27"><b>v1.1043.0</b><span>Name a pattern, and give it a colour.</span><time datetime="2026-12-27">27 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#110420--2026-12-27"><b>v1.1042.0</b><span>A keyboard-shortcut list in the plugin.</span><time datetime="2026-12-27">27 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#110410--2026-12-27"><b>v1.1041.0</b><span>Ctrl+K shows the key beside a command, where it has one, so the palette teaches you the shortcut while you use it.</span><time datetime="2026-12-27">27 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#110400--2026-12-27"><b>v1.1040.0</b><span>Forget what I ran recently -- right-click the Ctrl+K list.</span><time datetime="2026-12-27">27 Dec</time></a></li>
           </ol>
           <p><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md">Full changelog</a></p>
         </div>
@@ -497,7 +489,7 @@
           <button class="button button-ink button-wide button-large" type="submit" id="buyButton">Download free</button>
           <p class="buy-note" id="buyNote" role="status" aria-live="polite"></p>
           <noscript><p><a href="https://github.com/edensfrequency/boom-bap-producer-pads/releases/latest">Download from GitHub</a></p></noscript>
-          <p class="release-line"><span data-release-version>v1.1049.0</span>, prepared <span data-release-date>27 December 2026</span>, <span data-release-size>Windows installer</span>. <a href="https://github.com/edensfrequency/boom-bap-producer-pads/releases">All releases and notes</a></p>
+          <p class="release-line"><span data-release-version>v1.1053.0</span>, prepared <span data-release-date>28 December 2026</span>, <span data-release-size>Windows installer</span>. <a href="https://github.com/edensfrequency/boom-bap-producer-pads/releases">All releases and notes</a></p>
           <details class="release-files" id="releaseFiles" hidden>
             <summary>Files in this release and their SHA-256 checksums</summary>
             <ul id="releaseFilesList"></ul>
