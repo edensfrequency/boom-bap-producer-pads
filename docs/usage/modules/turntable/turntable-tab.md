@@ -203,7 +203,7 @@ flowchart LR
   stems, a chop at the start of every vocal line (short breaths don't
   split a line; blips are skipped), so each phrase is a pad -- *Every hit*, *Only the big hits*, *Every bar*, *Every beat* (from the
   record's tempo, settling onto its real hits), *8* or *16 chops* (strong
-  phrase starts, on the beat first), *8 random chops*, or *Where it goes
+  phrase starts, on the beat first), *8* or *16 random chops*, or *Where it goes
   quiet* -- one chop per run of sound, cutting where the record falls
   silent rather than on a grid, and nothing at all if it finds no gap
   long enough. One Ctrl+Z

@@ -87,7 +87,7 @@ videos the same way any website embeds one.
 - **Send to Deck & Auto Chop** in a clip's right-click menu combines those
   steps. Choose **8 or 16 strong phrases**, a **low, medium or high sensitivity**
   transient split, **Every bar**, **Every beat**, **4, 8 or 16 even slices**,
-  **8 random slices** or **Split at silence**. The record loads on deck 1; the chosen recipe then
+  **8 or 16 random slices** or **Split at silence**. The record loads on deck 1; the chosen recipe then
   chops the marked In/Out range (an In alone runs to the end; no markers uses
   the whole record) and
   fills empty pads in the active bank, leaving occupied pads alone. The
@@ -296,6 +296,12 @@ sample.
 - **Detect Transients** finds the hits inside the range and lays slices on
   them; **8**, **16** and **32** cut it into an even grid instead. The
   slice marks are drawn over the waveform.
+- **Random** cuts the range into up to sixteen pieces at random, nudged onto
+  the hits it finds nearby so a cut lands on a sound rather than in the
+  middle of one, and never bunched right on top of each other. Press it
+  again for another set -- it is a different roll every time, so keep
+  pressing until one of them sounds like something. It is the same random
+  chop the crate's recipes and the deck's Auto menu make.
 - **The pad grid** on the right picks where a sample lands — the sixteen
   cells are numbered, and the heading above them says which bank is in
   front and which pad is picked, like `SAMPLING LANE   A1`. **To Pad** puts

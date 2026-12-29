@@ -9,6 +9,26 @@ Format follows [Keep a Changelog](https://keepachangelog.com/), versioning
 follows [Semantic Versioning](https://semver.org/).
 
 
+## [1.1055.0] — 2026-12-29
+
+### Added
+- **16 random chops.** Every place that chopped a record at random offered
+  eight; eight cuts over a few bars leaves pieces too long to play. DISCOVER's
+  right-click recipes and the TURNTABLE deck's Auto menu now offer **16 random
+  slices** and **16 random chops** next to the eight.
+- **A Random button on the YouTube audition lane.** Mark a range off a video
+  and press **Random**: it cuts it into up to sixteen pieces, nudged onto the
+  hits nearby so a cut lands on a sound. Press it again for a different set,
+  and keep pressing until one of them sounds like something.
+
+## [1.1054.0] — 2026-12-28
+
+### Changed
+- Internal: the tool that fills the bundled translations had been refusing
+  every language, so no translation work could start. It runs again. Nothing
+  in the plugin changes; the ten languages are still behind, and untranslated
+  text still falls back to English.
+
 ## [1.1053.0] — 2026-12-28
 
 ### Fixed

@@ -42,7 +42,7 @@
   "name": "Boom Bap Producer Pads",
   "url": "https://edensfrequency.github.io/boom-bap-producer-pads/web/",
   "description": "Make boom bap beats in one free Windows plugin. Play pads, chop samples, sequence drums, write bass and chords, scratch decks, mix, and arrange a track.",
-  "softwareVersion": "1.1053.0",
+  "softwareVersion": "1.1055.0",
   "keywords": "free beat making plugin, Windows music production, boom bap, pad sampler, drum sequencer, sample chopping, VST3, CLAP",
   "operatingSystem": "Windows",
   "applicationCategory": "MultimediaApplication",
@@ -132,7 +132,7 @@
               <span>Play a beat</span>
             </button>
           </div>
-          <p class="hero-note">Pay what you want, $0 included. Release candidate: <span data-release-version>v1.1053.0</span>. <a href="#development">See what is in development</a>.</p>
+          <p class="hero-note">Pay what you want, $0 included. Release candidate: <span data-release-version>v1.1055.0</span>. <a href="#development">See what is in development</a>.</p>
         </div>
 
         <figure class="plugin-pads" aria-label="A playable 16-pad demo kit, drawn the way the plugin draws it">
@@ -422,14 +422,13 @@
     <section class="section" id="development">
       <div class="shell">
         <div class="section-head">
-          <h2>New in v1.1053.0</h2>
-          <p>Four releases, all of them about one thing: the YouTube Crate can now be sampled. Press Hear This under a video and Pads records what the player is sounding, draws it as a waveform, and lets you mark a range, cut it into slices and send it to a pad - without downloading anything. The crate was rebuilt around the video while that went in, and two rounds of fixes came out of actually using the lane.</p>
+          <h2>New in v1.1055.0</h2>
+          <p>Two releases. Chopping a record at random used to give you eight pieces, and eight cuts across a few bars leaves each one too long to play like an instrument. Everywhere Pads chops at random now offers sixteen as well - the DISCOVER recipes, the TURNTABLE deck, and the audition lane under a YouTube video, which gained a Random button of its own. The other release is internal: the tool that fills the bundled translations runs again.</p>
         </div>
         <ul>
-          <li><strong>Chop what you are watching.</strong> DISCOVER &gt; YouTube Crate has an audition lane under the video. Press <strong>Hear This</strong> and the plugin records what the player is sounding and draws it as a waveform; drag across it to mark a range, snapped to your tempo if you want. <strong>Detect Transients</strong> or a slice grid cuts it up, <strong>Preview Selection</strong> plays it back, and then it goes onto a pad, or across pads as chops. The audio is saved as WAV files in Music &gt; Boom Bap Recordings &gt; Stream Chops. Nothing is downloaded from YouTube - what you hear is recorded on your machine while it plays.</li>
-          <li><strong>The video gets the room.</strong> The crate's controls and the Up Next queue moved into one column beside the player, and the queue is as tall as the panel allows, so you can see more of what you lined up. The strip that used to sit on the right is gone and the video has that width; the buttons just sit two to a row.</li>
-          <li><strong>The lane as it actually works.</strong> It appears as soon as a video starts playing instead of waiting for the panel to move. The sixteen pads are big enough to read, with the pad number on each and the bank in the heading above them. The line beside Hear This tells you what to do next - stop, mark a range, or send it - rather than always saying "Press Hear This". And changing the view size no longer leaves the video sitting on top of the lane's buttons. At the smallest view size the video still draws over what is below it: an older limitation of the embedded player, not of the lane.</li>
-          <li><strong>Stop means stopped.</strong> After you press Stop, the line at the foot of DISCOVER no longer keeps saying the video is being recorded. It tells you how much was captured - or says nothing was captured, if the video was not playing when you pressed Hear This.</li>
+          <li><strong>Sixteen random chops, everywhere.</strong> Right-click a record in DISCOVER and the recipes offer <strong>16 random slices</strong> and <strong>16 random chops</strong> next to the eight; the TURNTABLE deck's <strong>Auto</strong> menu does the same. Sixteen pieces over the same few bars means each one is short enough to play as a sound rather than a phrase, and a bank fills in one press.</li>
+          <li><strong>A Random button on the YouTube audition lane.</strong> Mark a range off a video and press <strong>Random</strong>: it cuts the range into up to sixteen pieces and nudges each cut onto the hits nearby, so a cut lands on a sound instead of halfway through one. Press it again for a different set, and keep pressing until one of them sounds like something.</li>
+          <li><strong>Internal: the translation tool runs again.</strong> The tool that fills the ten bundled languages had been refusing every one of them, so no translation work could start. Nothing in the plugin changes - the ten languages are still behind the English text, and anything untranslated still falls back to English.</li>
           <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md">Full notes for every release</a>.</li>
         </ul>
       </div>
@@ -445,6 +444,8 @@
         <div class="changelog">
           <h3>What changed lately</h3>
           <ol class="release-list" id="releaseList">
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#110550--2026-12-29"><b>v1.1055.0</b><span>16 random chops. A Random button on the YouTube audition lane.</span><time datetime="2026-12-29">29 Dec</time></a></li>
+            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#110540--2026-12-28"><b>v1.1054.0</b><span>Internal: the tool that fills the bundled translations had been refusing every language, so no translation work could start.</span><time datetime="2026-12-28">28 Dec</time></a></li>
             <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#110530--2026-12-28"><b>v1.1053.0</b><span>After you press Stop in the YouTube Crate&#x27;s sampling lane, the line at the foot of the DISCOVER panel no longer keeps saying the video is being recorded.</span><time datetime="2026-12-28">28 Dec</time></a></li>
             <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#110520--2026-12-27"><b>v1.1052.0</b><span>The audition lane under a YouTube video now appears as soon as a video starts playing, instead of waiting for the next time the panel moved. The sixteen pads in the lane are big enough to read: they show the pad number, and the bank is in the heading above them. The line beside Hear This now tells you what to do next - stop, mark a range, or send it - instead of always saying &quot;Press Hear This&quot;. Changing the view size no longer leaves the video sitting on top of the lane&#x27;s buttons.</span><time datetime="2026-12-27">27 Dec</time></a></li>
             <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#110510--2026-12-27"><b>v1.1051.0</b><span>The YouTube Crate gives the video more room.</span><time datetime="2026-12-27">27 Dec</time></a></li>
@@ -453,8 +454,6 @@
             <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#110480--2026-12-27"><b>v1.1048.0</b><span>Internal: the release preflight now also checks the backlog and prints what looks out of date, without ever blocking a release.</span><time datetime="2026-12-27">27 Dec</time></a></li>
             <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#110470--2026-12-27"><b>v1.1047.0</b><span>A scene can hand over after so many times round the loop, not only after so many bars of the song. Each playing cell shows how far through its loop it is, as a line along the bottom of the cell.</span><time datetime="2026-12-27">27 Dec</time></a></li>
             <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#110460--2026-12-27"><b>v1.1046.0</b><span>Where is this used?</span><time datetime="2026-12-27">27 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#110450--2026-12-27"><b>v1.1045.0</b><span>Star a loop in the LOOP LIBRARY -- click the mark at the left of a row -- and press Stars to show only those.</span><time datetime="2026-12-27">27 Dec</time></a></li>
-            <li><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md#110440--2026-12-27"><b>v1.1044.0</b><span>Open a recent project in the Project menu: the last eight portable projects by name.</span><time datetime="2026-12-27">27 Dec</time></a></li>
           </ol>
           <p><a href="https://github.com/edensfrequency/boom-bap-producer-pads/blob/main/docs/CHANGELOG.md">Full changelog</a></p>
         </div>
@@ -489,7 +488,7 @@
           <button class="button button-ink button-wide button-large" type="submit" id="buyButton">Download free</button>
           <p class="buy-note" id="buyNote" role="status" aria-live="polite"></p>
           <noscript><p><a href="https://github.com/edensfrequency/boom-bap-producer-pads/releases/latest">Download from GitHub</a></p></noscript>
-          <p class="release-line"><span data-release-version>v1.1053.0</span>, prepared <span data-release-date>28 December 2026</span>, <span data-release-size>Windows installer</span>. <a href="https://github.com/edensfrequency/boom-bap-producer-pads/releases">All releases and notes</a></p>
+          <p class="release-line"><span data-release-version>v1.1055.0</span>, prepared <span data-release-date>29 December 2026</span>, <span data-release-size>Windows installer</span>. <a href="https://github.com/edensfrequency/boom-bap-producer-pads/releases">All releases and notes</a></p>
           <details class="release-files" id="releaseFiles" hidden>
             <summary>Files in this release and their SHA-256 checksums</summary>
             <ul id="releaseFilesList"></ul>
